@@ -17,6 +17,12 @@
 | World | 39 cleared hideouts, 94 key loot slots taken, all 80 challenges complete |
 | Characters | Relationship 72, seven skill readings at 99 each, ten filled outfit slots each |
 
+## Outfits and body swaps
+
+[Compare all 20 saved outfits](progress/wardrobe.md#what-you-start-with) side by side. Lucia has Diver, Colossus and Police looks. Jason has Soldier, SWAT and Mascot. Both start in their own everyday clothes.
+
+The separate [outfit editor and body changer](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS#outfit-editor-and-body-changer) lets you change individual layers, build outfits from NPC pieces, browse XenonKing’s pre-made looks or try an experimental appearance swap. You can give Lucia Mandy’s face while keeping her other features, or try Jason’s Alien presets on a spare copy. [See which options are available on this save](progress/wardrobe.md#optional-appearance-changes).
+
 ## Using the save
 
 1. Back up your entire current save session and keep that backup separate.
@@ -40,22 +46,22 @@ Each section links to its individual records. Use Find in your browser to locate
 
 | Section | What the file shows |
 |---|---|
-| [Stats](progress/stats.md) | The save records 240 h 06 min 29 s of play. |
-| [Character](progress/character.md) | Jason and Lucia have a relationship score of 72. |
-| [Garage](progress/garage.md) | 21 unlocked locations, 25 assigned vehicles and two personal vehicles. |
-| [Wardrobe](progress/wardrobe.md) | Lucia has 2,223 of 2,223 standard items. |
-| [Vehicles](progress/vehicles.md) | All 277 base vehicles and 281 standouts in the editor are discovered. |
-| [Weapons](progress/weapons.md) | Jason and Lucia each hold all 130 catalogued variants. |
-| [Animals](progress/animals.md) | All 255 animals are recorded. |
-| [Equipment](progress/equipment.md) | All 12 equipment entries have an acquisition flag. |
-| [Collections](progress/collections.md) | All 480 cards are held across 18 teams. |
-| [Activities](progress/activities.md) | 41 individual races won, 13 gold race challenges, 42 gold shooting results and 397 completed stunts. |
-| [Contacts](progress/contacts.md) | Ten progress contacts with saved activities and earnings. |
-| [Gangs](progress/gangs.md) | 39 listed hideouts are cleared. |
-| [Robberies](progress/robberies.md) | The location tables cover 171 businesses. |
-| [Challenges](progress/challenges.md) | All 80 challenges show completion across eight categories. |
-| [Story recap](progress/story-recap.md) | Story completion reads 100%. |
-| [Cheats](progress/cheats.md) | All 61 menu unlock flags are set. |
+| [Stats](progress/stats.md) | Bank $1,964,266 and savings $2,000,000. Browse travel, spending, combat and wanted history over 240 hours. |
+| [Character](progress/character.md) | Relationship 72. Seven skills at 99 each. Strength 4 for Lucia and 3 for Jason. Special meters at 100 and 50 respectively. |
+| [Garage](progress/garage.md) | 25 vehicles across 30 spaces, plus two personal vehicles. Find the Survivor Riata and KD’s SFB 1000 together at NE 15th Street. |
+| [Wardrobe](progress/wardrobe.md) | Lucia owns 2,223/2,223 standard items plus 214 extras. Jason owns 2,084/2,089 plus 245 extras. Ten saved outfits each, with individual pieces and active looks listed. |
+| [Vehicles](progress/vehicles.md) | 277 base and 281 standout discoveries. 166 base vehicles driven. Find the remaining 111 by class. |
+| [Weapons](progress/weapons.md) | 130/130 variants each. Jason still lacks the Hauners H-AT base gun. Check discovery and ownership independently. |
+| [Animals](progress/animals.md) | 233 examined and 22 seen only. Find remaining species by group. |
+| [Equipment](progress/equipment.md) | 12/12 acquired, including the metal detector, key cloner and dye pack jammer. |
+| [Collections](progress/collections.md) | 480 cards across 18 teams, 466 with Jason and 14 with Lucia. Includes Ahol, murals, exploration and underwater records. |
+| [Activities](progress/activities.md) | 41 races won, 13 gold race challenges, 42 gold range results, 397 completed stunts, 42 drone routes under par and four completed games. |
+| [Contacts](progress/contacts.md) | Ten progress contacts. Bret’s 15 target decks are complete, with 114 animals sold and $211,460 earned. |
+| [Gangs](progress/gangs.md) | 39 listed hideouts cleared and 94 loot slots taken. The separate progress counter reads 40. |
+| [Robberies](progress/robberies.md) | 171 businesses with 167 positive Fully hit flags. Check registers, vaults and safes separately. |
+| [Challenges](progress/challenges.md) | 80/80 across eight groups, ten above the checklist target. |
+| [Story recap](progress/story-recap.md) | 100% story completion. Explore 442 records including optional tasks, withdrawn jobs and unoffered events. |
+| [Cheats](progress/cheats.md) | 61 menu unlocks across player, combat, vehicle spawns, environment and screen filters. Usage is separate. |
 
 ## Reading the evidence
 

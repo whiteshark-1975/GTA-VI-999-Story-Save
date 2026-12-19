@@ -4,6 +4,39 @@
 
 Counts are distinct item records in each character’s saved wardrobe. Separate styles and colours count separately. Saved outfits and equipped pieces are listed independently from item ownership.
 
+## What you start with
+
+Both characters load with their own appearance and a separate active outfit. All 20 listed saved looks are filled. The numbers below follow the file’s slot numbering, which skips 6.
+
+| Slot | Lucia | Jason |
+|---|---|---|
+| 1 | Dirt Bike | Dirt Bike |
+| 2 | Lingerie | Football |
+| 3 | Stripper | Jumpsuit |
+| 4 | Diver | Officer XXX |
+| 5 | Jumpsuit | Mascot |
+| 7 | Coming Home | Soldier |
+| 8 | Colossus | SWAT |
+| 9 | Nudist | Diver |
+| 10 | Nudist | Nudist |
+| 11 | Police | Police |
+
+Lucia starts in a tropical Hawaiian shirt with a B&G Ark Royal Ashore. Jason wears a black Crome T-shirt and a Crowex Octane ‘Kaleidoscope’. Jump to [Lucia’s pieces](#lucia) or [Jason’s pieces](#jason) for the exact styles, colours and inventory tables. Two looks with the same name can use different pieces.
+
+## Optional appearance changes
+
+[Download the separate Windows editor](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/releases/tag/dev-preview-07) to customise a copy. The PS5 save itself contains no editor menu.
+
+| Preview 07 reading of this release | Lucia | Jason |
+|---|---:|---:|
+| Body catalogue entries | 1,952 | 3,170 |
+| Selectable on this file | 1,841 | 3,002 |
+| View only | 111 | 168 |
+
+These counts include variants and repeated names. Availability depends on the loaded appearance. A selectable entry still needs testing in game.
+
+[Open the outfit editor and body changer guide](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS#outfit-editor-and-body-changer) for step-by-step examples.
+
 ## Lucia
 
 **2,223 of 2,223 standard catalogue items** owned, plus **214 identified items** from the wider item database.
