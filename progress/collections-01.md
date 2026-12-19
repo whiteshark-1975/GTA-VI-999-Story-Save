@@ -2,7 +2,7 @@
 
 # Collectible Cards
 
-All 480 cards are held across 18 teams. Jason holds 466 and Lucia holds 14. Only 24 of 351 mapped world records have matching pickup evidence. Inventory does not establish that each map pickup has disappeared.
+All 480 cards are held across 18 teams. Jason holds 466 and Lucia holds 14. The inventory is complete. These counts cannot tell us which pickups are still visible in the game world.
 
 ## Records
 
