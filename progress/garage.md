@@ -1,0 +1,48 @@
+[Save overview](../README.md)
+
+# Garage inventory
+
+The save records **21 owned locations with garage or parking spaces**. They contain **25 identified vehicles** in 30 recorded spaces, with 5 empty. The save places 22 vehicles directly in a garage and assigns 3 edition vehicles to a space through their property and parking references.
+
+The saved properties-owned counter is **20** and matches the engine’s count of **20**. The rule excludes safehouse parking and certain other property types.
+
+## Owned garage and parking locations
+
+| Location | Type | Occupied / capacity | Stored vehicles by space |
+| --- | --- | ---: | --- |
+| Ocean Beach · Interior (area) | Garage | 2 / 2 | 1. Annis Elegy '90 · Yago's Elegy<br>2. '64 Declasse Mamba GT · Endurance Mamba GT |
+| Shore Court Garage | Garage | 1 / 2 | 1. '95 Grotti Cheetah · 1010 Cheetah<br>1 outdoors. Empty |
+| NE 15th Street Garage | Garage | 2 / 2 | 1. '70 Riata · Survivor Riata<br>2. Nagasaki SFB 1000 · KD's SFB 1000 |
+| Mitchel Auto Center | Garage | 1 / 1 | 1. '70 Vapid Ganado |
+| 7th Ave Garage | Garage | 1 / 1 | 1. '67 Dominator Buggy · Unidentified preset (assigned edition vehicle) |
+| Vela Rota Drive Garage | Garage | 1 / 1 | 1. Bravado Gauntlet Hellfire |
+| Persistence Road Garage | Garage | 1 / 1 | 1. '55 Vapid Stanier (assigned edition vehicle) |
+| Wyatt Motors | Garage | 1 / 1 | 1. Pfister Growler · Vanessa's Growler |
+| Bonita Court Garage | Garage | 1 / 1 | 1. '77 Imponte Phoenix · Blazin' Phoenix |
+| Atlantic Court Garage | Garage | 1 / 1 | 1. Vapid Sandking XT · Cultivator Sandking |
+| Ambrosia (area) | Garage | 1 / 1 | 1. Gallivanter Baller ST-D |
+| Balsero (area) | Garage | 1 / 1 | 1. Pegassi Tempesta |
+| Del Rio Boulevard Garage | Garage | 1 / 1 | 1. Grotti Carbonizzare |
+| Southside Storage | Garage | 1 / 1 | 1. Western Zombie Bobber · Malibu Zombie Bobber |
+| Salton (area) | Garage | 1 / 1 | 1. Dinka Blista '85 · Ahol Blista |
+| Crosstown Garage | Edition garage | 1 / 1 | 1. '72 Declasse Tulip |
+| Paradise Garage | Edition garage | 1 / 2 | 1. '72 Schyster Deviant · Born Free Deviant<br>1 outdoors. Empty |
+| Port Gellhorn Station Garage | Edition garage | 1 / 1 | 1. '32 Vapid Hustler · Unidentified preset |
+| Hamlet (area) | Garage unavailable in game | 1 / 1 | 1. '95 Grotti Cheetah · Preziosa Cheetah |
+| Key Lento (area) | Garage unavailable in game | 1 / 1 | 1. Annis Elegy '90 · Unidentified preset (assigned edition vehicle) |
+| Billionaire penthouse | Safehouse parking | 3 / 6 | 1 outdoors. Empty<br>2 outdoors. Empty<br>3 outdoors. Empty<br>1. '67 Sirius Transgressor · Axanthic Transgressor<br>2. Maibatsu Manchez<br>3. Progen Emerus · Purple Drank Emerus |
+
+## Personal vehicle storage
+
+| Character | Vehicle |
+| --- | --- |
+| Jason | Emperor Sultan · Moses' Sultan |
+| Lucia | Truffade Thrax · Andrew Node's Thrax |
+
+## How to read the inventory
+
+- Owned locations include 15 garages, 3 edition garages, 2 garage records catalogued as unavailable in game, and 1 safehouse parking location. An area label is used where the catalogue verifies only the area.
+- A saved property row establishes ownership in this file. Edition entitlement, game access and the ability to retrieve a stored vehicle require in-game confirmation. Parking-space numbers follow the saved layout.
+- Preset names come from identified catalogue matches. Unresolved preset labels are shown as **Unidentified preset**.
+- The report accounts for 27 of 27 vehicle records. Unresolved vehicle records and occupied spaces without a verified vehicle are 0 and 0, respectively.
+- Personal storage, impound lots, and vehicles seen in Progress are outside the garage occupancy totals. Registration and custom text are omitted.
