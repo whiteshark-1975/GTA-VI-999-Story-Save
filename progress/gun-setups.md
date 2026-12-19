@@ -2,13 +2,17 @@
 
 # Gun setup by character
 
-Preview 07 exposes 127 setup records across 54 of 57 gun rows. The Arras Bullhead, Arras Flasher and Coil Shocker have no setup panel on this file. Copies marked **Unowned weapon slot** are included for comparison. They do not prove ownership.
+**Jason owns 57/57 guns. Lucia owns 57/57.** [Check ownership by gun](weapons-01.md).
+
+This table shows 127 setup records covering 54 gun entries. Both characters also own the Arras Bullhead, Arras Flasher and Coil Shocker. Preview 07 has no setup panel for those three on this save.
+
+**How to read the slot column** · The game can keep several copies of a gun. “Unowned slot” describes where that individual setup is stored. The ownership table checks the character’s inventory across copies. “Active” identifies the selected kit for that copy.
 
 Each row describes one kit. The last column lists resolved fitted values, including finishes where available. Empty fittings, unchanged options, shop offers and unidentified values are omitted. Fixed variants can have no individual fittings.
 
 ## Scorpio Nipper .38
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | No | Standard | Pistol grip — Standard Polymer · Slide — Standard · Sight — Standard · Trigger — Standard · Barrel — Standard · Magazine — 8-Round · Muzzle — Aftermath Suppressor · Frame — Standard · Inner metal finish — Gold Plating |
 | Lucia | — | Mahi Nipper .38 | No | Fixed | — |
@@ -25,7 +29,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Fairview Kalinga .50
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — Heavy · Magazine — 7-Round · Sight — Aftermarket · Trigger — Competition · Optic — Convert Micro · Tertiary metal — Coatrez Matte · Engine Gray · Primary synthetic — Coatrez Matte · Gull Gray · Secondary synthetic — Coatrez Matte · Stealth Black · Wrap — Mono Tiger Stripe Camo · Topcoat · Muzzle — Standard · Slide — Standard · Frame — Standard · Pistol grip — Polymer |
 | Lucia | — | Gil's Kalinga .50 | No | Fixed | — |
@@ -38,7 +42,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Girardi ES18
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | No | Standard | Frame · Burst — Standard · Barrel — Standard · Magazine — 30-Round · Sight — Standard · Slide — Standard · Trigger — Standard · Muzzle — Girardi Compensator · Underbarrel · Burst — Girardi Foregrip · Pistol grip — Polymer · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary metal finish — Polished Gold 001 |
 | Lucia | — | The Guardian ES18 | Yes | Fixed | — |
@@ -47,7 +51,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## GIRARDI ES9
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | No | Standard | Frame · Default — Standard · Magazine — 15-Round · Barrel — Standard · Sight — Standard · Slide — Standard · Trigger — Standard · Pistol grip — Polymer |
 | Lucia | — | Duval Signature ES9 | No | Fixed | — |
@@ -60,7 +64,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Klose K17 MCD
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Muzzle — Aftermath Suppressor · Magazine · Auto — 24-Round · Barrel — Standard · Slide — Standard · Sight — Standard · Trigger — Standard · Switch · Auto — Full Auto · Frame — Standard · Primary frame — Coatrez Metallic · Dark Bronze · Secondary parts and attachments — Polished Gold · Minor parts and attachments — Polished Gold · Internal mechanism — Polished Gold · Polymer furniture — Coatrez Metallic · Dark Bronze |
 | Lucia | — | Stoner K17 MCD | No | Fixed | — |
@@ -71,7 +75,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Klose K17
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — Heavy · Frame — Tactical · Magazine · Default — 17-Round · Sight — Night Glow · Slide — Standard · Trigger — Competition · Magwell — Flared · Tertiary metal tint — Tint Sierra Brown · Primary synthetic finish — Coatrez Matte · Primary synthetic tint — Tint Panther Black · Wrap — Gold Topo Map · Tertiary metal finish — Coatrez Matte · Pattern layout — Topcoat |
 | Lucia | — | Caminos Signature K17 | No | Fixed | — |
@@ -90,7 +94,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Duke 1922
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | The Silver 1922 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Standard kit | Yes | Standard | Barrel — Heavy · Frame — Tactical · Magazine — 8-Round · Pistol grip — Standard Wood · Sight — Night Glow · Slide — Modern · Trigger — Competition · Inner metal finish — Gold Plating · Wrap — Maze · Optic — Stiff Tip Micro · Primary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Wood — Extra Dark · Magwell — Flared · Pattern layout — Topcoat |
@@ -102,16 +106,16 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Lucia · Copy 1 | Owned weapon | Brainwasher 1922 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Brian's 1922 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Raul's 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Trigger — Standard · Barrel — Standard · Magazine — 8-Round · Pistol grip — Modern Polymer · Muzzle — Aftermath Suppressor · Slide — Standard · Frame — Standard · Sight — Night Glow |
-| Lucia · Copy 2 | Unowned weapon slot | Brian's 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Monty's 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Raul's 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Brainwasher 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Russo's 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Deadringer 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Money Bag 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Martha's 1922 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | The Silver 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Trigger — Standard · Barrel — Standard · Magazine — 8-Round · Pistol grip — Modern Polymer · Muzzle — Aftermath Suppressor · Slide — Standard · Frame — Standard · Sight — Night Glow |
+| Lucia · Copy 2 | Unowned slot | Brian's 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Monty's 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Raul's 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Brainwasher 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Russo's 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Deadringer 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Money Bag 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Martha's 1922 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | The Silver 1922 | No | Fixed | — |
 | Jason | — | The Silver 1922 | Yes | Fixed | — |
 | Jason | — | Standard kit | No | Standard | Barrel — Heavy · Frame — Tactical · Pistol grip — Standard Wood · Sight — Night Glow · Slide — Modern · Trigger — Competition · Optic — Stiff Tip Micro · Magazine — 8-Round · Pattern layout — Topcoat · Wood — Extra Dark · Inner metal finish — Stainless Steel · Magwell — Flared · Wrap — Maze |
 | Jason | — | Monty's 1922 | No | Fixed | — |
@@ -125,7 +129,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Schlamm DRX
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Rogue Alpha DRX | No | Fixed | — |
 | Lucia | — | Standard kit | No | Standard | Magazine — 17-Round · Sight — Standard · Slide — Standard · Trigger — Standard · Muzzle — Aftermath Suppressor · Barrel — Standard · Frame — Standard |
@@ -136,7 +140,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Hawk & Little .38
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Donnie's H&L .38 | No | Fixed | — |
 | Lucia | — | Jack Sheepe H&L .38 | No | Fixed | — |
@@ -153,7 +157,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Wortham WCR1
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Iron & Oak WCR1 | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — 2" Standard · Frame — Standard · Pistol grip — Standard Polymer · Sight — Standard · Trigger — Standard · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary metal finish — Polished Gold 001 |
@@ -162,7 +166,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Scorpio Akulus
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Swamp Bait Akulus | No | Fixed | — |
 | Lucia | — | Kingfishers Akulus | No | Fixed | — |
@@ -173,38 +177,38 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Hawk & Little Morgan
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Custom decoration — Bonus Lucia 01 · Barrel — 8" Standard · Pistol grip — Polymer · Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Frame — Engraved · Sight — Standard · Trigger — Standard |
 | Jason | — | Standard kit | Yes | Standard | Optic — Aftermath 3-9× Variable Zoom · Custom decoration — Bonus Jason 01 · Barrel — 8" Heavy · Frame — Engraved · Pistol grip — Rubber · Sight — Standard · Trigger — Standard |
 
 ## Duke Mustang .357
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Honky Tonk Mustang .357 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Standard kit | No | Standard | Barrel — 4.5" Standard · Frame — Standard · Pistol grip — Standard Wood · Sight — Standard · Trigger — Standard · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary metal finish — Polished Gold 001 |
 | Lucia · Copy 1 | Owned weapon | Couch Potato Mustang .357 | Yes | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Trigger — Standard · Barrel — 6.5" Long · Pistol grip — Modern Polymer · Frame — Standard · Sight — Standard |
-| Lucia · Copy 2 | Unowned weapon slot | Couch Potato Mustang .357 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Honky Tonk Mustang .357 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Trigger — Standard · Barrel — 6.5" Long · Pistol grip — Modern Polymer · Frame — Standard · Sight — Standard |
+| Lucia · Copy 2 | Unowned slot | Couch Potato Mustang .357 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Honky Tonk Mustang .357 | No | Fixed | — |
 | Jason | — | Honky Tonk Mustang .357 | No | Fixed | — |
 | Jason | — | Standard kit | No | Standard | Barrel — 4.5" Standard · Frame — Standard · Pistol grip — Standard Wood · Sight — Standard · Trigger — Standard |
 | Jason | — | Couch Potato Mustang .357 | Yes | Fixed | — |
 
 ## AdB PD-90
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Trigger — Competition · Muzzle — Deever Tech Suppressor · Optic — Flexor Micro · Internal metal — Polished Gold · Tertiary metal — Polished Gold · Primary synthetic — Coatrez Metallic · Dark Bronze Brown · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Handle — Standard · Barrel — 10.5" Standard · Underbarrel — Standard · Frame — Standard · Bolt — Standard · Sight — Standard · Magazine — 30-Round · Secondary metal tint — Stealth · Stock — Cheek Riser · Secondary metal finish — Polished Gold 001 |
 | Jason | — | Standard kit | Yes | Standard | Trigger — Competition · Muzzle — Deever Tech Suppressor · Optic — Flexor Micro · Internal metal — Iridescent · Secondary metal — Coatrez Matte · Stealth Black · Tertiary metal — Iridescent · Primary synthetic — Coatrez Matte · Panther Black · Secondary synthetic — Polymer Dye · Stealth Black · Handle — Standard · Barrel — 10.5" Standard · Underbarrel — Standard · Frame — Standard · Bolt — Standard · Sight — Standard · Magazine — 30-Round · Stock — Cheek Riser |
 
 ## Schlamm DW-9
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
-| Lucia · Copy 1 | Unowned weapon slot | Standard kit | Yes | Standard | Primary synthetic tint — Tint Lava Grey · Trigger — Standard · Bolt — Standard · Barrel — 9" Long · Underbarrel — Alpha Defense Compact · Magazine — 30-Round · Stock — Heavy · Secondary synthetic tint — Tint Worn Straw Beige · Accessory — Brighthour Tactical · Secondary metal tint — Tint Dune Beige · Optic — Adv 01 · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Regular 02 |
-| Lucia · Copy 1 | Unowned weapon slot | Dazzler DW-9 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | Standard kit | Yes | Standard | Primary synthetic tint — Tint Lava Grey · Trigger — Standard · Bolt — Standard · Barrel — 9" Long · Underbarrel — Alpha Defense Compact · Magazine — 30-Round · Stock — Heavy · Secondary synthetic tint — Tint Worn Straw Beige · Accessory — Brighthour Tactical · Secondary metal tint — Tint Dune Beige · Optic — Adv 01 · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Regular 02 |
+| Lucia · Copy 1 | Unowned slot | Dazzler DW-9 | No | Fixed | — |
 | Lucia · Copy 2 | Owned weapon | Dazzler DW-9 | No | Fixed | — |
 | Lucia · Copy 2 | Owned weapon | Standard kit | No | Standard | Barrel — 7" Standard · Bolt — Standard · Frame — Standard · Magazine — 30-Round · Pistol grip — Standard · Sight — Standard · Stock — Standard · Trigger — Standard · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary synthetic tint — Tint Dark Bronze Brown · Primary synthetic finish — Coatrez Metallic |
 | Lucia · Copy 2 | Owned weapon | Furry DW-9 | Yes | Fixed | — |
@@ -214,25 +218,25 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Vom Feuer VF5
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Crabshack VF5 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Standard kit | No | Standard | Handguard · Default — Standard · Magazine — 30-Round · Pistol grip — Standard · Stock · Default — Standard · Trigger — Standard · Barrel · Default — 9" Standard · Bolt — Standard · Frame — Standard · Sight — Standard |
 | Lucia · Copy 1 | Owned weapon | Midlife Crisis VF5 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Guardia Brothers VF5 | Yes | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel · Default — 9" Standard · Magazine — 30-Round · Stock · Default — Heavy · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard · Default — Standard |
-| Lucia · Copy 2 | Unowned weapon slot | Midlife Crisis VF5 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Guardia Brothers VF5 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Crabshack VF5 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel · Default — 9" Standard · Magazine — 30-Round · Stock · Default — Heavy · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard · Default — Standard |
+| Lucia · Copy 2 | Unowned slot | Midlife Crisis VF5 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Guardia Brothers VF5 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Crabshack VF5 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Crabshack VF5 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Standard kit | Yes | Standard | Barrel · Default — 9" Standard · Bolt — Standard · Frame — Standard · Handguard · Default — Standard · Magazine — 30-Round · Pistol grip — Standard · Sight — Standard · Stock · Default — Standard · Trigger — Standard |
 | Jason · Copy 1 | Owned weapon | Midlife Crisis VF5 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Guardia Brothers VF5 | No | Fixed | — |
-| Jason · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel · Default — 9" Standard · Magazine — 30-Round · Stock · Default — Heavy · Optic — Brighthour Micro · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard · Default — Tactical |
+| Jason · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel · Default — 9" Standard · Magazine — 30-Round · Stock · Default — Heavy · Optic — Brighthour Micro · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard · Default — Tactical |
 
 ## Vom Feuer VF5C
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Pistol grip — Tactical · Trigger — Competition · Stock · Short — Light · Handguard · Short — Tactical · Optic — Stiff Tip Red Dot · Muzzle — Deever Tech Suppressor · Secondary metal — Coatrez Matte · Stealth Black · Tertiary metal — Coatrez Matte · Stealth Black · Secondary synthetic — Polymer Dye · Stealth Black · Wrap — Night Camo · Topcoat · Barrel · Short — 4.5" Short · Sight — Standard · Frame — Standard · Bolt — Standard · Magazine — 30-Round · Underbarrel · Short — Alpha Defense Compact |
 | Lucia | — | Scrapper VF5C | No | Fixed | — |
@@ -241,7 +245,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## BZI Vatra
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Kolt & Associates Vatra | No | Fixed | — |
 | Lucia | — | Spangled Vatra | No | Fixed | — |
@@ -253,11 +257,11 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Jason · Copy 1 | Owned weapon | Standard kit | No | Standard | Barrel — 8.5" Short · Handguard — Tactical · Magazine — 36-Round · Stock — Heavy · Optic — Flexor Red Dot · Internal metal — Stainless Steel Matte · Primary metal — Coatrez Matte · Dune Beige · Secondary metal — Coatrez Matte · Sierra Brown · Tertiary metal — Coatrez Matte · Lake Blue · Secondary synthetic — Polymer Dye · Coyote Beige · Bolt — Standard · Frame — Standard · Pistol grip — Standard · Sight — Standard · Trigger — Standard · Wood — Oil Walnut 04 |
 | Jason · Copy 1 | Owned weapon | Chronic Vatra | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Double Cross Vatra | No | Fixed | — |
-| Jason · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Magazine — 36-Round · Trigger — Standard · Bolt — Standard · Barrel — 8.5" Short · Tertiary metal finish — Steel 001 · Secondary metal finish — Coatrez Metallic · Stock — Standard · Inner metal finish — Stainless Steel · Secondary metal tint — Tint Battleship Gray · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Standard |
+| Jason · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Magazine — 36-Round · Trigger — Standard · Bolt — Standard · Barrel — 8.5" Short · Tertiary metal finish — Steel 001 · Secondary metal finish — Coatrez Metallic · Stock — Standard · Inner metal finish — Stainless Steel · Secondary metal tint — Tint Battleship Gray · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Standard |
 
 ## Zhang Wu Type 9
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | No | Standard | Magazine — 10-Round · Barrel — 7.5" Long · Bolt — Standard · Optic — Stiff Tip Micro · Wrap — Neon Pop · Topcoat · Frame — Standard · Trigger — Standard · Sight — Standard · Secondary synthetic finish — Coatrez Metallic · Primary synthetic finish — Coatrez Metallic · Stock — Tactical · Secondary synthetic tint — Tint Dark Bronze Brown · Primary synthetic tint — Tint Dark Bronze Brown · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating |
 | Lucia | — | Marabunta Grande Type 9 | No | Fixed | — |
@@ -270,7 +274,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Wortham W-10
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | No | Standard | Magazine — 36-Round · Barrel — 9" Long · Optic — Flexor Micro · Accessory — Aftermath Tactical · Frame — Standard · Pistol grip — Polymer · Stock — Standard · Trigger — Standard · Bolt — Standard · Secondary synthetic finish — Coatrez Metallic · Primary metal tint — Tint Coyote Beige · Secondary metal tint — Panther · Inner metal finish — Gold Plating · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Tertiary metal tint — Panther · Secondary synthetic tint — Tint Dark Bronze Brown |
 | Lucia | — | Tyrone's W-10 | No | Fixed | — |
@@ -289,7 +293,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Deever Tech DSG
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Stock — Removed · Magazine — 40-Round · Muzzle — Suppressor · Optic — Stiff Tip Red Dot · Secondary synthetic — Polymer Dye · Dirt Brown · Bolt — Standard · Barrel — 5" Standard · Underbarrel — Deever Tech Tactical · Trigger — Standard · Frame — Standard · Secondary metal tint — Tint Battleship Gray · Primary synthetic finish — Coatrez Matte · Tertiary metal tint — Dune · Primary synthetic tint — Tint Panther Black · Tertiary metal finish — Coatrez Metallic · Secondary metal finish — Coatrez Matte |
 | Lucia | — | Eris Fresh DSG | No | Fixed | — |
@@ -300,7 +304,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Goodwin Comshot 12
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Hellspawn Comshot 12 | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Muzzle — Modified Choke · Optic — Brighthour Micro · Internal metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Barrel — 19.5" Standard · Bolt — Standard · Follower — Standard · Forend — Standard · Frame — Standard · Handguard — Standard · Magazine — 7-Round · Pistol grip — Standard · Sight — Standard · Stock — Standard · Trigger — Standard · Primary metal tint — Panther · Saddle — Shell Holder · Secondary metal tint — Panther · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Tertiary metal tint — Panther |
@@ -311,7 +315,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Kozlov KVGA-12
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Final Chapter KVGA-12 | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — 12.5" Short · Handguard — Tactical · Muzzle — Muzzle Brake · Pistol grip — Modern · Sight — Aftermarket · Optic — Flexor Micro · Internal metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Bolt — Standard · Dust cover — Standard · Frame — Standard · Magazine — 8-Round · Stock — Standard · Trigger — Standard · Secondary metal tint — Tint Sapphire Blue Alt · Primary metal tint — Stealth · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Tertiary metal tint — Tint Antique Yellow |
@@ -320,7 +324,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Girardi Super400
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Bruiser Super400 | No | Fixed | — |
 | Lucia | — | Standard kit | No | Standard | Stock — Standard · Barrel — 18.5" Standard · Bolt — Standard · Follower — Standard · Frame — Standard · Handguard — Standard · Magazine — 7-Round · Sight — Standard · Trigger — Standard · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary metal finish — Polished Gold 001 |
@@ -331,7 +335,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Mason & Keen Longshot
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Woodhatch Longshot | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Forend — Polymer · Sight — Night Glow · Stock · Default — Standard Polymer · Barrel · Default — 26" Standard · Frame — Standard · Secondary metal tint — Stealth · Tertiary metal tint — Engine · Wrap — Midwestern Forest · Primary metal tint — Engine · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Pattern layout — Topcoat · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown |
@@ -340,7 +344,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Mason & Keen Shortstraw
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Forend — Wood · Stock · Short — Sawed Off · Frame — Standard · Barrel · Short — 12" Sawed |
 | Lucia | — | Final Chapter Shortstraw | No | Fixed | — |
@@ -349,7 +353,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Fortune & Son Moreland 850
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Watcher Pro Moreland 850 | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — 22.5" Long · Forend — Wood · Magazine · Default — 8-Round · Sight — Night Glow · Stock · Default — Standard Wood · Optic — Stiff Tip Micro · Internal metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Bolt — Standard · Follower — Standard · Frame — Standard · Trigger — Standard · Secondary metal tint — Panther · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Tertiary metal tint — Panther · Primary metal tint — Panther · Wood — Oil Walnut 04 |
@@ -359,11 +363,11 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Jason · Copy 1 | Owned weapon | Standard kit | Yes | Standard | Barrel — 22.5" Long · Magazine · Default — 8-Round · Sight — Night Glow · Optic — Stiff Tip Micro · Internal metal — Stainless Steel · Primary metal — Coatrez Matte · Panther Black · Secondary metal — Coatrez Matte · Panther Black · Tertiary metal — Coatrez Matte · Panther Black · Bolt — Standard · Follower — Standard · Forend — Wood · Frame — Standard · Trigger — Standard · Stock · Default — Standard Wood · Wood — Oil Walnut 04 |
 | Jason · Copy 1 | Owned weapon | Gutterball Moreland 850 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | CPD Moreland 850 | No | Fixed | — |
-| Jason · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Follower — Standard · Magazine · Default — 5-Round · Trigger — Standard · Bolt — Standard · Barrel — 18" Standard · Stock · Default — Standard Wood · Forend — Wood · Frame — Standard · Sight — Standard |
+| Jason · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Follower — Standard · Magazine · Default — 5-Round · Trigger — Standard · Bolt — Standard · Barrel — 18" Standard · Stock · Default — Standard Wood · Forend — Wood · Frame — Standard · Sight — Standard |
 
 ## Fortune & Son Gorse 425
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | No | Standard | Sight — Night Glow · Forend — Tactical · Magazine · Short — 5-Round · Trigger — Standard · Stock · Short — Polymer · Barrel · Short — 14" Short · Follower — Standard · Bolt — Standard · Frame — Standard · Primary metal tint — Panther · Secondary synthetic finish — Coatrez Metallic · Underbarrel — Alpha Defense Compact · Tertiary metal tint — Dune · Secondary metal tint — Panther · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Secondary synthetic tint — Tint Dark Bronze Brown · Pattern layout — Topcoat · Wrap — Transparent Mischief · Inner metal finish — Gold Plating |
 | Lucia | — | Basher Gorse 425 | No | Fixed | — |
@@ -376,7 +380,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Shrewsbury Drifter
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Darknite Drifter | No | Fixed | — |
 | Lucia | — | Standard kit | No | Standard | Handguard · Default — Polymer · Sight · Default — Night Glow · Stock · Default — Polymer · Barrel · Default — 26" Standard · Frame — Standard · Primary metal tint — Panther · Wrap — Midnight Camo · Secondary metal tint — Panther · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Pattern layout — Topcoat · Tertiary metal tint — Tint Dark Bronze Brown · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown |
@@ -384,36 +388,36 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Jason · Copy 1 | Owned weapon | Darknite Drifter | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Standard kit | No | Standard | Barrel · Default — 26" Standard · Frame — Standard · Handguard · Default — Wood · Sight · Default — Standard · Stock · Default — Wood |
 | Jason · Copy 1 | Owned weapon | Dirty Drifter | Yes | Fixed | — |
-| Jason · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Barrel · Default — 26" Standard · Wood — Light · Stock · Default — Wood · Optic — Convert Micro · Frame — Standard · Handguard · Default — Wood |
+| Jason · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Barrel · Default — 26" Standard · Wood — Light · Stock · Default — Wood · Optic — Convert Micro · Frame — Standard · Handguard · Default — Wood |
 
 ## Shrewsbury Hobo
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Backdoor Hobo | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Standard kit | Yes | Standard | Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Barrel · Short — 14" Sawed · Frame — Standard · Handguard · Short — Wood · Stock · Short — Wood |
 | Lucia · Copy 1 | Owned weapon | Marabunta Grande Hobo | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Barrel · Short — 14" Sawed · Stock · Short — Wood · Frame — Standard · Handguard · Short — Wood |
-| Lucia · Copy 2 | Unowned weapon slot | Marabunta Grande Hobo | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Backdoor Hobo | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Barrel · Short — 14" Sawed · Stock · Short — Wood · Frame — Standard · Handguard · Short — Wood |
+| Lucia · Copy 2 | Unowned slot | Marabunta Grande Hobo | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Backdoor Hobo | No | Fixed | — |
 | Jason | — | Backdoor Hobo | No | Fixed | — |
 | Jason | — | Standard kit | Yes | Standard | Optic — Stiff Tip Micro · Barrel · Short — 14" Sawed · Frame — Standard · Handguard · Short — Wood · Stock · Short — Wood · Wood — Oil Walnut 04 · Tertiary metal tint — Tint Sierra Brown · Primary metal tint — Tint Coyote Beige · Primary metal finish — Coatrez Matte · Secondary metal finish — Coatrez Matte · Secondary metal tint — Coyote · Tertiary metal finish — Coatrez Matte |
 | Jason | — | Marabunta Grande Hobo | No | Fixed | — |
 
 ## Girardi AZ1200
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Nitepower AZ1200 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Standard kit | Yes | Standard | Bolt — Tactical · Forend — Wood · Stock — Wood · Muzzle — Modified Choke · Barrel — 22" Standard · Follower — Standard · Frame — Standard · Magazine — 5-Round · Sight — Standard · Trigger — Standard · Secondary synthetic finish — Coatrez Metallic · Wood — Varnish Walnut 04 · Secondary metal tint — Tint Dune Beige · Primary metal tint — Tint Dune Beige · Primary metal finish — Polished Gold 001 · Secondary metal finish — Polished Gold 001 · Secondary synthetic tint — Tint Dark Bronze Brown · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Follower — Standard · Magazine — 5-Round · Trigger — Standard · Bolt — Standard · Barrel — 22" Standard · Stock — Polymer · Forend — Polymer · Frame — Standard · Sight — Standard |
-| Lucia · Copy 2 | Unowned weapon slot | Nitepower AZ1200 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Follower — Standard · Magazine — 5-Round · Trigger — Standard · Bolt — Standard · Barrel — 22" Standard · Stock — Polymer · Forend — Polymer · Frame — Standard · Sight — Standard |
+| Lucia · Copy 2 | Unowned slot | Nitepower AZ1200 | No | Fixed | — |
 | Jason | — | Nitepower AZ1200 | Yes | Fixed | — |
 | Jason | — | Standard kit | No | Standard | Barrel — 22" Standard · Bolt — Standard · Follower — Standard · Forend — Polymer · Frame — Standard · Magazine — 5-Round · Sight — Standard · Stock — Polymer · Trigger — Standard |
 
 ## Girardi Verro
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Sight — Standard · Stock · Short — Polymer · Bolt — Standard · Trigger — Standard · Barrel · Short — 14" Short · Magazine · Short — 5-Round · Follower — Standard · Forend — Polymer · Frame — Standard |
 | Lucia | — | Throttler Verro | No | Fixed | — |
@@ -422,15 +426,15 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Kozlov KZ-59
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
-| Lucia · Copy 1 | Unowned weapon slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 12" Carbine · Pistol grip — Standard Resin · Stock · Default — Light · Muzzle · Default — Kozlov Muzzle Brake · Frame — Standard · Sight · Default — Standard · Handguard — Modern |
-| Lucia · Copy 1 | Unowned weapon slot | Pete's KZ-59 | No | Fixed | — |
-| Lucia · Copy 1 | Unowned weapon slot | Drug Mule KZ-59 | No | Fixed | — |
-| Lucia · Copy 1 | Unowned weapon slot | La Polilla Negra KZ-59 | No | Fixed | — |
-| Lucia · Copy 1 | Unowned weapon slot | Marabunta Grande KZ-59 | No | Fixed | — |
-| Lucia · Copy 1 | Unowned weapon slot | San4San KZ-59 | No | Fixed | — |
-| Lucia · Copy 1 | Unowned weapon slot | Nightmare KZ-59 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 12" Carbine · Pistol grip — Standard Resin · Stock · Default — Light · Muzzle · Default — Kozlov Muzzle Brake · Frame — Standard · Sight · Default — Standard · Handguard — Modern |
+| Lucia · Copy 1 | Unowned slot | Pete's KZ-59 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | Drug Mule KZ-59 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | La Polilla Negra KZ-59 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | Marabunta Grande KZ-59 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | San4San KZ-59 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | Nightmare KZ-59 | No | Fixed | — |
 | Lucia · Copy 2 | Owned weapon | Standard kit | No | Standard | Handguard — Standard Wood · Muzzle · Default — Flash Hider · Stock · Default — Standard Wood · Magazine — 30-Round Metal · Pistol grip — Standard Resin · Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Trigger — Standard · Frame — Standard · Bolt — Standard · Sight · Default — Standard · Barrel — 16" Standard |
 | Lucia · Copy 2 | Owned weapon | Pete's KZ-59 | No | Fixed | — |
 | Lucia · Copy 2 | Owned weapon | San4San KZ-59 | No | Fixed | — |
@@ -445,11 +449,11 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Jason · Copy 1 | Owned weapon | La Polilla Negra KZ-59 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Drug Mule KZ-59 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Nightmare KZ-59 | Yes | Fixed | — |
-| Jason · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 16" Standard · Tertiary metal finish — Teclak 001 · Pistol grip — Standard Resin · Stock · Default — Standard Wood · Muzzle · Default — Flash Hider · Frame — Standard · Sight · Default — Standard · Handguard — Standard Wood |
+| Jason · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 16" Standard · Tertiary metal finish — Teclak 001 · Pistol grip — Standard Resin · Stock · Default — Standard Wood · Muzzle · Default — Flash Hider · Frame — Standard · Sight · Default — Standard · Handguard — Standard Wood |
 
 ## Kozlov Hind
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Little Cuba Hind | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Magazine — 30-Round Polymer · Muzzle · Short — Deever Tech Suppressor · Pistol grip — Classic · Trigger — Competition · Optic — Convert Holo · Barrel · Short — 6" Pistol · Bolt — Standard · Frame — Standard · Handguard · Short — Pistol · Sight · Short — Standard · Stock · Short — Null · Tertiary metal tint — Tint Dirt Brown · Secondary synthetic finish — Polymer Dye · Secondary synthetic tint — Engine · Secondary metal tint — Sierra · Primary metal finish — Coatrez Matte · Secondary metal finish — Coatrez Matte · Wood — Varnish Laminate 04 · Tertiary metal finish — Coatrez Matte · Primary metal tint — Sierra |
@@ -458,7 +462,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## AdB FRA
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Guardia Brothers FRA | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — 16.5" Standard · Bolt — Standard · Dust cover — Standard · Frame — Standard · Handguard — Standard Polymer · Magazine — 20-Round · Muzzle — Flash Hider · Pistol grip — Polymer · Sight — Standard · Stock — Standard Polymer · Trigger — Standard |
@@ -467,7 +471,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Hillinger Heathen
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Vice City Heathen | No | Fixed | — |
 | Lucia | — | Kingpin Heathen | No | Fixed | — |
@@ -478,7 +482,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Duke 556
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Kolt & Associates 556 | No | Fixed | — |
 | Lucia | — | Star Spangled 556 | No | Fixed | — |
@@ -498,23 +502,23 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Jason · Copy 1 | Owned weapon | GRX 556 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Clunker 556 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Cockroach Xtreme 556 | No | Fixed | — |
-| Jason · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Receiver — Standard · Bolt — Standard · Barrel — 18" Long · Tertiary metal finish — Browning 001 · Underbarrel — Treadbound Tactical · Stock — Light · Muzzle — Flash Hider · Magazine assist — Regular 01 · Optic — Convert Holo · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Tactical Midlength |
+| Jason · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Receiver — Standard · Bolt — Standard · Barrel — 18" Long · Tertiary metal finish — Browning 001 · Underbarrel — Treadbound Tactical · Stock — Light · Muzzle — Flash Hider · Magazine assist — Regular 01 · Optic — Convert Holo · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Tactical Midlength |
 
 ## VOM FEUER VF-G1
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
-| Lucia · Copy 1 | Unowned weapon slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 7" Short · Stock — Standard · Muzzle — Flash Hider · Magazine assist — Regular 01 · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Short |
-| Lucia · Copy 1 | Unowned weapon slot | La Polilla Negra VF-G1 | No | Fixed | — |
+| Lucia · Copy 1 | Unowned slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 7" Short · Stock — Standard · Muzzle — Flash Hider · Magazine assist — Regular 01 · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Short |
+| Lucia · Copy 1 | Unowned slot | La Polilla Negra VF-G1 | No | Fixed | — |
 | Lucia · Copy 2 | Owned weapon | Standard kit | Yes | Standard | Stock — Standard · Magazine — 30-Round Polymer · Barrel — 7" Short · Handguard — Short · Muzzle — Flash Hider · Optic — Convert Holo · Internal metal — Polished Gold · Tertiary metal — Polished Gold · Primary synthetic — Coatrez Metallic · Dark Bronze Brown · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Frame — Standard · Bolt — Standard · Sight — Standard · Trigger — Standard · Pistol grip — Standard · Underbarrel — Treadbound Compact · Secondary metal tint — Iron · Secondary metal finish — Polished Gold 001 |
 | Lucia · Copy 2 | Owned weapon | La Polilla Negra VF-G1 | No | Fixed | — |
 | Jason · Copy 1 | Owned weapon | Standard kit | No | Standard | Barrel — 7" Short · Handguard — Short · Optic — Convert Holo · Internal metal — Nickel Boron Coating · Secondary metal — Coatrez Matte · Iron Gray · Primary synthetic — Coatrez Matte · Gull Gray · Secondary synthetic — Coatrez Matte · Gull Gray · Frame — Standard · Stock — Standard · Magazine — 30-Round Polymer · Bolt — Standard · Sight — Standard · Trigger — Standard · Pistol grip — Standard · Muzzle — Flash Hider · Underbarrel — Treadbound Compact |
 | Jason · Copy 1 | Owned weapon | La Polilla Negra VF-G1 | Yes | Fixed | — |
-| Jason · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 16.5" Long · Stock — Light · Muzzle — Flash Hider · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Long |
+| Jason · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Magazine — 30-Round Metal · Trigger — Standard · Bolt — Standard · Barrel — 16.5" Long · Stock — Light · Muzzle — Flash Hider · Pistol grip — Standard · Frame — Standard · Sight — Standard · Handguard — Long |
 
 ## Hawk & Little Mediator
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Magazine — 17-Round · Bolt — Standard · Stock — Standard · Trigger — Standard · Frame — Standard · Muzzle — Thread Cap · Sight — Standard · Barrel — 16" Standard · Handguard — Standard · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary synthetic tint — Tint Dark Bronze Brown · Primary synthetic finish — Coatrez Metallic |
 | Lucia | — | Mossy Mediator | No | Fixed | — |
@@ -523,7 +527,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Wortham W-14
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Shack Attack W-14 | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — 18.5" Standard · Bolt — Standard · Frame — Standard · Handguard — Standard · Magazine — 20-Round · Muzzle — Wortham Flash Hider · Pistol grip — Standard · Sight — Standard · Stock — Wood · Trigger — Standard |
@@ -534,7 +538,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Hillinger M306 TMR
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Black Eagle Import M306 TMR | No | Fixed | — |
 | Lucia | — | Standard kit | Yes | Standard | Barrel — 20" Standard · Bolt — Standard · Frame · Advanced — Modular · Handguard · Advanced — Modular · Magazine — 20-Round · Muzzle — Hillinger Flash Hider · Pistol grip — Standard · Sight — Standard · Stock — Modular · Trigger · Advanced — Standard |
@@ -543,14 +547,14 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Hillinger M306
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Internal metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Primary synthetic — Coatrez Metallic · Dark Bronze Brown · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Handguard · Default — Polymer · Magazine — 20-Round · Frame · Default — Wood · Sight — Standard · Trigger · Default — Standard · Bolt — Standard · Muzzle — Hillinger Flash Hider · Barrel — 20" Standard |
 | Jason | — | Standard kit | Yes | Standard | Magazine — 10-Round · Frame · Default — Polymer · Muzzle — Duke Flash Hider · Barrel — 18" Short · Optic — Aftermath 3-9× Variable Zoom · Handguard · Default — Polymer · Sight — Standard · Trigger · Default — Standard · Bolt — Standard · Secondary synthetic finish — Polymer Dye · Wrap — Veg Patch · Secondary metal tint — Panther · Secondary metal finish — Coatrez Matte · Secondary synthetic tint — Stealth · Tertiary metal finish — Coatrez Matte · Tertiary metal tint — Panther · Pattern layout — Topcoat |
 
 ## Fortune & Son Laird 350
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Fincredible Laird 350 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Standard kit | No | Standard | Barrel — 16.5" Short · Bolt — Tactical · Stock — Modern Polymer · Muzzle — Aftermath Suppressor · Frame — Standard · Optic — Aftermath 3-9× Variable Zoom · Trigger — Standard · Inner metal finish — Gold Plating · Wrap — Coniferous Forest · Secondary metal tint — Panther · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Tertiary metal tint — Panther · Pattern layout — Topcoat · Primary synthetic tint — Tint Dark Bronze Brown · Primary synthetic finish — Coatrez Metallic |
@@ -558,12 +562,12 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Lucia · Copy 1 | Owned weapon | Mister Mangrove Laird 350 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Kingfishers Laird 350 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Twin's Laird 350 | Yes | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel — 19" Standard · Stock — Standard Wood · Optic — Aftermath 3-9× Variable Zoom · Frame — Standard |
-| Lucia · Copy 2 | Unowned weapon slot | Mister Mangrove Laird 350 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Twin's Laird 350 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Kingfishers Laird 350 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Hunter's Laird 350 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Fincredible Laird 350 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel — 19" Standard · Stock — Standard Wood · Optic — Aftermath 3-9× Variable Zoom · Frame — Standard |
+| Lucia · Copy 2 | Unowned slot | Mister Mangrove Laird 350 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Twin's Laird 350 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Kingfishers Laird 350 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Hunter's Laird 350 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Fincredible Laird 350 | No | Fixed | — |
 | Jason | — | Fincredible Laird 350 | No | Fixed | — |
 | Jason | — | Standard kit | No | Standard | Barrel — 19" Standard · Bolt — Standard · Stock — Standard Wood · Frame — Standard · Optic — Aftermath 3-9× Variable Zoom · Trigger — Standard |
 | Jason | — | Hunter's Laird 350 | No | Fixed | — |
@@ -573,7 +577,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Fairview FF-50
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Stock — Standard · Pistol grip — Standard · Magazine — 5-Round · Trigger — Standard · Muzzle — Flash Hider · Optic — Convert 4-12× Variable Zoom · Frame — Standard · Barrel — 28" Standard · Bolt — Standard · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary metal finish — Polished Gold 001 |
 | Lucia | — | Island Poacher FF-50 | No | Fixed | — |
@@ -582,7 +586,7 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Shrewsbury SMS-01
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | No | Standard | Bolt — Standard · Magazine · Advanced — 5-Round External · Barrel — 24" Standard · Optic — Aftermath 3-9× Variable Zoom · Frame · Advanced — Modular · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary synthetic tint — Tint Dark Bronze Brown · Primary synthetic finish — Coatrez Metallic |
 | Lucia | — | Gun Nut SMS-01 | No | Fixed | — |
@@ -593,17 +597,17 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Shrewsbury SM-69
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Killtelligence SM-69 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Cruel Huntsman's SM-69 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | Standard kit | No | Standard | Bolt — Modern · Frame · Default — Riser Polymer · Optic — Convert 4-12× Variable Zoom · Muzzle — Suppressor · Magazine · Default — 5-Round Internal · Barrel — 24" Standard · Primary synthetic finish — Coatrez Metallic · Inner metal finish — Gold Plating · Secondary metal tint — Panther · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Tertiary metal tint — Panther · Primary synthetic tint — Tint Dark Bronze Brown · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown |
 | Lucia · Copy 1 | Owned weapon | Firebreak SM-69 | No | Fixed | — |
 | Lucia · Copy 1 | Owned weapon | FIB SM-69 | Yes | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Cruel Huntsman's SM-69 | Yes | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | FIB SM-69 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Killtelligence SM-69 | No | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Firebreak SM-69 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Cruel Huntsman's SM-69 | Yes | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | FIB SM-69 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Killtelligence SM-69 | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Firebreak SM-69 | No | Fixed | — |
 | Jason | — | Killtelligence SM-69 | No | Fixed | — |
 | Jason | — | Cruel Huntsman's SM-69 | Yes | Fixed | — |
 | Jason | — | Firebreak SM-69 | No | Fixed | — |
@@ -612,18 +616,18 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Fairview FF-SR
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Standard kit | No | Standard | Muzzle — Flash Hider · Barrel — 22" Standard · Bolt — Standard · Magazine — 10-Round · Stock — Standard · Trigger — Standard · Handguard — Standard · Pistol grip — Standard · Optic — Aftermath 3-9× Variable Zoom · Frame — Standard |
 | Lucia · Copy 1 | Owned weapon | Internal Affairs FF-SR | Yes | Fixed | — |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel — 22" Standard · Magazine — 10-Round · Stock — Standard · Muzzle — Flash Hider · Optic — Aftermath 3-9× Variable Zoom · Pistol grip — Standard · Frame — Standard · Handguard — Standard |
-| Lucia · Copy 2 | Unowned weapon slot | Internal Affairs FF-SR | No | Fixed | — |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Trigger — Standard · Bolt — Standard · Barrel — 22" Standard · Magazine — 10-Round · Stock — Standard · Muzzle — Flash Hider · Optic — Aftermath 3-9× Variable Zoom · Pistol grip — Standard · Frame — Standard · Handguard — Standard |
+| Lucia · Copy 2 | Unowned slot | Internal Affairs FF-SR | No | Fixed | — |
 | Jason | — | Standard kit | Yes | Standard | Barrel — 22" Standard · Bolt — Standard · Muzzle — Flash Hider · Magazine — 10-Round · Stock — Standard · Trigger — Standard · Handguard — Standard · Pistol grip — Standard · Optic — Aftermath 3-9× Variable Zoom · Frame — Standard |
 | Jason | — | Internal Affairs FF-SR | No | Fixed | — |
 
 ## Wortham W-22
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Kingfishers W-22 | No | Fixed | — |
 | Lucia | — | Standard kit | No | Standard | Barrel — 18.5" Standard · Bolt — Standard · Frame — Standard · Magazine — 15-Round · Sight — Standard · Stock — Wood · Trigger — Standard · Secondary metal finish — Polished Gold 001 · Tertiary metal finish — Polished Gold 001 · Inner metal finish — Gold Plating · Secondary synthetic finish — Coatrez Metallic · Secondary synthetic tint — Tint Dark Bronze Brown · Primary synthetic tint — Tint Dark Bronze Brown · Primary synthetic finish — Coatrez Metallic |
@@ -634,14 +638,14 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## AdB M350
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Stock — Standard · Muzzle — AdB Flash Hider · Magazine — 100-Round · Pistol grip — Standard · Sight — Standard · Barrel — 18.5" Standard · Heat shield — Standard · Handguard — Standard · Bolt — Standard · Frame — Standard · Lid — Standard |
 | Jason | — | Standard kit | Yes | Standard | Pistol grip — Standard · Sight — Standard · Barrel — 18.5" Standard · Heat shield — Standard · Stock — Standard · Handguard — Standard · Bolt — Standard · Muzzle — AdB Flash Hider · Frame — Standard · Magazine — 100-Round · Lid — Standard |
 
 ## Goodwin LMG 6
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Francisco's LMG 6 | Yes | Fixed | — |
 | Lucia | — | Standard kit | No | Standard | Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Barrel — 22" Standard · Bolt — Standard · Frame — Standard · Handguard — Standard · Lid — Standard · Magazine — 100-Round · Muzzle — Goodwin Flash Hider · Pistol grip — Standard · Sight — Standard · Stock — Standard |
@@ -652,29 +656,29 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 
 ## Hillinger Boomer
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia · Copy 1 | Owned weapon | Standard kit | Yes | Standard | Handguard — Wood · Stock — Standard Wood · Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Barrel — 14" Standard · Frame — Standard |
-| Lucia · Copy 2 | Unowned weapon slot | Standard kit | Yes | Standard | Barrel — 14" Standard · Stock — Standard Wood · Frame — Standard · Handguard — Wood |
+| Lucia · Copy 2 | Unowned slot | Standard kit | Yes | Standard | Barrel — 14" Standard · Stock — Standard Wood · Frame — Standard · Handguard — Wood |
 | Jason | — | Standard kit | Yes | Standard | Handguard — Wood · Barrel — 14" Standard · Stock — Standard Wood · Frame — Standard |
 
 ## Deever Tech GLR40
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Frame — Standard · Barrel — 12" Standard · Stock — Standard · Underbarrel — Aftermath Tactical |
 | Jason | — | Standard kit | Yes | Standard | Frame — Standard · Barrel — 12" Standard · Stock — Standard · Underbarrel — Aftermath Tactical |
 
 ## Hauners H-AT · Standard
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown |
 | Jason | — | Standard kit | Yes | Standard | — |
 
 ## Hauners H-AT · Homing
 
-| Character | Slot status | Kit | Active | Type | Identified fittings |
+| Character | Copy slot | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | — |
 | Jason | — | Standard kit | Yes | Standard | — |

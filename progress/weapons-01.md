@@ -2,6 +2,7 @@
 
 # Guns
 
+**Jason 57/57 owned · Lucia 57/57 owned.** Verified against the public v1.0.2 SARC0001. The standard and homing Hauners H-AT have separate entries. For attachments and finishes, see [individual gun setups](gun-setups.md).
 
 ## Records
 
