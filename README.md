@@ -17,6 +17,13 @@
 | World | 39 cleared hideouts, 94 key loot slots taken, all 80 challenges complete |
 | Characters | Relationship 72, seven skill readings at 99 each, ten filled outfit slots each |
 
+## Cars, standouts and weapons
+
+- [157 cars in nine classes](progress/vehicles-01.md) include 84 with a driven flag. [Compare all base classes](progress/vehicles.md#detailed-breakdown), including 29 bikes, 28 watercraft, 16 aircraft and 47 service vehicles.
+- [281 standouts](progress/vehicles-06.md) have discovery and driven flags. [Check all 25 classes](progress/vehicles.md#standouts) for kit status. Find a physical car in [garage assignments](progress/garage.md) and inspect its [paint, tires, windows and performance](progress/garage-builds.md).
+- [57 base guns, 20 melee records and four explosives](progress/weapons.md#detailed-breakdown) are listed apart from [130 variants](progress/weapons-04.md). Check [active kits and fitted parts by owner](progress/gun-setups.md) and [weapon history](progress/weapon-history.md).
+- To change a copy, see the [gun editor](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/blob/main/GUIDE.md#gun-setup) or the [garage workshop](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/blob/main/GUIDE.md#garage).
+
 ## Outfits and body swaps
 
 [Compare all 20 saved outfits](progress/wardrobe.md#what-you-start-with) side by side. Lucia has Diver, Colossus and Police looks. Jason has Soldier, SWAT and Mascot. Both start in their own everyday clothes.
@@ -46,22 +53,22 @@ Each section links to its individual records. Use Find in your browser to locate
 
 | Section | What the file shows |
 |---|---|
-| [Stats](progress/stats.md) | Bank $1,964,266 and savings $2,000,000. Browse travel, spending, combat and wanted history over 240 hours. |
-| [Character](progress/character.md) | Relationship 72. Seven skills at 99 each. Strength 4 for Lucia and 3 for Jason. Special meters at 100 and 50 respectively. |
-| [Garage](progress/garage.md) | 25 vehicles across 30 spaces, plus two personal vehicles. Find the Survivor Riata and KD’s SFB 1000 together at NE 15th Street. |
-| [Wardrobe](progress/wardrobe.md) | Lucia owns 2,223/2,223 standard items plus 214 extras. Jason owns 2,084/2,089 plus 245 extras. Ten saved outfits each, with individual pieces and active looks listed. |
-| [Vehicles](progress/vehicles.md) | 277 base and 281 standout discoveries. 166 base vehicles driven. Find the remaining 111 by class. |
-| [Weapons](progress/weapons.md) | 130/130 variants each. Jason still lacks the Hauners H-AT base gun. Check discovery and ownership independently. |
-| [Animals](progress/animals.md) | 233 examined and 22 seen only. Find remaining species by group. |
-| [Equipment](progress/equipment.md) | 12/12 acquired, including the metal detector, key cloner and dye pack jammer. |
-| [Collections](progress/collections.md) | 480 cards across 18 teams, 466 with Jason and 14 with Lucia. Includes Ahol, murals, exploration and underwater records. |
-| [Activities](progress/activities.md) | 41 races won, 13 gold race challenges, 42 gold range results, 397 completed stunts, 42 drone routes under par and four completed games. |
-| [Contacts](progress/contacts.md) | Ten progress contacts. Bret’s 15 target decks are complete, with 114 animals sold and $211,460 earned. |
-| [Gangs](progress/gangs.md) | 39 listed hideouts cleared and 94 loot slots taken. The separate progress counter reads 40. |
-| [Robberies](progress/robberies.md) | 171 businesses with 167 positive Fully hit flags. Check registers, vaults and safes separately. |
-| [Challenges](progress/challenges.md) | 80/80 across eight groups, ten above the checklist target. |
-| [Story recap](progress/story-recap.md) | 100% story completion. Explore 442 records including optional tasks, withdrawn jobs and unoffered events. |
-| [Cheats](progress/cheats.md) | 61 menu unlocks across player, combat, vehicle spawns, environment and screen filters. Usage is separate. |
+| [Stats](progress/stats.md) | Bank $1,964,266 and savings $2,000,000. Browse travel, spending, combat and wanted history over 240 hours.<br>[All Stats](progress/stats-01.md) · [Completion](progress/stats-02.md) · [Consumption](progress/stats-03.md) · [Shops & venues](progress/stats-04.md) · [Money history](progress/stats-05.md) · [Travel](progress/stats-06.md) · [Combat](progress/stats-07.md) · [Wanted history](progress/stats-08.md) |
+| [Character](progress/character.md) | Relationship 72. Seven skills at 99 each. Strength 4 for Lucia and 3 for Jason. Special meters at 100 and 50 respectively.<br>[Character details](progress/character-01.md) |
+| [Garage](progress/garage.md) | 25 vehicles across 30 spaces, plus two personal vehicles. Find the Survivor Riata and KD’s SFB 1000 together at NE 15th Street.<br>[Garage](progress/garage.md) · [27 stored builds](progress/garage-builds.md) |
+| [Wardrobe](progress/wardrobe.md) | Lucia owns 2,223/2,223 standard items plus 214 extras. Jason owns 2,084/2,089 plus 245 extras. Ten saved outfits each, with individual pieces and active looks listed.<br>[Lucia wardrobe](progress/wardrobe.md#lucia) · [Jason wardrobe](progress/wardrobe.md#jason) · [Body options](progress/wardrobe.md#optional-appearance-changes) |
+| [Vehicles](progress/vehicles.md) | 277 base and 281 standout discoveries. 166 base vehicles driven. Find the remaining 111 by class.<br>[Cars](progress/vehicles-01.md) · [Bikes](progress/vehicles-02.md) · [Watercraft](progress/vehicles-03.md) · [Aircraft](progress/vehicles-04.md) · [Service](progress/vehicles-05.md) · [Standouts](progress/vehicles-06.md) · [Vinyls](progress/vehicles-07.md) · [Driving history](progress/vehicles-08.md) |
+| [Weapons](progress/weapons.md) | 130/130 variants each. Jason still lacks the Hauners H-AT base gun. Check discovery and ownership independently.<br>[Guns](progress/weapons-01.md) · [Melee](progress/weapons-02.md) · [Explosives](progress/weapons-03.md) · [Variants](progress/weapons-04.md) · [Gun setups](progress/gun-setups.md) · [Weapon history](progress/weapon-history.md) |
+| [Animals](progress/animals.md) | 233 examined and 22 seen only. Find remaining species by group.<br>[Hunting](progress/animals-01.md) · [Fishing](progress/animals-02.md) · [Mammals](progress/animals-03.md) · [Cats & Dogs](progress/animals-04.md) · [Reptiles & Amphibians](progress/animals-05.md) · [Birds](progress/animals-06.md) · [Aquatic](progress/animals-07.md) · [Other](progress/animals-08.md) |
+| [Equipment](progress/equipment.md) | 12/12 acquired, including the metal detector, key cloner and dye pack jammer.<br>[Equipment](progress/equipment-01.md) |
+| [Collections](progress/collections.md) | 480 cards across 18 teams, 466 with Jason and 14 with Lucia. Includes Ahol, murals, exploration and underwater records.<br>[Collectible Cards](progress/collections-01.md) · [WAiNK Locations](progress/collections-02.md) · [Ahol Street Art](progress/collections-03.md) · [1010 Murals](progress/collections-04.md) · [Exploration](progress/collections-05.md) · [Kenton Treasures](progress/collections-06.md) |
+| [Activities](progress/activities.md) | 41 races won, 13 gold race challenges, 42 gold range results, 397 completed stunts, 42 drone routes under par and four completed games.<br>[Sports](progress/activities-01.md) · [Racing](progress/activities-02.md) · [Race Challenges](progress/activities-03.md) · [Shooting Ranges](progress/activities-04.md) · [Games](progress/activities-05.md) · [Stunts](progress/activities-06.md) · [Top Fun Drones](progress/activities-07.md) |
+| [Contacts](progress/contacts.md) | Ten progress contacts. Bret’s 15 target decks are complete, with 114 animals sold and $211,460 earned.<br>[Contacts](progress/contacts-01.md) |
+| [Gangs](progress/gangs.md) | 39 listed hideouts cleared and 94 loot slots taken. The separate progress counter reads 40.<br>[Kingfishers](progress/gangs-01.md) · [Kolt & Associates](progress/gangs-02.md) · [M7](progress/gangs-03.md) · [La Polilla Negra](progress/gangs-04.md) · [Final Chapter](progress/gangs-05.md) · [San4San](progress/gangs-06.md) · [PTT Youngin$](progress/gangs-07.md) · [Guardia Brothers](progress/gangs-08.md) · [Other criminals](progress/gangs-09.md) |
+| [Robberies](progress/robberies.md) | 171 businesses with 167 positive Fully hit flags. Check registers, vaults and safes separately.<br>[Convenience Stores](progress/robberies-01.md) · [Liquor Stores](progress/robberies-02.md) · [Fast Food Joints](progress/robberies-03.md) · [Jewelry Stores](progress/robberies-04.md) · [Pawn Shops](progress/robberies-05.md) · [ATMs](progress/robberies-06.md) · [Payday Loans](progress/robberies-07.md) · [Fleeca Banks](progress/robberies-08.md) · [ShoreFront Banks](progress/robberies-09.md) · [Lombanks](progress/robberies-10.md) · [Independent Banks](progress/robberies-11.md) |
+| [Challenges](progress/challenges.md) | 80/80 across eight groups, ten above the checklist target.<br>[Combat](progress/challenges-01.md) · [Criminal](progress/challenges-02.md) · [Exploration](progress/challenges-03.md) · [Fitness](progress/challenges-04.md) · [Shopping](progress/challenges-05.md) · [Sports](progress/challenges-06.md) · [Survival](progress/challenges-07.md) · [Vehicle](progress/challenges-08.md) |
+| [Story recap](progress/story-recap.md) | 100% story completion. Explore 442 records including optional tasks, withdrawn jobs and unoffered events.<br>[Prologue](progress/story-recap-01.md) · [Chapter 1](progress/story-recap-02.md) · [Chapter 2](progress/story-recap-03.md) · [Chapter 3](progress/story-recap-04.md) · [Chapter 4](progress/story-recap-05.md) · [Chapter 5](progress/story-recap-06.md) · [Unassigned](progress/story-recap-07.md) |
+| [Cheats](progress/cheats.md) | 61 menu unlocks across player, combat, vehicle spawns, environment and screen filters. Usage is separate.<br>[Player](progress/cheats-01.md) · [Combat](progress/cheats-02.md) · [Spawn Vehicle](progress/cheats-03.md) · [Environment](progress/cheats-04.md) · [Screen Filter](progress/cheats-05.md) |
 
 ## Reading the evidence
 

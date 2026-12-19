@@ -4,6 +4,20 @@
 
 41 individual races won, 13 gold race challenges, 42 gold shooting results and 397 completed stunts. All 42 drone routes beat par. The four games show completion.
 
+## What the totals include
+
+| Activity | Saved results |
+|---|---|
+| Sports | 100 hoops scored, 17 pool tables, seven opponent flags, two mini golf courses, three golf challenges, 35 fish species and 15 hunting decks. |
+| Racing | The six venue targets total 40. The individual list has 41 wins. Hit ’n’ Run VC stores ten unique wins against nine entries. |
+| Race challenges | Six Mud Club golds and seven other golds. Both Coal Roll and Red Headlights are unlocked. |
+| Shooting ranges | Rodgers has 24 gold results and 72 credits. Griffin has 18 gold results and 54 credits. Six courses unlocked at each. |
+| Games | Tenebrae Lux, Street Trash III Dezombifier, Time Jackers Rewind and Bang for Your Buck show completion. |
+| Stunts | 130 jumps, 202 bridges, 40 knife flights and 25 BASE jumps. |
+| Top Fun Drones | All 42 routes under par across 14 venues. |
+
+## Full results
+
 - [Sports](activities-01.md) · 153 records
 - [Racing](activities-02.md) · 41 records
 - [Race Challenges](activities-03.md) · 13 records

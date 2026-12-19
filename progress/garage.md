@@ -46,3 +46,7 @@ The saved properties-owned counter is **20** and matches the engine’s count of
 - Preset names come from identified catalogue matches. Unresolved preset labels are shown as **Unidentified preset**.
 - The report accounts for 27 of 27 vehicle records. Unresolved vehicle records and occupied spaces without a verified vehicle are 0 and 0, respectively.
 - Personal storage, impound lots, and vehicles seen in Progress are outside the garage occupancy totals. Registration and custom text are omitted.
+
+## Detailed breakdown
+
+[Compare all 27 stored builds](garage-builds.md) by preset, performance, fuel, dirt, paint, tires, window tint, protection, installed categories and radio.
