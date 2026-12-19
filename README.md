@@ -2,7 +2,7 @@
 
 **Whiteshark Gaming · PS5 · Decrypted story save · SARC0001**
 
-[Download SARC0001](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases/download/v1.0.0/SARC0001) · [Release history](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases) · [All 35 completion objectives](progress/checklist.md) · [What remains](#what-remains)
+[Download SARC0001](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases/download/v1.0.1/SARC0001) · [Release history](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases) · [All 35 completion objectives](progress/checklist.md) · [What remains](#what-remains)
 
 **100% stored and 100% recalculated.** The 999% name is our label for this edited, post-story save. The game records 100%. The play clock reads 240 h 06 min 29 s.
 
@@ -10,10 +10,11 @@
 |---|---|
 | Money | $1,964,266 in the bank and $2,000,000 in savings |
 | Vehicles | 277/277 base and 281/281 standout discoveries. 27 vehicles in storage including the two personal cars. |
-| Weapons | 130/130 variants held by each character. Both shooting ranges have gold across all 42 difficulties. |
+| Weapons | 57/57 guns, 130/130 variants and 4/4 explosives per character. Both shooting ranges have gold across all 42 difficulties. |
 | Activities | 397 stunts completed, 42 drone routes under par, 13 gold race challenges, four completed games |
 | Rewards | Coal Roll and Red Headlights marked unlocked. All six tracked vinyl flags are set. |
 | Collections | 480 cards held, 112 Ahol pieces, five 1010 murals, 33 underwater discoveries and 125 flamingos |
+| Animals | 255/255 discovered, full checklist credit. |
 | World | 39 cleared hideouts, 94 key loot slots taken, all 80 challenges complete |
 | Characters | Relationship 72, seven skill readings at 99 each, ten filled outfit slots each |
 
@@ -39,11 +40,10 @@ The separate [outfit editor and body changer](https://github.com/whiteshark-1975
 
 ## What remains
 
-[Open the item-by-item follow-up list](progress/remaining.md) for undriven vehicles, animals to examine and inventory gaps. These are optional goals after 100%.
+[Open the item-by-item follow-up list](progress/remaining.md) for undriven vehicles and wardrobe entries. These are optional goals after 100%.
 
 - **111 base vehicles** have no driven flag. Start with the [car list](progress/vehicles-01.md) and look for No under Driven.
-- **22 animals** are seen only. The [animal tables](progress/animals.md) distinguish those from the 233 examined entries.
-- **Jason** lacks five standard wardrobe entries and the Hauners H-AT base gun. Both characters still hold all 130 listed variants.
+- **Jason** lacks five standard wardrobe entries. See [wardrobe details](progress/wardrobe.md#jason).
 - **Story recap** includes optional, withdrawn and unoffered records. For discrepancies between objectives and individual records, see [counter notes](progress/checklist.md#where-counters-and-records-differ).
 
 ## Explore the save
@@ -57,8 +57,8 @@ Each section links to its individual records. Use Find in your browser to locate
 | [Garage](progress/garage.md) | 25 vehicles across 30 spaces, plus two personal vehicles. Find the Survivor Riata and KD’s SFB 1000 together at NE 15th Street.<br>[Garage](progress/garage.md) · [27 stored builds](progress/garage-builds.md) |
 | [Wardrobe](progress/wardrobe.md) | Lucia owns 2,223/2,223 standard items plus 214 extras. Jason owns 2,084/2,089 plus 245 extras. Ten saved outfits each, with individual pieces and active looks listed.<br>[Lucia wardrobe](progress/wardrobe.md#lucia) · [Jason wardrobe](progress/wardrobe.md#jason) · [Body options](progress/wardrobe.md#optional-appearance-changes) |
 | [Vehicles](progress/vehicles.md) | 277 base and 281 standout discoveries. 166 base vehicles driven. Find the remaining 111 by class.<br>[Cars](progress/vehicles-01.md) · [Bikes](progress/vehicles-02.md) · [Watercraft](progress/vehicles-03.md) · [Aircraft](progress/vehicles-04.md) · [Service](progress/vehicles-05.md) · [Standouts](progress/vehicles-06.md) · [Vinyls](progress/vehicles-07.md) · [Driving history](progress/vehicles-08.md) |
-| [Weapons](progress/weapons.md) | 130/130 variants each. Jason still lacks the Hauners H-AT base gun. Check discovery and ownership independently.<br>[Guns](progress/weapons-01.md) · [Melee](progress/weapons-02.md) · [Explosives](progress/weapons-03.md) · [Variants](progress/weapons-04.md) · [Gun setups](progress/gun-setups.md) · [Weapon history](progress/weapon-history.md) |
-| [Animals](progress/animals.md) | 233 examined and 22 seen only. Find remaining species by group.<br>[Hunting](progress/animals-01.md) · [Fishing](progress/animals-02.md) · [Mammals](progress/animals-03.md) · [Cats & Dogs](progress/animals-04.md) · [Reptiles & Amphibians](progress/animals-05.md) · [Birds](progress/animals-06.md) · [Aquatic](progress/animals-07.md) · [Other](progress/animals-08.md) |
+| [Weapons](progress/weapons.md) | Both characters hold all 57 gun entries, including standard and homing Hauners H-AT launchers, all 130 weapon variants and all four explosive entries.<br>[Guns](progress/weapons-01.md) · [Melee](progress/weapons-02.md) · [Explosives](progress/weapons-03.md) · [Variants](progress/weapons-04.md) · [Gun setups](progress/gun-setups.md) · [Weapon history](progress/weapon-history.md) |
+| [Animals](progress/animals.md) | 255/255 discovered with full checklist credit. Separate examination flags are listed by species.<br>[Hunting](progress/animals-01.md) · [Fishing](progress/animals-02.md) · [Mammals](progress/animals-03.md) · [Cats & Dogs](progress/animals-04.md) · [Reptiles & Amphibians](progress/animals-05.md) · [Birds](progress/animals-06.md) · [Aquatic](progress/animals-07.md) · [Other](progress/animals-08.md) |
 | [Equipment](progress/equipment.md) | 12/12 acquired, including the metal detector, key cloner and dye pack jammer.<br>[Equipment](progress/equipment-01.md) |
 | [Collections](progress/collections.md) | All 480 cards held across 18 teams, 466 with Jason and 14 with Lucia. Includes Ahol, murals, exploration and underwater records.<br>[Collectible Cards](progress/collections-01.md) · [WAiNK Locations](progress/collections-02.md) · [Ahol Street Art](progress/collections-03.md) · [1010 Murals](progress/collections-04.md) · [Exploration](progress/collections-05.md) · [Kenton Treasures](progress/collections-06.md) |
 | [Activities](progress/activities.md) | 41 races won, 13 gold race challenges, 42 gold range results, 397 completed stunts, 42 drone routes under par and four completed games.<br>[Sports](progress/activities-01.md) · [Racing](progress/activities-02.md) · [Race Challenges](progress/activities-03.md) · [Shooting Ranges](progress/activities-04.md) · [Games](progress/activities-05.md) · [Stunts](progress/activities-06.md) · [Top Fun Drones](progress/activities-07.md) |
@@ -75,10 +75,10 @@ This is a snapshot of a modified save. It cannot establish which actions were pl
 
 The [Whiteshark editor](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/releases/tag/dev-preview-07) uses a modified Save Garage engine by NotHGM. Thanks to Skiller for hash research and XenonKing for the pre-made outfit catalogue. This is an unofficial community save. No console sign-in, session metadata files or transfer tools are included.
 
-## Version 1.0.0 · 19 December 2026
+## Version 1.0.1 · 19 December 2026
 
-The original decrypted file was read on a working copy. All 82 sections parsed and the category audit checked 133 views. The released file was not edited for publication. In-game behavior has not been independently retested for every entry.
+The editor reopened the updated file. Only inventory changed across the 82 sections. The additions include experimental templates. Test on a spare PS5 slot before replacing progress. [Read the changes](CHANGELOG.md).
 
-- File size — 2,570,576 bytes
-- SHA-256 — `c84b09b46d4b684efa497225b8e41e8fad97f857a0704e4185724bc80aaa2b4d`
+- File size — 2,572,576 bytes
+- SHA-256 — `968a3f0f5469086f6eb27c249ccf91744375910ba908145ab24b4fc854ebf427`
 - [Change history](CHANGELOG.md)

@@ -60,7 +60,7 @@
 | Hillinger Boomer | Launchers | Yes | Owned | Owned | 0 | 0:00:17.066 | 0 | 0 |
 | Deever Tech GLR40 | Launchers | Yes | Owned | Owned | 23 | 0:08:56.080 | 162 | 29 |
 | Hauners H-AT | Launchers · Standard | Yes | Owned | Owned | 0 | 0:00:20.190 | 0 | 0 |
-| Hauners H-AT | Additional records · Homing | Yes | Owned | Absent | 4 | 0:00:47.204 | 5 | 3 |
+| Hauners H-AT | Additional records · Homing | Yes | Owned | Owned | 4 | 0:00:47.204 | 5 | 3 |
 | Arras Bullhead | Additional records | Yes | Owned | Owned | 3 | 0:00:00.000 | 0 | 6 |
 | Arras Flasher | Additional records | Yes | Owned | Owned | 0 | 0:00:00.000 | 0 | 0 |
 | Coil Shocker | Additional records | Yes | Owned | Owned | 0 | 0:00:00.000 | 0 | 1 |

@@ -1,5 +1,18 @@
 # Save history
 
+## 999% Story Save v1.0.1 · PS5
+
+- Jason now has the homing Hauners H-AT alongside the standard launcher, plus the Pool Cue.
+- Both characters gained a Crowbar, two shovel records, a Sledgehammer, a Pipe Wrench and a golf driver. Lucia also gained a Claw Hammer. Jason already had a hammer and both already had a Switchblade.
+- Reopened the export and verified 57 gun entries, 130 variants and four explosives per character. All prior gun setups were preserved.
+- All 255 animal entries were already discovered. The separate Examined flag was incorrectly listed as unfinished work. Animal records are unchanged.
+
+Only the inventory section changed. The new entries include experimental item templates. In-game equipment and persistence still need PS5 testing. A golf driver is sports gear and its presence cannot establish melee Golf Club availability.
+
+Back up your current session. Download the loose SARC0001 asset and test in a spare slot. [Inventory details](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/blob/v1.0.1/progress/weapons.md) · [Previous release](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases/tag/v1.0.0)
+
+SHA-256 `968a3f0f5469086f6eb27c249ccf91744375910ba908145ab24b4fc854ebf427`
+
 ## [1.0.0](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases/tag/v1.0.0) · 19 December 2026
 
 Initial release of Whiteshark’s 999% story save. This version establishes the baseline for future comparisons. The attached SARC0001 has 100% completion, all 130 variants for both characters, all 480 cards held and all 397 stunts completed.

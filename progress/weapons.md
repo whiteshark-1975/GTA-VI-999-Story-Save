@@ -2,7 +2,7 @@
 
 # Weapons
 
-Jason and Lucia each hold all 130 catalogued variants. Among the 57 gun rows, Jason lacks the Hauners H-AT. Discovery, current ownership, marked new and kit collection are independent.
+Both characters hold all 57 gun entries, including standard and homing Hauners H-AT launchers, all 130 weapon variants and all four explosive entries. Discovery, current ownership, marked new and kit collection are independent.
 
 - [Guns](weapons-01.md) · 57 records
 - [Melee](weapons-02.md) · 20 records
@@ -17,10 +17,12 @@ The table counts owned rows, including additional melee records. Inventory copie
 
 | Group | Entries | Discovered | Lucia owns | Jason owns |
 | --- | --- | --- | --- | --- |
-| Guns | 57 | 57 | 57 | 56 |
-| Melee | 20 | 20 | 12 | 11 |
+| Guns | 57 | 57 | 57 | 57 |
+| Melee · exact ID matches | 20 | 20 | 16 | 16 |
 | Explosives | 4 | 4 | 4 | 4 |
 | Variants | 130 | 130 | 130 | 130 |
+
+Four melee progress IDs differ from inventory item IDs. See [the item-level comparison](weapons-02.md) for the Switchblade, hammers, Pipe Wrench and golf equipment.
 
 ### [Guns](weapons-01.md) by class
 
@@ -36,7 +38,7 @@ The table counts owned rows, including additional melee records. Inventory copie
 | Small game rifles | 1 | 1 | 1 |
 | Heavy | 2 | 2 | 2 |
 | Launchers | 3 | 3 | 3 |
-| Additional records | 4 | 4 | 3 |
+| Additional records | 4 | 4 | 4 |
 
 ### [Variants](weapons-04.md) by class
 
@@ -52,4 +54,4 @@ The table counts owned rows, including additional melee records. Inventory copie
 | Heavy | 2 | 2 | 2 | 2 | 1 |
 | Melee | 9 | 9 | 9 | 8 | 2 |
 
-Both characters have 130 variants. Of those entries, 103 are marked new and 30 have a collected kit flag. A variant can be held without its kit being marked collected. Jason’s missing Hauners H-AT is a base gun.
+Both characters have 130 variants. Of those entries, 103 are marked new and 30 have a collected kit flag. A variant can be held without its kit being marked collected. Both launcher types are present for both characters.

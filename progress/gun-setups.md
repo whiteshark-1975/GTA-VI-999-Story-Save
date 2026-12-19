@@ -2,7 +2,7 @@
 
 # Gun setup by character
 
-Preview 07 exposes 126 setup records across 54 of 57 gun rows. The Arras Bullhead, Arras Flasher and Coil Shocker have no setup panel on this file. Copies marked **Unowned weapon slot** are included for comparison. They do not prove ownership.
+Preview 07 exposes 127 setup records across 54 of 57 gun rows. The Arras Bullhead, Arras Flasher and Coil Shocker have no setup panel on this file. Copies marked **Unowned weapon slot** are included for comparison. They do not prove ownership.
 
 Each row describes one kit. The last column lists resolved fitted values, including finishes where available. Empty fittings, unchanged options, shop offers and unidentified values are omitted. Fixed variants can have no individual fittings.
 
@@ -665,15 +665,16 @@ Each row describes one kit. The last column lists resolved fitted values, includ
 | Lucia | — | Standard kit | Yes | Standard | Internal metal — Polished Gold · Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown · Frame — Standard · Barrel — 12" Standard · Stock — Standard · Underbarrel — Aftermath Tactical |
 | Jason | — | Standard kit | Yes | Standard | Frame — Standard · Barrel — 12" Standard · Stock — Standard · Underbarrel — Aftermath Tactical |
 
-## Hauners H-AT
+## Hauners H-AT · Standard
 
 | Character | Slot status | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | Primary metal — Polished Gold · Secondary metal — Polished Gold · Tertiary metal — Polished Gold · Secondary synthetic — Coatrez Metallic · Dark Bronze Brown |
 | Jason | — | Standard kit | Yes | Standard | — |
 
-## Hauners H-AT
+## Hauners H-AT · Homing
 
 | Character | Slot status | Kit | Active | Type | Identified fittings |
 | --- | --- | --- | --- | --- | --- |
 | Lucia | — | Standard kit | Yes | Standard | — |
+| Jason | — | Standard kit | Yes | Standard | — |

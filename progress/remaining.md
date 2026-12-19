@@ -121,52 +121,6 @@ These lists describe the saved flags and inventory at release. They do not imply
 | Service | Taxi |
 
 
-## Animals seen but not examined · 22
-
-| Category | Name |
-|---|---|
-| Hunting | Albino American Alligator |
-| Hunting | American Alligator |
-| Hunting | American Crocodile |
-| Hunting | Green Iguana |
-| Hunting | Leonida Wild Turkey |
-| Hunting | Spotted Wild Boar |
-| Hunting | Whitetail Deer |
-| Hunting | Wild Boar |
-| Hunting | Unique Black Bear |
-| Hunting | Unique Crocodile |
-| Hunting | Unique Panther |
-| Fishing | Atlantic Spadefish |
-| Fishing | ATLANTIC SPANISH MACKEREL |
-| Fishing | Bluestriped Grunt |
-| Fishing | Channel Catfish |
-| Fishing | Littlehead Porgy |
-| Fishing | Stoplight Parrotfish |
-| Fishing | Yellowtail Snapper |
-| Mammals | Holstein Cattle |
-| Cats &amp; Dogs | Ginger Longhair |
-| Cats &amp; Dogs | GERMAN SHEPHERD |
-| Cats &amp; Dogs | Yorkshire Terrier |
-
-
-## Base weapons absent from a character’s inventory
-
-Both characters have every catalogued variant. The editor lists two separate Shovel records.
-
-| Category | Name | Lucia | Jason |
-|---|---|---|---|
-| Guns | Hauners H-AT | Owned | Absent |
-| Melee | Golf Club | Absent | Absent |
-| Melee | Hammer | Absent | Absent |
-| Melee | Pipe Wrench | Absent | Absent |
-| Melee | Pool Cue | Owned | Absent |
-| Melee | Switchblade | Absent | Absent |
-| Melee | Crowbar | Absent | Absent |
-| Melee | Shovel | Absent | Absent |
-| Melee | Shovel | Absent | Absent |
-| Melee | Sledgehammer | Absent | Absent |
-
-
 ## Jason’s five missing standard wardrobe items
 
 - Jason Blue Surgeon Gloves
