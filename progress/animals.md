@@ -2,7 +2,7 @@
 
 # Animals
 
-All 255 animal entries are discovered. The animal checklist has full credit. The separate Examined flag is set on 233 entries. The other 22 entries also count as discovered. These flags alone cannot identify missing scans or distinguish sex and age variants.
+All 255 animal entries are discovered and have the Examined flag. The animal checklist has full credit. These flags do not track photographs.
 
 - [Hunting](animals-01.md) · 61 records
 - [Fishing](animals-02.md) · 35 records

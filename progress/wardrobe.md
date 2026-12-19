@@ -2614,7 +2614,7 @@ The wardrobe has **2,457 distinct item records** in all. 3 entries outside categ
 
 ## Jason
 
-**2,084 of 2,089 standard catalogue items** owned, plus **245 identified items** from the wider item database.
+**2,089 of 2,089 standard catalogue items** owned, plus **245 identified items** from the wider item database.
 
 **Currently worn.** A separate active look is worn. Regular Fit Jeans (Faded Gray), style 45, colour 33, Eris Rise Low (Black, White & Olive), style 57, colour 15, Crome Boxy T-Shirt (Black), style 41, colour 29, Crowex Octane 'Kaleidoscope' (Gold & Sapphire), style 2, colour 3.
 
@@ -2641,22 +2641,22 @@ The wardrobe has **2,457 distinct item records** in all. 3 entries outside categ
 | --- | ---: | ---: | ---: | ---: |
 | Bottoms | 351 | 351 | 19 | 370 |
 | Eyewear | 147 | 147 | 21 | 168 |
-| Gloves | 1 | 2 | 0 | 1 |
-| Hats | 178 | 180 | 24 | 202 |
+| Gloves | 2 | 2 | 0 | 2 |
+| Hats | 180 | 180 | 24 | 204 |
 | Headphones | 4 | 4 | 8 | 12 |
 | Helmets | 14 | 14 | 9 | 23 |
 | Jewellery | 33 | 33 | 12 | 45 |
-| Masks & wraps | 38 | 39 | 14 | 52 |
+| Masks & wraps | 39 | 39 | 14 | 53 |
 | Other | 2 | 2 | 2 | 4 |
 | Piercings | 1 | 1 | 3 | 4 |
 | Shoes | 404 | 404 | 47 | 451 |
 | Socks | 2 | 2 | 0 | 2 |
-| Tops | 877 | 878 | 72 | 949 |
+| Tops | 878 | 878 | 72 | 950 |
 | Underwear | 9 | 9 | 0 | 9 |
 | Watches | 23 | 23 | 14 | 37 |
-| **Total** | **2,084** | **2,089** | **245** | **2,329** |
+| **Total** | **2,089** | **2,089** | **245** | **2,334** |
 
-The wardrobe has **2,372 distinct item records** in all. 26 entries outside categorized inventory have a verified name, and 17 remain unidentified.
+The wardrobe has **2,377 distinct item records** in all. 26 entries outside categorized inventory have a verified name, and 17 remain unidentified.
 
 <details>
 <summary>Other named wardrobe records</summary>
@@ -3241,14 +3241,15 @@ The wardrobe has **2,372 distinct item records** in all. 26 entries outside cate
 </details>
 
 <details>
-<summary>Gloves · 1 owned</summary>
+<summary>Gloves · 2 owned</summary>
 
+- Jason Blue Surgeon Gloves
 - Mayhem Racing Gloves (Black Skull Print & Orange), style 1, colour 2
 
 </details>
 
 <details>
-<summary>Hats · 202 owned</summary>
+<summary>Hats · 204 owned</summary>
 
 - 'J' Baseball Cap (Vibrant Magenta), style 8, colour 4
 - Adorn Tied Bandana (Black Paisley)
@@ -3374,6 +3375,7 @@ The wardrobe has **2,372 distinct item records** in all. 26 entries outside cate
 - PG Raceway Cap (Black & White), style 6, colour 2
 - Phil's Ammu-Nation Cap (Black), style 1, colour 23
 - Phil's Ammu-Nation Cap (Deep Olive), style 1, colour 24
+- Police cap (costume)
 - Pollo Diablo Cap (Light Teal & Yellow Mesh), style 6, colour 34
 - Probe This Cap (Black & Yellow), style 6, colour 15
 - Quickscope Cap (Deep Gray), style 1, colour 43
@@ -3423,6 +3425,7 @@ The wardrobe has **2,372 distinct item records** in all. 26 entries outside cate
 - Three Sheets Hat (Beige), style 5, colour 1
 - Tied Headband (Tricolor Camo), style 0, colour 1
 - Tuff Baseball Cap (White & Black), style 9, colour 7
+- Uniform cap, style 2, colour 2, variant 1
 - US Flag Cap (Blue-Green Camo), style 8, colour 33
 - VC Flamingos Cap (Faded Black), style 1, colour 9, variant 33
 - VC Graphic Cap (Black), style 8, colour 23
@@ -3554,7 +3557,7 @@ The wardrobe has **2,372 distinct item records** in all. 26 entries outside cate
 </details>
 
 <details>
-<summary>Masks & wraps · 52 owned</summary>
+<summary>Masks & wraps · 53 owned</summary>
 
 - 1 Hole Ski Mask (Black Rib Knit)
 - 1 Hole Ski Mask (Blood Red Skull Stack)
@@ -3607,6 +3610,7 @@ The wardrobe has **2,372 distinct item records** in all. 26 entries outside cate
 - Reel Neck Gaiter (Blue Abstract Scales), style 0, colour 2, variant 555
 - Reel Neck Gaiter (Gray Moss Abstract Scales), style 0, colour 1, variant 151
 - Senator Mask (Peach Beige), style 63, colour 1
+- Senator Mask, style 63, colour 2, variant 1
 - Surgical Mask (Light Blue), style 0, colour 1
 
 </details>
@@ -4097,7 +4101,7 @@ The wardrobe has **2,372 distinct item records** in all. 26 entries outside cate
 </details>
 
 <details>
-<summary>Tops · 949 owned</summary>
+<summary>Tops · 950 owned</summary>
 
 - 247 Big Chug T-Shirt (Light Pink), style 24, colour 20
 - 247 Chuggernaut T-Shirt (White), style 24, colour 21
@@ -4736,6 +4740,7 @@ The wardrobe has **2,372 distinct item records** in all. 26 entries outside cate
 - Phil's Ammu-Nation Tank (White), style 1, colour 89
 - Pißtol Pack'n Graphic T-Shirt (Black), style 35, colour 13
 - Pißwasser T-Shirt (Worn White), style 13, colour 25
+- Police duty shirt (costume)
 - Polo Sweatshirt (Black), style 16, colour 1
 - Polo Sweatshirt (Navy), style 16, colour 9
 - Polo Sweatshirt (White), style 16, colour 8

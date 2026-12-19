@@ -1,5 +1,18 @@
 # Save history
 
+## 999% Story Save v1.0.2 · PS5
+
+This edition builds on the original SARC0001 and retains the weapon additions from v1.0.1. All 35 checklist objectives already had full credit.
+
+- Set the remaining 111 base vehicle Driven flags. All 277 base vehicles and 281 standouts now have both discovery and driving credit.
+- Set 75 standout and 100 weapon variant kit flags. All 254 available standout kit flags and 130 variant kit flags are set. No kit flag is reported for the other 27 standouts.
+- Set the remaining 22 Examined flags. All 255 animals were already discovered.
+- Added Jason’s five remaining standard clothing entries, including the Blue Surgeon Gloves story item. The 20 saved outfits and both active looks are unchanged.
+
+The editor verified the file after reopening. Saved flags describe edited progress. They do not prove manual play, shop compatibility or in-game persistence. Test on a spare slot. [Previous version](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases/tag/v1.0.1)
+
+SHA-256 `584e2a1c8c21d12ec6cbe801bb375ee0ef32b67d219dac0f46bd8c2b9bbb0a6b`
+
 ## 999% Story Save v1.0.1 · PS5
 
 - Jason now has the homing Hauners H-AT alongside the standard launcher, plus the Pool Cue.

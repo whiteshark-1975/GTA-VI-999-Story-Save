@@ -16,23 +16,23 @@
 | Diamond Jubilee | Ultra Luxe | Yes | Yes | Yes |
 | Dolce Vita RSX | Ultra Luxe | Yes | Yes | Yes |
 | Dragonfly Volatus | Ultra Luxe | Yes | Yes | Yes |
-| Dragon Gate Furia | Ultra Luxe | Yes | Yes | No |
+| Dragon Gate Furia | Ultra Luxe | Yes | Yes | Yes |
 | Fatstaks Dubsta | Ultra Luxe | Yes | Yes | Yes |
 | Gentrifier Comet | Ultra Luxe | Yes | Yes | — |
 | Honeycomb Emerus | Ultra Luxe | Yes | Yes | Yes |
-| Mosaic Dibnah | Ultra Luxe | Yes | Yes | No |
+| Mosaic Dibnah | Ultra Luxe | Yes | Yes | Yes |
 | Purple Drank Emerus | Ultra Luxe | Yes | Yes | Yes |
-| Raul's Tempesta | Ultra Luxe | Yes | Yes | No |
+| Raul's Tempesta | Ultra Luxe | Yes | Yes | Yes |
 | Royal Ruby Emerus | Ultra Luxe | Yes | Yes | Yes |
 | Typhoon Squalo | Ultra Luxe | Yes | Yes | — |
 | Preziosa Cheetah | Ultra Luxe | Yes | Yes | Yes |
-| Bareback Cypher | Street Racer | Yes | Yes | No |
-| Black Widow Emerus | Street Racer | Yes | Yes | No |
-| Bloodless Jugular | Street Racer | Yes | Yes | No |
-| Chameleon Elegy | Street Racer | Yes | Yes | No |
-| Drifter Elegy | Street Racer | Yes | Yes | No |
-| Hornet Growler | Street Racer | Yes | Yes | No |
-| Kinetic Dominator | Street Racer | Yes | Yes | No |
+| Bareback Cypher | Street Racer | Yes | Yes | Yes |
+| Black Widow Emerus | Street Racer | Yes | Yes | Yes |
+| Bloodless Jugular | Street Racer | Yes | Yes | Yes |
+| Chameleon Elegy | Street Racer | Yes | Yes | Yes |
+| Drifter Elegy | Street Racer | Yes | Yes | Yes |
+| Hornet Growler | Street Racer | Yes | Yes | Yes |
+| Kinetic Dominator | Street Racer | Yes | Yes | Yes |
 | Lagoon Schafter | Street Racer | Yes | Yes | Yes |
 | Mojito Tempesta | Street Racer | Yes | Yes | Yes |
 | Moses' Sultan | Street Racer | Yes | Yes | — |
@@ -43,23 +43,23 @@
 | Vice Vinyl Coquette | Street Racer | Yes | Yes | Yes |
 | Yago's Elegy | Street Racer | Yes | Yes | — |
 | Venturas Blvd Elegy | Street Racer | Yes | Yes | Yes |
-| Murica Dominator | Stock Car | Yes | Yes | No |
-| Battler Picador | Stock Car | Yes | Yes | No |
-| Blue Drake Penumbra | Stock Car | Yes | Yes | No |
+| Murica Dominator | Stock Car | Yes | Yes | Yes |
+| Battler Picador | Stock Car | Yes | Yes | Yes |
+| Blue Drake Penumbra | Stock Car | Yes | Yes | Yes |
 | Burning Cypher | Stock Car | Yes | Yes | Yes |
-| Darkling Dominator | Stock Car | Yes | Yes | No |
+| Darkling Dominator | Stock Car | Yes | Yes | Yes |
 | Seaspray Emerus | Stock Car | Yes | Yes | Yes |
-| Status RSX | Stock Car | Yes | Yes | No |
+| Status RSX | Stock Car | Yes | Yes | Yes |
 | Burnished Alvino | Race Bikes | Yes | Yes | Yes |
-| Crushed Velvet Double-T | Race Bikes | Yes | Yes | No |
-| Emilio's Lectro | Race Bikes | Yes | Yes | No |
+| Crushed Velvet Double-T | Race Bikes | Yes | Yes | Yes |
+| Emilio's Lectro | Race Bikes | Yes | Yes | Yes |
 | Highwayman Sanchez | Race Bikes | Yes | Yes | — |
 | KD's SFB 1000 | Race Bikes | Yes | Yes | — |
-| Memorial Sanchez | Race Bikes | Yes | Yes | No |
-| Pacific Manchez | Race Bikes | Yes | Yes | No |
-| Pharaoh Sanchez | Race Bikes | Yes | Yes | No |
+| Memorial Sanchez | Race Bikes | Yes | Yes | Yes |
+| Pacific Manchez | Race Bikes | Yes | Yes | Yes |
+| Pharaoh Sanchez | Race Bikes | Yes | Yes | Yes |
 | Royal Sanchez | Race Bikes | Yes | Yes | Yes |
-| Smokescreen Carbon RS | Race Bikes | Yes | Yes | No |
+| Smokescreen Carbon RS | Race Bikes | Yes | Yes | Yes |
 | Tropical Manchez | Race Bikes | Yes | Yes | Yes |
 | Apocalypse Stallion | Demolition Derby | Yes | Yes | Yes |
 | Cheshire Rebel | Demolition Derby | Yes | Yes | Yes |
@@ -70,7 +70,7 @@
 | Love Buggy Outlaw | Mudder | Yes | Yes | — |
 | Mud Crasher Rancher | Mudder | Yes | Yes | Yes |
 | Sunset Sanchez | Mudder | Yes | Yes | Yes |
-| Tormentor Street Blazer | Mudder | Yes | Yes | No |
+| Tormentor Street Blazer | Mudder | Yes | Yes | Yes |
 | Venomous Marshall | Mudder | Yes | Yes | Yes |
 | Wyman's '67 Dominator Buggy | Mudder | Yes | Yes | Yes |
 | Blue Silk Walton | Donks | Yes | Yes | Yes |
@@ -78,8 +78,8 @@
 | Charred Toros | Donks | Yes | Yes | — |
 | Peppermint Stanier | Donks | Yes | Yes | Yes |
 | Pink Gin Tulip | Donks | Yes | Yes | Yes |
-| Cereza Manana | Lowriders | Yes | Yes | No |
-| Seafoam Picador | Lowriders | Yes | Yes | No |
+| Cereza Manana | Lowriders | Yes | Yes | Yes |
+| Seafoam Picador | Lowriders | Yes | Yes | Yes |
 | Sunrise Emperor | Lowriders | Yes | Yes | Yes |
 | Teniente Manana | Lowriders | Yes | Yes | Yes |
 | Verdant Buccaneer | Lowriders | Yes | Yes | — |
@@ -93,33 +93,33 @@
 | Red Hot Hustler | Hot Rods | Yes | Yes | Yes |
 | Rocket Slamvan | Hot Rods | Yes | Yes | Yes |
 | Turbo Ruiner | Hot Rods | Yes | Yes | Yes |
-| Anarchist Dominator | Ripped &amp; Shredded | Yes | Yes | No |
+| Anarchist Dominator | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Blazin' Phoenix | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Bloodbath Phoenix | Ripped &amp; Shredded | Yes | Yes | — |
-| Bullion Gauntlet | Ripped &amp; Shredded | Yes | Yes | No |
+| Bullion Gauntlet | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Cherry Bomb Chino | Ripped &amp; Shredded | Yes | Yes | Yes |
-| Citrus Ganado | Ripped &amp; Shredded | Yes | Yes | No |
+| Citrus Ganado | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Devil's Rope Gauntlet | Ripped &amp; Shredded | Yes | Yes | — |
-| Emancipator Stallion | Ripped &amp; Shredded | Yes | Yes | No |
+| Emancipator Stallion | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Firebug Dominator | Ripped &amp; Shredded | Yes | Yes | — |
-| Martha's Vamos | Ripped &amp; Shredded | Yes | Yes | No |
+| Martha's Vamos | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Revenant Gauntlet | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Soaring Phoenix | Ripped &amp; Shredded | Yes | Yes | Yes |
 | Axanthic Transgressor | Ripped &amp; Shredded · Wyman’s Classic Car Collection | Yes | Yes | — |
-| Applesauce Bobcat | Retro | Yes | Yes | No |
-| Beast Chino | Retro | Yes | Yes | No |
-| Class Act Comet | Retro | Yes | Yes | No |
-| Dogfight FCR | Retro | Yes | Yes | No |
-| Grady's Slamvan | Retro | Yes | Yes | No |
-| Holdout Sungrazer | Retro | Yes | Yes | No |
+| Applesauce Bobcat | Retro | Yes | Yes | Yes |
+| Beast Chino | Retro | Yes | Yes | Yes |
+| Class Act Comet | Retro | Yes | Yes | Yes |
+| Dogfight FCR | Retro | Yes | Yes | Yes |
+| Grady's Slamvan | Retro | Yes | Yes | Yes |
+| Holdout Sungrazer | Retro | Yes | Yes | Yes |
 | Kyle's Mallard | Retro | Yes | Yes | Yes |
 | Magma Cliffhanger | Retro | Yes | Yes | Yes |
 | Meteor Duster | Retro | Yes | Yes | Yes |
-| Obsidian Sovereign | Retro | Yes | Yes | No |
-| Oubliette Coquette | Retro | Yes | Yes | No |
+| Obsidian Sovereign | Retro | Yes | Yes | Yes |
+| Oubliette Coquette | Retro | Yes | Yes | Yes |
 | Peacock Sovereign | Retro | Yes | Yes | Yes |
-| Raul's Coquette Classic | Retro | Yes | Yes | No |
-| Sal's Chino | Retro | Yes | Yes | No |
+| Raul's Coquette Classic | Retro | Yes | Yes | Yes |
+| Sal's Chino | Retro | Yes | Yes | Yes |
 | Silver Bullet Mallard | Retro | Yes | Yes | Yes |
 | Spiderweb Coquette | Retro | Yes | Yes | Yes |
 | Springtime Sungrazer | Retro | Yes | Yes | Yes |
@@ -127,7 +127,7 @@
 | Endurance Mamba GT | Retro · Wyman’s Classic Car Collection | Yes | Yes | — |
 | Revival Kit Car | Retro · Wyman’s Classic Car Collection | Yes | Yes | — |
 | Blood Moon Bandito | All Terrain | Yes | Yes | — |
-| Bret's Rebel | All Terrain | Yes | Yes | No |
+| Bret's Rebel | All Terrain | Yes | Yes | Yes |
 | Chrome Street Blazer | All Terrain | Yes | Yes | Yes |
 | Cultivator Sandking | All Terrain | Yes | Yes | — |
 | Dirt Rocket Zombie Bobber | All Terrain | Yes | Yes | Yes |
@@ -145,7 +145,7 @@
 | Survivor Riata | All Terrain · Wyman’s Classic Car Collection | Yes | Yes | Yes |
 | Driveshaft Journey | Driveshaft Famous | Yes | Yes | Yes |
 | Driveshaft Marshall | Driveshaft Famous | Yes | Yes | Yes |
-| Driveshaft Devanity | Driveshaft Famous | Yes | Yes | No |
+| Driveshaft Devanity | Driveshaft Famous | Yes | Yes | Yes |
 | Driveshaft Banshee | Driveshaft Famous | Yes | Yes | Yes |
 | Driveshaft Sovereign | Driveshaft Famous | Yes | Yes | Yes |
 | Driveshaft Youga | Driveshaft Famous | Yes | Yes | Yes |
@@ -195,58 +195,58 @@
 | Seashell Boomazoom | Girlypop | Yes | Yes | Yes |
 | She's All That Blista | Girlypop | Yes | Yes | Yes |
 | Vanessa's Growler | Girlypop | Yes | Yes | Yes |
-| 1776 Phantom | Patriot | Yes | Yes | No |
-| Allegiance Dorado | Patriot | Yes | Yes | No |
-| Beer Buggy Bandito | Patriot | Yes | Yes | No |
+| 1776 Phantom | Patriot | Yes | Yes | Yes |
+| Allegiance Dorado | Patriot | Yes | Yes | Yes |
+| Beer Buggy Bandito | Patriot | Yes | Yes | Yes |
 | Beer Monster Marshall | Patriot | Yes | Yes | Yes |
-| Henshaw Rhode | Patriot | Yes | Yes | No |
-| Independence Boomazoom | Patriot | Yes | Yes | No |
+| Henshaw Rhode | Patriot | Yes | Yes | Yes |
+| Independence Boomazoom | Patriot | Yes | Yes | Yes |
 | Old Glory Caracara | Patriot | Yes | Yes | Yes |
 | Revolutionary Azure | Patriot | Yes | Yes | Yes |
-| Sweet Land Caddy | Patriot | Yes | Yes | No |
-| Shining Sea Squalo | Patriot | Yes | Yes | No |
+| Sweet Land Caddy | Patriot | Yes | Yes | Yes |
+| Shining Sea Squalo | Patriot | Yes | Yes | Yes |
 | Truth &amp; Justice Caracara | Patriot | Yes | Yes | — |
 | Born Free Deviant | Patriot · Wyman’s Classic Car Collection | Yes | Yes | — |
-| Big Game Airboat | Swamp Style | Yes | Yes | No |
+| Big Game Airboat | Swamp Style | Yes | Yes | Yes |
 | Bogskimmer Sea Sparrow | Swamp Style | Yes | Yes | Yes |
-| Camo Caddy | Swamp Style | Yes | Yes | No |
+| Camo Caddy | Swamp Style | Yes | Yes | Yes |
 | Dr Sheehan's Airboat | Swamp Style | Yes | Yes | Yes |
 | Gator Shack Bison | Swamp Style | Yes | Yes | Yes |
 | Kowaachobee Airboat | Swamp Style | Yes | Yes | Yes |
 | Naughty Boy Airboat | Swamp Style | Yes | Yes | Yes |
-| Spec Ops Boomazoom | Swamp Style | Yes | Yes | No |
-| Swampy Sal's Caddy | Swamp Style | Yes | Yes | No |
-| Will O' The Wisp Airboat | Swamp Style | Yes | Yes | No |
+| Spec Ops Boomazoom | Swamp Style | Yes | Yes | Yes |
+| Swampy Sal's Caddy | Swamp Style | Yes | Yes | Yes |
+| Will O' The Wisp Airboat | Swamp Style | Yes | Yes | Yes |
 | Beer Nuts Yosemite | Leonida Man | Yes | Yes | Yes |
-| Berserker Sanchez | Leonida Man | Yes | Yes | No |
+| Berserker Sanchez | Leonida Man | Yes | Yes | Yes |
 | Big Cat Furia | Leonida Man | Yes | Yes | Yes |
-| Black Dragon Mallard | Leonida Man | Yes | Yes | No |
-| Black Dragon Maverick | Leonida Man | Yes | Yes | No |
-| Busted Cheater Rebel | Leonida Man | Yes | Yes | No |
+| Black Dragon Mallard | Leonida Man | Yes | Yes | Yes |
+| Black Dragon Maverick | Leonida Man | Yes | Yes | Yes |
+| Busted Cheater Rebel | Leonida Man | Yes | Yes | Yes |
 | Celebration Caddy | Leonida Man | Yes | Yes | Yes |
-| Cellerica Caddy | Leonida Man | Yes | Yes | No |
-| Donk Boomazoom | Leonida Man | Yes | Yes | No |
-| Donk Caddy | Leonida Man | Yes | Yes | No |
-| Donk Verus | Leonida Man | Yes | Yes | No |
+| Cellerica Caddy | Leonida Man | Yes | Yes | Yes |
+| Donk Boomazoom | Leonida Man | Yes | Yes | Yes |
+| Donk Caddy | Leonida Man | Yes | Yes | Yes |
+| Donk Verus | Leonida Man | Yes | Yes | Yes |
 | DIY Chavos | Leonida Man | Yes | Yes | Yes |
 | Erotic Journey | Leonida Man | Yes | Yes | Yes |
-| Flamingo Bobcat | Leonida Man | Yes | Yes | No |
+| Flamingo Bobcat | Leonida Man | Yes | Yes | Yes |
 | Finns Reclaimer | Leonida Man | Yes | Yes | Yes |
 | Ghosts Exposed Parkland | Leonida Man | Yes | Yes | Yes |
-| Lowrider Boomazoom | Leonida Man | Yes | Yes | No |
-| Lowrider Caddy | Leonida Man | Yes | Yes | No |
+| Lowrider Boomazoom | Leonida Man | Yes | Yes | Yes |
+| Lowrider Caddy | Leonida Man | Yes | Yes | Yes |
 | Monster Futo | Leonida Man | Yes | Yes | Yes |
-| Myways Manchez | Leonida Man | Yes | Yes | No |
+| Myways Manchez | Leonida Man | Yes | Yes | Yes |
 | Audacity Sanchez | Leonida Man | Yes | Yes | — |
 | Audacity Sandking | Leonida Man | Yes | Yes | — |
-| Partytime Caddy | Leonida Man | Yes | Yes | No |
-| Preacher's Moocher | Leonida Man | Yes | Yes | No |
+| Partytime Caddy | Leonida Man | Yes | Yes | Yes |
+| Preacher's Moocher | Leonida Man | Yes | Yes | Yes |
 | Punk Putter Caddy | Leonida Man | Yes | Yes | Yes |
 | Rudolph Tao | Leonida Man | Yes | Yes | Yes |
-| Speedy Boomazoom | Leonida Man | Yes | Yes | No |
+| Speedy Boomazoom | Leonida Man | Yes | Yes | Yes |
 | Truther Burrito | Leonida Man | Yes | Yes | — |
 | Westbound Azure | Leonida Man | Yes | Yes | Yes |
-| Yesteryear Boomazoom | Leonida Man | Yes | Yes | No |
+| Yesteryear Boomazoom | Leonida Man | Yes | Yes | Yes |
 | Ahol Blista | Fine Art | Yes | Yes | Yes |
 | Circles of Hell Youga | Fine Art | Yes | Yes | — |
 | Dot Matrix Dibnah | Fine Art | Yes | Yes | Yes |
@@ -277,14 +277,14 @@
 | Jackals Sanchez | Clout Chaser | Yes | Yes | Yes |
 | Narcos Cavalcade | Clout Chaser | Yes | Yes | Yes |
 | Rainbow Ripple L20S | Clout Chaser | Yes | Yes | Yes |
-| Candyman Scorcher | Pedal Power | Yes | Yes | No |
-| Ghost Cruiser | Pedal Power | Yes | Yes | No |
-| Glacier Erode | Pedal Power | Yes | Yes | No |
+| Candyman Scorcher | Pedal Power | Yes | Yes | Yes |
+| Ghost Cruiser | Pedal Power | Yes | Yes | Yes |
+| Glacier Erode | Pedal Power | Yes | Yes | Yes |
 | Immortal BMX | Pedal Power | Yes | Yes | Yes |
-| Midsummer Erode | Pedal Power | Yes | Yes | No |
-| Millionaire BMX | Pedal Power | Yes | Yes | No |
+| Midsummer Erode | Pedal Power | Yes | Yes | Yes |
+| Millionaire BMX | Pedal Power | Yes | Yes | Yes |
 | Bugstars Burrito | Throwback | Yes | Yes | — |
-| Cuban Hermes | Throwback | Yes | Yes | No |
+| Cuban Hermes | Throwback | Yes | Yes | Yes |
 | Love Fist Shamal | Throwback | Yes | Yes | Yes |
 | Love Fist Youga | Throwback | Yes | Yes | Yes |
 | Malibu Zombie Bobber | Throwback | Yes | Yes | Yes |
