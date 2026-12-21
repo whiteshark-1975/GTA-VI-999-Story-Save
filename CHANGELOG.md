@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Documented [Raul’s sales, shared totals and both target-deck counters](progress/contacts.md) from the verified v1.0.2 file.
+
 Corrected the character table to show stored armour and who has current health. The release save is unchanged.
 
 Added the [equipment usage table](progress/equipment.md) with separate Slim Jim counters and inventory rows per character.
