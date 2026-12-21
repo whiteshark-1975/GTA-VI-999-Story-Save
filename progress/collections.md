@@ -19,3 +19,7 @@ All 480 cards are held across 18 teams. Jason holds 466 and Lucia holds 14. The 
 - [1010 Murals](collections-04.md) · 5 records
 - [Exploration](collections-05.md) · 68 records
 - [Kenton Treasures](collections-06.md) · 41 records
+
+## Physical pickup records
+
+For v1.0.2, all 480 cards have the found flag. Of the 312 locations linked to a card through Run 22, Dr. Placebo (Blue) has a matching physical record. Another 23 observed records have no confirmed card assignment. These figures describe the available matching evidence. They cannot count remaining map icons or missing cards.

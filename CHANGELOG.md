@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Clarified [card holdings and physical pickup records](progress/collections.md) against Run 22. No save changes.
+
 Documented [chapter tags, script counts and four completed events](progress/story-recap.md) against the v1.0.2 download. Save file unchanged.
 
 Counted [143 replay results](progress/story-recap.md) independently from story entries and progress.
