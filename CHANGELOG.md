@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Counted [143 replay results](progress/story-recap.md) independently from story entries and progress.
+
 Verified [all cheat tracker results](progress/cheats.md) alongside the menu flags.
 
 Compared [the ten robbery category counters and all readable location flags](progress/robberies.md).

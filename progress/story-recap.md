@@ -11,3 +11,7 @@ Story completion reads 100%. The editor lists 442 records including optional tas
 - [Chapter 4](story-recap-05.md) · 48 records
 - [Chapter 5](story-recap-06.md) · 134 records
 - [Unassigned](story-recap-07.md) · 87 records
+
+## Replay results
+
+The file holds **143 replay results** with 429 individual values. Of the best times, 129 are positive and 14 are zero. The stored medal codes are 1 on 129 records and 0 on 14. All 143 challenge bitfields are zero. The meaning of each medal code has not been confirmed. These values describe replay results separately from story completion.
