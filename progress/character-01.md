@@ -14,7 +14,7 @@
 | Stamina capacity | Bar length | — | 90 | 90 |
 | Melee stamina capacity | Bar length | — | 100 | 100 |
 | Focus capacity | Bar length | — | 100 | 100 |
-| Special meter | Current charge | — | 100 | 50 |
+| Attribute 24 | Possible health regeneration · effect unconfirmed | — | 100 | 50 |
 | Strength | Top strength sets weight to level 1 | — | 4 | 3 |
 | Cardio | Level | — | 3 | 3 |
 | Focus | Level | — | 4 | 4 |
@@ -22,13 +22,13 @@
 | Repair body | Repair action available | — | No | No |
 | Criminal profile | Professional sets the score to +4 and clears breaking points | — | -7.75 | -7.75 |
 | Breaking points | 0 for Professional · 3 for Irredeemable | — | 0 | 0 |
-| Skill 1 | Individual skill name unverified | — | 99 | 99 |
-| Skill 2 | Individual skill name unverified | — | 99 | 99 |
-| Skill 3 | Individual skill name unverified | — | 99 | 99 |
-| Skill 4 | Individual skill name unverified | — | 99 | 99 |
-| Skill 5 | Individual skill name unverified | — | 99 | 99 |
-| Skill 6 | Individual skill name unverified | — | 99 | 99 |
-| Skill 7 | Individual skill name unverified | — | 99 | 99 |
+| Skill 1 | Hunger (inferred) | — | 99 | 99 |
+| Skill 2 | Fatigue (inferred) | — | 99 | 99 |
+| Skill 3 | Body heat (inferred) | — | 99 | 99 |
+| Skill 4 | Overfed (inferred) | — | 99 | 99 |
+| Skill 5 | Attribute strength (inferred) | — | 99 | 99 |
+| Skill 6 | Grit (inferred) | — | 99 | 99 |
+| Skill 7 | Shooting skill (inferred) | — | 99 | 99 |
 | Vest | Current outfit | — | Stored | Stored |
 | Stored armour | Each vest holds up to 150 | — | 150 | 150 |
 | Cash on hand | Personal cash and linked totals | — | $0 | $701 |

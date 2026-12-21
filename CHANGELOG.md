@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Clarified [character attributes](progress/character-01.md) and conflicting evidence for position 24. Save unchanged.
+
 Matched both Pry Bar entries and clarified the [equipment usage measures](progress/equipment.md). Save bytes unchanged.
 
 Identified the [stock rim settings](progress/garage-builds.md) on the Hellfire and Yago’s Elegy. Save file unchanged.
