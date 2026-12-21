@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Verified [all cheat tracker results](progress/cheats.md) alongside the menu flags.
+
 Compared [the ten robbery category counters and all readable location flags](progress/robberies.md).
 
 Explained the [extra hideout and three bonus pickups](progress/gangs.md) in the existing save.
