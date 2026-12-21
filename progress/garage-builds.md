@@ -126,6 +126,8 @@ All 27 records in save order. Match by model and preset to the garage list. A mi
 
 ## 9. Bravado Gauntlet Hellfire · No saved preset
 
+The front, middle and rear rim scale settings all store the stock, unscaled value. The middle setting is a saved component slot.
+
 | Build detail | Saved values |
 | --- | --- |
 | Storage | — |
@@ -245,6 +247,8 @@ All 27 records in save order. Match by model and preset to the garage list. A mi
 | Radio | Cocoteo Fm |
 
 ## 17. Annis Elegy '90 · Yago's Elegy
+
+The front, middle and rear rim scale settings all store the stock, unscaled value. The middle setting is a saved component slot.
 
 | Build detail | Saved values |
 | --- | --- |
