@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Added the [equipment usage table](progress/equipment.md) with separate Slim Jim counters and inventory rows per character.
+
 Rechecked all 260 variant ownership records and documented the last-kit rule in the [weapon guide](progress/weapons.md).
 
 Listed the installed trunks, occupied spaces and bag contents in the [garage guide](progress/garage.md). The v1.0.2 download is unchanged.
