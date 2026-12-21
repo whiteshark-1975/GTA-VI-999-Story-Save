@@ -4,6 +4,8 @@
 
 Both characters hold all 57 gun entries, including standard and homing Hauners H-AT launchers, all 130 weapon variants and all four explosive entries. Discovery, current ownership, marked new and kit collection are independent.
 
+**Inventory check** · All 260 character and variant pairs are present. Jason’s Candy Suxxx Bat is the only kit on its bat. The editor keeps that last kit attached, so a count of available removal actions differs from the number owned.
+
 - [Guns](weapons-01.md) · 57 records
 - [Melee](weapons-02.md) · 20 records
 - [Explosives](weapons-03.md) · 4 records
