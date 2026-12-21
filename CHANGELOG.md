@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Explained the [extra hideout and three bonus pickups](progress/gangs.md) in the existing save.
+
 Documented [Raul’s sales, shared totals and both target-deck counters](progress/contacts.md) from the verified v1.0.2 file.
 
 Corrected the character table to show stored armour and who has current health. The release save is unchanged.
