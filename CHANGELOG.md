@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Verified [both heist boards](progress/story-recap.md) against the released v1.0.2 save. The download is unchanged.
+
 Distinguished the stored game seconds from real [time played](progress/stats-01.md). Save unchanged.
 
 Clarified [character attributes](progress/character-01.md) and conflicting evidence for position 24. Save unchanged.

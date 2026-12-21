@@ -17,3 +17,7 @@ Story completion reads 100%. The editor lists 442 records including optional tas
 ## Replay results
 
 The file holds **143 replay results** with 429 individual values. Of the best times, 129 are positive and 14 are zero. The stored medal codes are 1 on 129 records and 0 on 14. All 143 challenge bitfields are zero. The meaning of each medal code has not been confirmed. These values describe replay results separately from story completion.
+
+## Heist preparation
+
+Both the Cartel bank heist and the airport heist are recorded as completed. Both have all finale requirements recorded. Hidden Charges has all three towers, and the save contains Monty’s intel. Both boards also have their optional prep entries.
