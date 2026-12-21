@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Distinguished the stored game seconds from real [time played](progress/stats-01.md). Save unchanged.
+
 Clarified [character attributes](progress/character-01.md) and conflicting evidence for position 24. Save unchanged.
 
 Matched both Pry Bar entries and clarified the [equipment usage measures](progress/equipment.md). Save bytes unchanged.

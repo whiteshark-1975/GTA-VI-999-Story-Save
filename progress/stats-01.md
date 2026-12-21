@@ -105,7 +105,7 @@ The overview includes shared totals, subject-specific counters and flags. Times 
 | Longest play time | Session | 06:09:50.549 | — | — |
 | First-person camera time | Session | 02:19:03.302 | — | — |
 | Third-person camera time | Session | 236:53:30.702 | — | — |
-| Playing time in seconds | Session | 440560:21:39 | 3126:05:23 | 437403:26:29 |
+| Recorded in-game time | Raw game seconds | 1586017299 | 11253923 | 1574652389 |
 | Cash recovered from stash bags | Recovery | $59,900 | $32,420 | $27,480 |
 | Stash-bag items recovered | Recovery | 7 | 4 | 3 |
 | Stash-bag items lost | Recovery | 5 | 3 | 2 |
