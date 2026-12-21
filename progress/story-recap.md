@@ -2,6 +2,8 @@
 
 # Story recap
 
+The End of the Road is recorded. The current chapter tag is 5 and the highest completed chapter tag is 4. The save records 106 distinct story completion IDs (102 type 1, four type 3). The 534 active commands and 2,873 finished script nodes include background conditions and timers. The 1010 x Grotti Collab, No Paws Clause, Bad Driver and Raul call checks all report completed.
+
 Story completion reads 100%. The editor lists 442 records including optional tasks and unassigned entries. Of these, 226 say done, 135 say Yes, 43 lack a completion record, 32 were not offered and six were withdrawn. These are not 442 separate story missions.
 
 - [Prologue](story-recap-01.md) · 1 records
