@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Corrected the character table to show stored armour and who has current health. The release save is unchanged.
+
 Added the [equipment usage table](progress/equipment.md) with separate Slim Jim counters and inventory rows per character.
 
 Rechecked all 260 variant ownership records and documented the last-kit rule in the [weapon guide](progress/weapons.md).
