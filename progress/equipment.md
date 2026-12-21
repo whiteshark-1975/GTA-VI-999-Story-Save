@@ -12,17 +12,17 @@ These values come from the v1.0.2 release. A row count describes the inventory e
 
 | Equipment | Usage | Lucia rows | Jason rows |
 |---|---|---:|---:|
-| Binoculars | Raw time 3464380 | 1 | 1 |
-| Flashlight | Raw time 794795 | 1 | 1 |
+| Binoculars | Time used (raw) 3464380 | 1 | 1 |
+| Flashlight | Time equipped (raw) 794795 | 1 | 1 |
 | Duffel Bag | Times used 495 | — | — |
-| Headphones | Raw time 849244 | — | — |
-| Pry Bar | Times used 22 | — | — |
-| Masks | Times used 161 | — | — |
-| Metal Detector | Times used 42 | — | — |
-| Slim Jim | Times used 48, Vehicles stolen with Slim Jim 46 | 1 | 1 |
-| Snap Gun | Times used 67 | 1 | 1 |
-| Cut-Off Tool | Times used 49 | 1 | 1 |
-| Key Cloner | Times used 49 | 1 | 1 |
-| Dye Pack Jammer | Times used 341 | 1 | 1 |
+| Headphones | Time equipped (raw) 849244 | — | — |
+| Pry Bar | Crates opened 22 | 1 | 1 |
+| Masks | Masks equipped 161 | — | — |
+| Metal Detector | Items found 42 | — | — |
+| Slim Jim | Vehicle doors opened 48, Vehicles stolen with Slim Jim 46 | 1 | 1 |
+| Snap Gun | Locks opened 67 | 1 | 1 |
+| Cut-Off Tool | Locks cut 49 | 1 | 1 |
+| Key Cloner | Keys cloned 49 | 1 | 1 |
+| Dye Pack Jammer | Dye packs disabled 341 | 1 | 1 |
 
 Body armor 105 · Unique equipment 13 · Unique equipment acquired 12.

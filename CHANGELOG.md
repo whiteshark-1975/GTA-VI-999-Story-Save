@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Matched both Pry Bar entries and clarified the [equipment usage measures](progress/equipment.md). Save bytes unchanged.
+
 Identified the [stock rim settings](progress/garage-builds.md) on the Hellfire and Yago’s Elegy. Save file unchanged.
 
 Clarified [card holdings and physical pickup records](progress/collections.md) against Run 22. No save changes.
