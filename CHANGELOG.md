@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Compared [the ten robbery category counters and all readable location flags](progress/robberies.md).
+
 Explained the [extra hideout and three bonus pickups](progress/gangs.md) in the existing save.
 
 Documented [Raul’s sales, shared totals and both target-deck counters](progress/contacts.md) from the verified v1.0.2 file.
