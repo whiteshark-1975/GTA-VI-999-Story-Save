@@ -4,11 +4,12 @@
 
 The save records 240 h 06 min 29 s of play. Bank and savings hold $1,964,266 and $2,000,000 respectively. Lifetime earnings are separate from spendable balances.
 
-- [All Stats](stats-01.md) · 91 records
+- [All Stats](stats-01.md) · 159 records
 - [Completion](stats-02.md) · 55 records
 - [Consumption](stats-03.md) · 446 records
+- [Consumption history](consumption-history.md) · 21 records for item use, shots, buffs and health states
 - [Shops & venues](stats-04.md) · 634 records
 - [Money history](stats-05.md) · 128 records
-- [Travel](stats-06.md) · 109 records
-- [Combat](stats-07.md) · 335 records
+- [Travel](stats-06.md) · 163 records
+- [Combat](stats-07.md) · 395 records
 - [Wanted history](stats-08.md) · 86 records

@@ -50,3 +50,18 @@ The saved properties-owned counter is **20** and matches the engine’s count of
 ## Detailed breakdown
 
 [Compare all 27 stored builds](garage-builds.md) by preset, performance, fuel, dirt, paint, tires, window tint, protection, installed categories and radio.
+
+## Where the installed parts are recorded
+
+These are the eight stored vehicles with a single identifiable installed component in at least one slot that has named alternatives. The other cars can still have modifications. The list describes the stored components, without changing them. See [garage builds](garage-builds.md) for individual configurations.
+
+| Vehicle | Slots with named alternatives |
+|---|---|
+| '67 Dominator Buggy | Brake Discs, Rear calipers, Truck Bed |
+| '55 Vapid Stanier | Rear calipers, Calipers, Center Caps |
+| '72 Declasse Tulip | Center Caps |
+| '72 Schyster Deviant | Center Caps |
+| Grotti Carbonizzare | Center Caps, Sun Strip, Brake Discs, Rear calipers, Calipers |
+| Gallivanter Baller ST-D | Rear calipers |
+| '70 Riata | Center Caps |
+| '67 Sirius Transgressor | Rear brake discs, Brake Discs |

@@ -18,6 +18,15 @@
 | World | 39 cleared hideouts, 94 key loot slots taken, all 80 challenges complete |
 | Characters | Relationship 72, seven skill readings at 99 each, ten filled outfit slots each |
 
+## Pick a starting point
+
+- **Take a car out.** [Garage inventory](progress/garage.md) lists the contents of each location, including the two vehicles at NE 15th Street. [Garage builds](progress/garage-builds.md) describes the saved setups. The section on installed parts identifies 17 slots across eight vehicles with known alternatives.
+- **Compare the characters.** Browse [weapon setups](progress/gun-setups.md), [saved outfits](progress/wardrobe.md) and [consumption history](progress/consumption-history.md). Jason and Lucia both hold all 130 weapon variants. Their equipment and usage records can differ.
+- **Find a race.** The [course table](progress/activities-02.md) gives the individual codes and results for all 41 saved races. Six venue targets total 40. They measure progress differently.
+- **Read the timeline carefully.** [Story recap](progress/story-recap.md) distinguishes completed, optional, withdrawn and unoffered tasks. [Hideouts](progress/gangs.md) separates loot flags from what is currently in inventory. [Cards](progress/collections-01.md) separates the physical collection from world pickups.
+
+Rechecked on 21 December with the current reader. All 89 views opened on a disposable copy. The exported bytes matched the original release. The download remains v1.0.2.
+
 ## Cars, standouts and weapons
 
 - [157 cars in nine classes](progress/vehicles-01.md) all have a driven flag. [Compare all base classes](progress/vehicles.md#detailed-breakdown), including 29 bikes, 28 watercraft, 16 aircraft and 47 service vehicles.
@@ -69,7 +78,7 @@ Each section links to its individual records. Use Find in your browser to locate
 
 This is a snapshot of a modified save. It cannot establish which actions were played manually or the order in which changes were made. A saved flag does not guarantee that an item can be equipped or a reward is visible in every shop. A dash means no applicable reading. Zero is a saved value. Times with colons are hours, minutes, seconds and milliseconds. Numerical codes remain undecoded where the reader cannot prove their meaning.
 
-The [Whiteshark editor](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/releases/tag/dev-preview-07) uses a modified Save Garage engine by NotHGM. Thanks to Skiller for hash research and XenonKing for the pre-made outfit catalogue. This is an unofficial community save. No console sign-in, session metadata files or transfer tools are included.
+The [Whiteshark editor](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/releases) uses a modified Save Garage engine by NotHGM. Thanks to Skiller for hash research and XenonKing for the pre-made outfit catalogue. This is an unofficial community save. No console sign-in, session metadata files or transfer tools are included.
 
 ## Version 1.0.2 · 19 December 2026
 

@@ -2,16 +2,25 @@
 
 # Combat
 
+Of 99 recorded deaths, the file attributes 63 to Jason and 36 to Lucia. The separate combat cause counter reads 78. Its character breakdown is zero for both. Those zeros do not show how the 78 deaths were distributed. Causes and circumstances can overlap.
 
 ## Records
 
-| Record | Group or context | Total | Jason | Lucia |
-|---|---|---|---|---|
+| Record | Context | Total | Jason | Lucia |
+|---|---|---:|---:|---:|
+| Explosive damage hits · Overall | — | 192 | — | — |
+| Explosive damage shots · Overall | — | 241 | 41 | 200 |
 | Headshots · Overall | — | 910 | 589 | 321 |
+| Hits on characters and vehicles · Overall | — | 7,934 | 4,646 | 3,288 |
+| Hits on characters · Overall | — | 7,934 | 4,646 | 3,288 |
+| Hits received · Overall | — | 3,804 | 2,128 | 1,676 |
 | Hits · Overall | — | 11,812 | — | — |
 | Kills · Overall | — | 1,918 | 1,201 | 717 |
 | Knockouts · Overall | — | 0 | 0 | 0 |
+| Melee counters · Overall | — | 0 | 0 | 0 |
+| Mission hits · Overall | — | 4,436 | 2,679 | 1,757 |
 | Shots · Overall | — | 21,180 | 11,065 | 10,115 |
+| Explosive damage hits · Enemies | — | 63 | — | — |
 | Headshots · Enemies | — | 591 | 364 | 227 |
 | Incapacitations · All criminals | — | 1,060 | 656 | 404 |
 | Incapacitations · Civilians | — | 270 | 110 | 160 |
@@ -70,8 +79,15 @@
 | Knockouts · NOOSE agents | — | 106 | 52 | 54 |
 | Knockouts · People | — | 1,446 | 794 | 652 |
 | Knockouts · Police officers | — | 139 | 71 | 68 |
+| Targets set on fire · Animals | — | 0 | — | — |
+| Targets set on fire · Enemies | — | 5 | — | — |
+| Targets set on fire · People | — | 39 | — | — |
 | Headshots · Drive-by as driver | — | 4 | — | — |
 | Headshots · Drive-by as passenger | — | 39 | — | — |
+| Hits on characters and vehicles · Drive-by as driver | — | 1,598 | — | — |
+| Hits on characters and vehicles · Drive-by as passenger | — | 243 | — | — |
+| Hits on characters · Drive-by as driver | — | 1,598 | — | — |
+| Hits on characters · Drive-by as passenger | — | 243 | — | — |
 | Hits · Chest | — | 0 | — | — |
 | Hits · Drive-by as driver | — | 1,625 | — | — |
 | Hits · Drive-by as passenger | — | 406 | — | — |
@@ -154,6 +170,12 @@
 | Shots · Drive-by as passenger | — | 3,532 | — | — |
 | Shots · In cover | — | 971 | 565 | 406 |
 | Shots · Stealth | — | 784 | 514 | 270 |
+| Tires shot out · Overall | — | 75 | — | — |
+| Explosive damage shots · Long arms slot | — | 167 | — | — |
+| Explosive damage shots · Melee slot | — | 0 | — | — |
+| Explosive damage shots · Sidearms slot | — | 0 | — | — |
+| Explosive damage shots · Thrown weapons slot | — | 70 | — | — |
+| Explosive damage shots · Unarmed slot | — | 0 | — | — |
 | Headshots · Heavy weapons | — | 11 | — | — |
 | Headshots · Launchers | — | 0 | — | — |
 | Headshots · Long arms slot | — | 575 | — | — |
@@ -171,6 +193,18 @@
 | Headshots · Thrown weapons | — | 0 | — | — |
 | Headshots · Thrown weapons slot | — | 0 | — | — |
 | Headshots · Unarmed slot | — | 0 | — | — |
+| Hits received · Heavy weapons | — | 8 | — | — |
+| Hits received · Launchers | — | 1 | — | — |
+| Hits received · Melee weapons | — | 9 | — | — |
+| Hits received · Pistols | — | 814 | — | — |
+| Hits received · Revolvers | — | 43 | — | — |
+| Hits received · Rifles | — | 889 | — | — |
+| Hits received · Shotguns | — | 245 | — | — |
+| Hits received · Sniper rifles | — | 0 | — | — |
+| Hits received · Sports gear | — | 0 | — | — |
+| Hits received · Stun guns | — | 9 | — | — |
+| Hits received · Submachine guns | — | 430 | — | — |
+| Hits received · Thrown weapons | — | 1 | — | — |
 | Hits · Long arms slot | — | 6,242 | — | — |
 | Hits · Melee slot | — | 1,391 | — | — |
 | Hits · Sidearms slot | — | 4,533 | — | — |
@@ -342,3 +376,30 @@
 | Deaths · Total | — | 99 | 63 | 36 |
 | Deaths · Traffic | — | 1 | 0 | 0 |
 | Deaths · While wanted | — | 34 | 0 | 0 |
+| Damage dealt · Bleeding | — | 0 | — | — |
+| Damage dealt · Overall | — | 342,565.03125 | — | — |
+| Damage dealt · Poison | — | 0 | — | — |
+| Damage received · Overall | — | 45,926.597656 | — | — |
+| Farthest kill · raw · Overall | — | 1,069.63855 | 366.070435 | 1,069.63855 |
+| Self-damage received · Overall | — | 1,748.030029 | 1,536.486816 | 211.543671 |
+| Best streak · Headshots | — | 5 | — | — |
+| Best streak · Hits | — | 318 | — | — |
+| Best streak · Kills | — | 238 | — | — |
+| Best streak · Kills with the same weapon | — | 31 | — | — |
+| Best streak · One-shot kills | — | 5 | — | — |
+| Best streak · Unidentified streak 1 | — | 0 | — | — |
+| Best streak · Unidentified streak 2 | — | 0 | — | — |
+| Kill spree · Characters | — | 833 | — | — |
+| Kill spree · Player | — | 0 | — | — |
+| Kill spree · Police officers | — | 193 | — | — |
+| Time aiming down sights · raw · Overall | — | 14,698,766 | 8,541,871 | 6,156,895 |
+| Time in combat · raw · Overall | — | 52,045,740 | 25,544,574 | 26,501,166 |
+| Kits collected · Weapons | — | 130 | — | — |
+| Modifications · Weapons | — | 1,100 | — | — |
+| Purchases · Long arms slot | — | 75 | — | — |
+| Purchases · Melee slot | — | 11 | — | — |
+| Purchases · Sidearms slot | — | 31 | — | — |
+| Purchases · Thrown weapons slot | — | 21 | — | — |
+| Purchases · Unarmed slot | — | 0 | — | — |
+| Weapon accuracy · Overall | — | 36.449673 | 40.017227 | 32.371765 |
+| Weapon switches · Overall | — | 1,384 | — | — |
