@@ -65,3 +65,18 @@ These are the eight stored vehicles with a single identifiable installed compone
 | Gallivanter Baller ST-D | Rear calipers |
 | '70 Riata | Center Caps |
 | '67 Sirius Transgressor | Rear brake discs, Brake Discs |
+
+## Trunk storage
+
+22 vehicles have installed trunks with 68 spaces in total. Six carry items. Nested contents are listed under the bag that holds them. Quantities describe this exact release.
+
+| Vehicle | Space | Item | Contents |
+|---|---:|---|---|
+| Annis Elegy '90 | 2 | 1 × Jewelry Stash Bag (B) | 3 × Marked Bills T3, 7 × Marked Bills T2, 10 × Marked Bills T4 |
+| '55 Vapid Stanier | 1 | 1 × Jewelry Stash Bag (A) | 6 × Cocaine |
+| '55 Vapid Stanier | 2 | 1 × Jewelry Stash Bag (A) | 9 × Cocaine |
+| '70 Vapid Ganado | 2 | 1 × Patriot 6-Pack | — |
+| Vanessa's Growler | 1 | 1 × Jewelry Stash Bag (A) | 6 × Cocaine |
+| Vanessa's Growler | 2 | 1 × Jewelry Stash Bag (A) | 3 × Cocaine |
+| Cultivator Sandking | 2 | 1 × Jewelry Stash Bag (B) | 3 × Cocaine |
+| Axanthic Transgressor | 2 | 1 × Jewelry Stash Bag (B) | 1 × Crystal (Meth) |

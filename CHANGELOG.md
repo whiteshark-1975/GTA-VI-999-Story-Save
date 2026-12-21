@@ -2,6 +2,8 @@
 
 ## Documentation · 21 December 2026
 
+Listed the installed trunks, occupied spaces and bag contents in the [garage guide](progress/garage.md). The v1.0.2 download is unchanged.
+
 Added the 41 course codes, 21 item and health history records, garage component coverage and expanded Stats, Travel and Combat tables. Rechecked the released SARC0001. No gameplay or download changes.
 
 ## 999% Story Save v1.0.2 · PS5
