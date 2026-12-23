@@ -2,6 +2,8 @@
 
 ## Documentation · 23 December 2026
 
+Added the [40 matching world locations](progress/collections.md#matched-world-locations) from the second import.
+
 Rechecked [card location evidence](progress/collections-01.md) against the expanded 342-pair catalogue. The v1.0.2 download is unchanged.
 
 ## Documentation · 21 December 2026

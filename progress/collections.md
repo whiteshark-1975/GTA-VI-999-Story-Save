@@ -4,6 +4,58 @@
 
 All 480 cards are held across 18 teams. Jason holds 466 and Lucia holds 14. The inventory is complete. These counts cannot tell us which pickups are still visible in the game world.
 
+## Matched world locations
+
+The released v1.0.2 save contains 296 distinct IDs in Persistence → GuidData. Exactly 40 match the 624 placement IDs added in [Skiller’s second 23 December import](https://github.com/whiteshark-1975/GTA-VI-Save-Library/blob/main/generated/hashmap-673cae63fb06-additions.tsv). These names identify locations. The matches alone cannot establish ownership, interaction or whether an object respawns. None of the 624 IDs overlap the current card world table.
+
+<details>
+<summary>Show the 40 matching labels and exact IDs</summary>
+
+| Placement label | World GUID |
+|---|---|
+| Ancient Ceremonial Mask | `0xc2a54f66c245f489` |
+| Ancient Snuff Box | `0x24b7cb14240a12bf` |
+| Antique Candlestick | `0x9679d00e526e3cdd` |
+| Blanc Giroux watch 003 | `0xa2ab423714d35226` |
+| Brass Spyglass | `0xd490ef7fff1e5fb7` |
+| Ceremonial Bowl | `0x4e6f5a6e89812793` |
+| Ceremonial Knife | `0xb3feca714cd0a5ae` |
+| Ceremonial Plate | `0x7163c19f09fbba40` |
+| Ceremonial Spoon | `0xc1cc894e728ddc02` |
+| Crowex watch 007 | `0xaaea6b5bd28f3480` |
+| Dividing Compass | `0xdbe9e2bb3973ac0e` |
+| Dragon Pipe | `0x1580556ec3883949` |
+| Golden Chalice | `0x88c6cc0da24157e8` |
+| Golden Glove | `0xabb1444e822ebafb` |
+| Golden Llama | `0x61da9b86a4e89388` |
+| Golden Pendant | `0x9955266a6db2da89` |
+| Golden Statuette | `0x493e864cbe622547` |
+| Ivory Saint | `0x891b99e7f00560b7` |
+| Jade-Eye Cup | `0x7de240a928202cd3` |
+| Jade-Lobe Tankard | `0xe980b332cbc7e647` |
+| Kenton charter coin 004 | `0x037c85f46bf377dc` |
+| North dive spot · Avian plate | `0x8a1e0101f525af44` |
+| North dive spot · Gold bar | `0xd79aa095836b753e` |
+| North dive spot · Gold bracelet | `0xb83036b2a35f03d5` |
+| North dive spot · Gold cup | `0xeaba666260a2630d` |
+| North dive spot · Gold fish | `0x0ea4f0b3122558f9` |
+| Novak watch 002 | `0xd9192f5f07ea57c4` |
+| Ornate Pocket Watch | `0x5fab301ac5b89850` |
+| Pewter Gauntlet | `0x7309d513bfb37c4f` |
+| Purple Gemstone | `0xcdf40277aba465b9` |
+| Sacred Necklace | `0xbf5fb61b042371ba` |
+| Santa Sierra Bell | `0xa5e6a5cd67a9658b` |
+| Serpentine Statue | `0x37d827f2be4f5caa` |
+| Silver Hip Flask | `0x68e831c62d5074c3` |
+| West dive spot · Belt buckle | `0x8b9215fcb2b1e179` |
+| West dive spot · Ceramic character | `0x073e9aa6edd54d63` |
+| West dive spot · Egg timer | `0xd9e4d31887738e85` |
+| West dive spot · Gold whistle | `0x59635ef1af1f8ca1` |
+| West dive spot · Star chart | `0x5e6f541a754fd73c` |
+| West dive spot · Sundial | `0x9a5d015e07ae9fd2` |
+
+</details>
+
 ## Reading the collection
 
 - The scan list includes exploration records. The checklist credits 100 WAiNK scans. Some exact pin assignments remain provisional.
