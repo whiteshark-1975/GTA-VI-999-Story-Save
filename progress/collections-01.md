@@ -4,6 +4,10 @@
 
 All 480 cards are held across 18 teams. Jason holds 466 and Lucia holds 14. The inventory is complete. These counts cannot tell us which pickups are still visible in the game world.
 
+## Checking a particular location
+
+The [location table](https://github.com/whiteshark-1975/GTA-VI-Save-Library/blob/main/generated/card-guid-pairings.tsv) links a card edition to a world object. In this v1.0.2 file, one of the 342 paired locations through the first cleanup booklet has a matching GUID, prop and position. Another 23 records correspond to props without a confirmed edition. An absent record cannot tell you whether the card will appear on your map. These checks do not change the 480 cards held.
+
 ## Records
 
 | Record | Group or context | Cards | Found | Sold | Lucia | Jason |

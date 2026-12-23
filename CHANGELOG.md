@@ -1,5 +1,9 @@
 # Save history
 
+## Documentation · 23 December 2026
+
+Rechecked [card location evidence](progress/collections-01.md) against the expanded 342-pair catalogue. The v1.0.2 download is unchanged.
+
 ## Documentation · 21 December 2026
 
 Verified [both heist boards](progress/story-recap.md) against the released v1.0.2 save. The download is unchanged.
