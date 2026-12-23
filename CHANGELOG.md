@@ -2,6 +2,8 @@
 
 ## Documentation · 23 December 2026
 
+Rechecked the existing v1.0.2 card inventory and physical pickup records. No save bytes changed.
+
 Identified [four bagged item records](progress/collections.md#bagged-items) in the unchanged v1.0.2 save.
 
 Added the [40 matching world locations](progress/collections.md#matched-world-locations) from the second import.
