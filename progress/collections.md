@@ -87,4 +87,4 @@ Four of the 50 bagged item IDs in the third 23 December import occur in this sav
 
 The unchanged v1.0.2 download holds all 480 cards. Its world data contains 24 compatible records from the current set of 467. All 13 count-only entries already have a positive count. These figures describe stored data. They cannot tell you how many objects you will see in game.
 
-On a disposable copy the standalone card hotfix added 443 linked records, preserved the existing 24 and left both inventories unchanged. The downloadable save still contains its original data. See the [research notes](https://github.com/whiteshark-1975/GTA-VI-Save-Library/blob/main/sections/cards/world-pickups.md).
+For v1.0.3 the standalone card hotfix added 443 linked records, preserved the existing 24 and left both inventories unchanged. The new download includes the patch. All 467 target records and 13 positive counts were checked offline. Twelve count-based locations await console confirmation. See the [research notes](https://github.com/whiteshark-1975/GTA-VI-Save-Library/blob/main/sections/cards/world-pickups.md).

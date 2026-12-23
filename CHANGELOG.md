@@ -1,5 +1,9 @@
 # Save history
 
+## v1.0.3 · 23 December 2026
+
+Applied the card pickup hotfix. All 480 cards remain held. Both character inventories are byte-identical to v1.0.2. The patch is already included in this download.
+
 ## Documentation · 23 December 2026
 
 Rechecked the existing v1.0.2 card inventory and physical pickup records. No save bytes changed.
