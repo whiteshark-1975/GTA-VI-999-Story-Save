@@ -56,6 +56,17 @@ The released v1.0.2 save contains 296 distinct IDs in Persistence → GuidData. 
 
 </details>
 
+## Bagged items
+
+Four of the 50 bagged item IDs in the third 23 December import occur in this save’s GuidData. The two gem records have different IDs. These labels alone cannot establish what is in inventory or whether the items respawn.
+
+| Item and location | World GUID |
+|---|---|
+| Bagged lean · INT_CON_1_GFA | `0x00e4230e05b49788` |
+| Bagged weed · INT_CON_1_GFA | `0x0125f5b974ba106b` |
+| Bagged gems · Store n' Bolt | `0x0a9fe6680d2f6550` |
+| Bagged gems · Store n' Bolt | `0x94b984eee7144a94` |
+
 ## Reading the collection
 
 - The scan list includes exploration records. The checklist credits 100 WAiNK scans. Some exact pin assignments remain provisional.
