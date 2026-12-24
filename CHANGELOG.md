@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Counted phone contacts, recoverable assignments and published articles separately from contact activities.
+
 Cross-checked shop variants and per-character award history against inventory.
 
 Separated direct animal records from alternate sightings in the 277-row memory.
