@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Checked all 221 supported shop availability records against the released save.
+
 Confirmed complete inventory coverage of all 85 supported clothing reward sets. The save file is unchanged.
 
 Compared the six catch counters with the tools in both character inventories.
