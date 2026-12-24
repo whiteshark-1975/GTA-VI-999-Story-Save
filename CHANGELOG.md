@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Cross-checked hunting proceeds against the species records and Bret’s totals.
+
 Separated stick-up category totals from individual map flags.
 
 Counted shop visits across both Stats and Robberies.
