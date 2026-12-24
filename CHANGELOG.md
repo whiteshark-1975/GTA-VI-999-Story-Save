@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Identified two reusable hair colours across four looks.
+
 Compared saved garment states to exact item metadata for both characters.
 
 Compared all 80 mission loadout entries against the correct character inventories.
