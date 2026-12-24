@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Compared the six catch counters with the tools in both character inventories.
+
 Verified all 130 shared weapon kit collection flags separately from ownership.
 
 Cross-checked the 143 standout families against all 281 saved presets.

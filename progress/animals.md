@@ -2,6 +2,8 @@
 
 # Animals
 
+**Fish caught by lure** · Saltwater counts are 16 small, 1 medium and 4 large. Freshwater counts are 0 small, 1 medium and 0 special. These counters record catches by bait and are separate from the species checklist.
+
 All 255 animal entries are discovered and have the Examined flag. The animal checklist has full credit. These flags do not track photographs.
 
 - [Hunting](animals-01.md) · 61 records

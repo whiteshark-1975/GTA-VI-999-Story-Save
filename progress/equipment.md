@@ -2,6 +2,8 @@
 
 # Equipment
 
+On v1.0.3 both characters have entries for the Relay Box, Parachute Backpack, three saltwater lures and both small and medium freshwater lures. Neither inventory has the special freshwater lure. These extra tools are separate from the twelve objectives.
+
 All 12 equipment entries have an acquisition flag.
 
 - [Equipment](equipment-01.md) · 12 records
