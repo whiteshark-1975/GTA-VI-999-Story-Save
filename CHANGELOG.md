@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Verified both shooting range documents in inventory.
+
 Recorded all eleven story-linked Help states.
 
 Identified two reusable hair colours across four looks.

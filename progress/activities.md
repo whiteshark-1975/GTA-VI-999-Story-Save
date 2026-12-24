@@ -2,6 +2,8 @@
 
 # Activities
 
+The inventory contains both the Griffin Range Waiver and the Rodgers Ranch Waiver, one copy each. Waivers and course results are separate records.
+
 41 individual races won, 13 gold race challenges, 42 gold shooting results and 397 completed stunts. All 42 drone routes beat par. The four games show completion.
 
 ## What the totals include
