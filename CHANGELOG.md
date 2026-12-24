@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Separated direct animal records from alternate sightings in the 277-row memory.
+
 Counted pocket supplies for each character separately from use history.
 
 Checked all 221 supported shop availability records against the released save.

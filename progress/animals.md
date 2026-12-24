@@ -2,6 +2,8 @@
 
 # Animals
 
+The 277 memory rows include 255 direct menu records, 17 alternate records with explicit progress links and five other rows. All 255 direct records are examined. Of the 17 linked alternates, 13 are examined and four are seen only. They share progress entries and do not add four more species to hunt.
+
 **Fish caught by lure** · Saltwater counts are 16 small, 1 medium and 4 large. Freshwater counts are 0 small, 1 medium and 0 special. These counters record catches by bait and are separate from the species checklist.
 
 All 255 animal entries are discovered and have the Examined flag. The animal checklist has full credit. These flags do not track photographs.
