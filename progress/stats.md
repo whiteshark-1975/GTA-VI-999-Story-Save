@@ -1,8 +1,10 @@
 [Save overview](../README.md)
 
-Cocaine flamingos and Unique playlists each show 100% in the save. They use independent checklist fields. The playlist percentage alone cannot establish which locations were visited.
-
 # Stats
+
+The 651 shop locations contain 444 recorded visits across 169 distinct places. The most visited location has 23 visits. These counters do not establish which locations were robbed.
+
+Cocaine flamingos and Unique playlists each show 100% in the save. They use independent checklist fields. The playlist percentage alone cannot establish which locations were visited.
 
 Checking has four standard boxes and no extra stack rows. The balances are $0, $64,266, $400,000 and $1,500,000.
 
