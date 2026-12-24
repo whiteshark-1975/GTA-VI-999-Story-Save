@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Separated gameplay counter targets from the unlock flags in the Stats overview.
+
 Documented the saved states of 601 non-card records and the four unmatched definitions.
 
 Cross-checked 144 world records against the new hashmap. Save bytes unchanged.

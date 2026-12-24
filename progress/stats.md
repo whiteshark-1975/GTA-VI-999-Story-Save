@@ -2,6 +2,8 @@
 
 # Stats
 
+Of the 33 gameplay counters linked to 43 individual progression requirements, 21 meet the highest associated target. This count measures saved statistics only. All 62 saved cheat switches are unlocked independently.
+
 The save records 240 h 06 min 29 s of play. Bank and savings hold $1,964,266 and $2,000,000 respectively. Lifetime earnings are separate from spendable balances.
 
 - [All Stats](stats-01.md) · 159 records
