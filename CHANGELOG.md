@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Confirmed complete inventory coverage of all 85 supported clothing reward sets. The save file is unchanged.
+
 Compared the six catch counters with the tools in both character inventories.
 
 Verified all 130 shared weapon kit collection flags separately from ownership.

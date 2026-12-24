@@ -2,6 +2,8 @@
 
 # Wardrobe inventory
 
+All 85 reward sets supported by the Wardrobe picker are complete across the two inventories. Of those sets, 55 contain pieces for both characters and 15 belong to each character individually.
+
 Every garment in the editor’s direct award filter is present in the corresponding inventory on this save. Lucia owns all 195 matches and Jason owns all 234. This checks item ownership only. An item can also be acquired by other means.
 
 Counts are distinct item records in each character’s saved wardrobe. Separate styles and colours count separately. Saved outfits and equipped pieces are listed independently from item ownership.
