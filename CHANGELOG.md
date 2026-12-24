@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Verified the reference checking balance and absence of additional stacks.
+
 Counted phone contacts, recoverable assignments and published articles separately from contact activities.
 
 Cross-checked shop variants and per-character award history against inventory.
