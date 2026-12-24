@@ -1,5 +1,7 @@
 [Save overview](../README.md)
 
+Of the garments with known base prices shown in Wardrobe, Lucia owns 2,334 of 2,374 and Jason owns 2,246 of 2,251. This counts inventory entries by item ID. It does not imply the remaining items can all be bought at one shop.
+
 # Wardrobe inventory
 
 Lucia’s Sky Ombré & Gold Flecks manicure links one equipped wardrobe row to four looks. Her four natural toenail references have no purchased pedicure row.

@@ -1,5 +1,9 @@
 # Save history
 
+## Documentation · 25 December 2026
+
+Compared owned wardrobe items against the catalogue price list.
+
 ## Documentation · 24 December 2026
 
 Separated the two 100% entries for flamingos and playlists.
