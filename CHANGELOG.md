@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Cross-checked the 143 standout families against all 281 saved presets.
+
 Verified wardrobe ownership against direct clothing awards for both characters.
 
 Added the saved cardio points for each character alongside the configured requirement.

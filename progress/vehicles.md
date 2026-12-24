@@ -2,6 +2,8 @@
 
 # Vehicles
 
+The 281 standouts span 143 model families. Grouping by model leaves each preset’s progress independent.
+
 All 277 base vehicles and 281 standouts in the editor are discovered. Every listed vehicle has a driven flag. Garage storage and kit collection are separate.
 
 - [Cars](vehicles-01.md) · 157 records
