@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Branch evidence · 24 December 2026
+
+All 106 completion IDs in v1.0.3 have a place in the combined mission matrix. This edited save contains both Donnie outcome entries and both Just a Scratch results. Tourist Trap records the daytime start. These describe recorded results. They cannot establish which character is alive, which house is active or which mission will trigger next. The save file is unchanged.
+
 # Story recap
 
 The End of the Road is recorded. The current chapter tag is 5 and the highest completed chapter tag is 4. The save records 106 distinct story completion IDs (102 type 1, four type 3). The 534 active commands and 2,873 finished script nodes include background conditions and timers. The 1010 x Grotti Collab, No Paws Clause, Bad Driver and Raul call checks all report completed.
