@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Read current barber choices independently of alternate appearances.
+
 Counted permanent and total family cooldown entries separately.
 
 Counted base tattoos separately from alternate appearance references.
