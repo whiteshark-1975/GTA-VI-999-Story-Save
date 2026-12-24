@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Counted base tattoos separately from alternate appearance references.
+
 Verified both shooting range documents in inventory.
 
 Recorded all eleven story-linked Help states.

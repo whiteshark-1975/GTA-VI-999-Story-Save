@@ -2,6 +2,8 @@
 
 # Wardrobe inventory
 
+Lucia has five owned tattoos on her base appearance and Jason has six. Jason’s Manhunt also appears in another look without an owned row. Counting every appearance would overstate his inventory.
+
 Lucia’s four eligible looks use Platinum Blonde and Dark Strawberry Blonde. Both shades can be reused directly from the saved appearances. The original save remains unchanged.
 
 Across Lucia and Jason, all 14 appearance pairs with explicit catalogue state lists match those lists. The yellow and blue diving masks use their default state. Jason’s black hiking boots define multiple states, including separate left and right options. Available states are distinct from the state worn in this save.
