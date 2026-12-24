@@ -2,7 +2,7 @@
 
 ## Documentation · 24 December 2026
 
-Clarified the story recap using a fresh read of v1.0.3. The download and its SHA-256 remain unchanged.
+Checked 43 additional discoveries, the profile and action award groups, and the optional-only branch entry in v1.0.3. The download and its SHA-256 remain unchanged.
 
 ## v1.0.3 · 23 December 2026
 

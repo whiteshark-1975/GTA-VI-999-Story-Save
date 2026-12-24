@@ -2,6 +2,8 @@
 
 # Collections
 
+The v1.0.3 file already marks all 43 newly identified entries found. These include 16 books and comics, 14 accessories, seven music mix locations and six facial hair discoveries. The records describe discoveries. They do not prove which items are equipped.
+
 All 480 cards are held across 18 teams. Jason holds 466 and Lucia holds 14. The inventory is complete. These counts cannot tell us which pickups are still visible in the game world.
 
 ## Matched world locations

@@ -2,6 +2,8 @@
 
 # Challenges
 
+All 54 local profile awards are marked complete. The separate action group has three completed records out of 16. The action group tracks its own gameplay conditions and is separate from the 80 menu challenges.
+
 All 80 challenges show completion across eight categories. The checklist requires 70.
 
 - [Combat](challenges-01.md) · 10 records
