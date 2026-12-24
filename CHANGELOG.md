@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Compared all 80 mission loadout entries against the correct character inventories.
+
 Counted seen mod shop tutorials separately from owned locations.
 
 Identified the two styles and two hair colours across Lucia’s four saved looks.
