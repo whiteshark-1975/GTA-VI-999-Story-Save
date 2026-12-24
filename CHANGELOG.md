@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Separated stick-up category totals from individual map flags.
+
 Counted shop visits across both Stats and Robberies.
 
 Identified the stored armour and separate locker entries for both characters.

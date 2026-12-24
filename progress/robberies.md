@@ -2,6 +2,8 @@
 
 # Robberies
 
+The saved stick-up counter is 109, made up of 72 convenience stores, 23 fast food locations and 14 liquor stores. These are category totals. The separate location tables show 71, 18 and 14 fully hit flags respectively. The checklist target is 50.
+
 The location tables cover 171 businesses. 167 have a positive Fully hit flag. Some records do not expose that flag. Register, vault and safe flags are separate.
 
 - [Convenience Stores](robberies-01.md) · 71 records
