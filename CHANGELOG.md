@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Added the saved cardio points for each character alongside the configured requirement.
+
 Separated gameplay counter targets from the unlock flags in the Stats overview.
 
 Documented the saved states of 601 non-card records and the four unmatched definitions.
