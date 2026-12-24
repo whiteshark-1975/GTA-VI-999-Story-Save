@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Identified the stored armour and separate locker entries for both characters.
+
 Compared owned wardrobe items against the catalogue price list.
 
 ## Documentation · 24 December 2026
