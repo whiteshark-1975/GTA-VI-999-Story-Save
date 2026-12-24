@@ -6,6 +6,8 @@ One related entry is optional only and is excluded from the story total. All 106
 
 # Story recap
 
+The 11 story-linked Help records have eight values of 6, Hunting at 2, Treasure hunting at 15 and Meditation at 0. These bytes provide a comparison profile. They do not measure story completion.
+
 The End of the Road is recorded. The current chapter tag is 5 and the highest completed chapter tag is 4. The save records 106 distinct story completion IDs (102 type 1, four type 3). The 534 active commands and 2,873 finished script nodes include background conditions and timers. The 1010 x Grotti Collab, No Paws Clause, Bad Driver and Raul call checks all report completed.
 
 Story completion reads 100%. The editor lists 442 records including optional tasks and unassigned entries. Of these, 226 say done, 135 say Yes, 43 lack a completion record, 32 were not offered and six were withdrawn. These are not 442 separate story missions.

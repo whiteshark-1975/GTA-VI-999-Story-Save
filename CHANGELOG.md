@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Recorded all eleven story-linked Help states.
+
 Identified two reusable hair colours across four looks.
 
 Compared saved garment states to exact item metadata for both characters.
