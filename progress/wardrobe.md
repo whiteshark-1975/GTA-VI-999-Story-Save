@@ -2,6 +2,8 @@
 
 # Wardrobe inventory
 
+Lucia’s Sky Ombré & Gold Flecks manicure links one equipped wardrobe row to four looks. Her four natural toenail references have no purchased pedicure row.
+
 The barber reader identifies Lucia’s current Undercut Curly Bob in Platinum Blonde with her own brows and lashes. Jason has a Faux Hawk in Intense Platinum. His Blonde Ash beard colour entry alone does not establish a beard style.
 
 Lucia has five owned tattoos on her base appearance and Jason has six. Jason’s Manhunt also appears in another look without an owned row. Counting every appearance would overstate his inventory.

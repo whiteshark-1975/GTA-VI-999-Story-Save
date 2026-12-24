@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Verified Lucia’s equipped manicure across four saved appearances.
+
 Verified seven mix locations, track flags and the separate Vault station.
 
 Read current barber choices independently of alternate appearances.
