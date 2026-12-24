@@ -2,6 +2,8 @@
 
 # Collections
 
+All four Haitian and three Vault music mix location records are marked found. The Vault Radio station is also unlocked. All 128 listed radio flags are open across 31 station identifiers.
+
 Of the 605 non-card definitions, this save has 558 marked found and 43 returned or sold. Four definitions have no matching individual row on either the early or the reference save. They do not establish that four collectibles are missing.
 
 The 24 December hashmap matches 112 artwork records, 30 card pickups and two card placements in this unchanged save. The two additional scenario IDs for Chastity and Bryson Powers are absent. They describe separate records from the fixed pickups.
