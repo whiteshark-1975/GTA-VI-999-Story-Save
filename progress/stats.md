@@ -1,5 +1,7 @@
 [Save overview](../README.md)
 
+Cocaine flamingos and Unique playlists each show 100% in the save. They use independent checklist fields. The playlist percentage alone cannot establish which locations were visited.
+
 # Stats
 
 Checking has four standard boxes and no extra stack rows. The balances are $0, $64,266, $400,000 and $1,500,000.
