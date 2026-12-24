@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Verified wardrobe ownership against direct clothing awards for both characters.
+
 Added the saved cardio points for each character alongside the configured requirement.
 
 Separated gameplay counter targets from the unlock flags in the Stats overview.
