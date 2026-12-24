@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Documented the saved states of 601 non-card records and the four unmatched definitions.
+
 Cross-checked 144 world records against the new hashmap. Save bytes unchanged.
 
 Checked 43 additional discoveries, the profile and action award groups, and the optional-only branch entry in v1.0.3. The download and its SHA-256 remain unchanged.

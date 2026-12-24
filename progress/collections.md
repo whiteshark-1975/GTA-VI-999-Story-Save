@@ -2,6 +2,8 @@
 
 # Collections
 
+Of the 605 non-card definitions, this save has 558 marked found and 43 returned or sold. Four definitions have no matching individual row on either the early or the reference save. They do not establish that four collectibles are missing.
+
 The 24 December hashmap matches 112 artwork records, 30 card pickups and two card placements in this unchanged save. The two additional scenario IDs for Chastity and Bryson Powers are absent. They describe separate records from the fixed pickups.
 
 The v1.0.3 file already marks all 43 newly identified entries found. These include 16 books and comics, 14 accessories, seven music mix locations and six facial hair discoveries. The records describe discoveries. They do not prove which items are equipped.
