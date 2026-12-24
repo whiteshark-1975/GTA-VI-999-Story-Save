@@ -2,6 +2,8 @@
 
 # Weapons
 
+The 28 shop-exclusive variants are present for both characters across 24 named stores. Their combined catalogue price is $79,010 for one set. The inventory includes all 130 variants per character. Separate award history records can occur zero, one or multiple times per owned kit.
+
 All 130 shared variant collection flags are set. This count is checked independently of the 260 character inventory entries.
 
 Both characters hold all 57 gun entries, including standard and homing Hauners H-AT launchers, all 130 weapon variants and all four explosive entries. Discovery, current ownership, marked new and kit collection are independent.

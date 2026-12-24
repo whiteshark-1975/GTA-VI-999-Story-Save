@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Cross-checked shop variants and per-character award history against inventory.
+
 Separated direct animal records from alternate sightings in the 277-row memory.
 
 Counted pocket supplies for each character separately from use history.
