@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Compared saved garment states to exact item metadata for both characters.
+
 Compared all 80 mission loadout entries against the correct character inventories.
 
 Counted seen mod shop tutorials separately from owned locations.

@@ -2,6 +2,8 @@
 
 # Wardrobe inventory
 
+Across Lucia and Jason, all 14 appearance pairs with explicit catalogue state lists match those lists. The yellow and blue diving masks use their default state. Jason’s black hiking boots define multiple states, including separate left and right options. Available states are distinct from the state worn in this save.
+
 In the published save all 221 named shop entries have the three availability flags. This covers 129 cosmetics, 21 grooming entries and 71 vehicle modifications. It does not indicate which pieces are currently fitted.
 
 All 85 reward sets supported by the Wardrobe picker are complete across the two inventories. Of those sets, 55 contain pieces for both characters and 15 belong to each character individually.
