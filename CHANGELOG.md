@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Verified all 130 shared weapon kit collection flags separately from ownership.
+
 Cross-checked the 143 standout families against all 281 saved presets.
 
 Verified wardrobe ownership against direct clothing awards for both characters.

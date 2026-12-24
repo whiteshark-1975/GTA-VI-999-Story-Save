@@ -2,6 +2,8 @@
 
 # Weapons
 
+All 130 shared variant collection flags are set. This count is checked independently of the 260 character inventory entries.
+
 Both characters hold all 57 gun entries, including standard and homing Hauners H-AT launchers, all 130 weapon variants and all four explosive entries. Discovery, current ownership, marked new and kit collection are independent.
 
 **Inventory check** · All 260 character and variant pairs are present. Jason’s Candy Suxxx Bat is the only kit on its bat. The editor keeps that last kit attached, so a count of available removal actions differs from the number owned.
