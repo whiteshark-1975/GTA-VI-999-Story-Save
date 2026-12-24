@@ -2,6 +2,8 @@
 
 # Equipment
 
+In the published save Lucia carries one Adrenaline, two Zombix, 39 Cigarettes, three Macizo Cigars, one Driip Vape, two Joints and two Coke Baggies. Jason carries 40 Cigarettes, three Macizo Cigars and two Driip Vapes. These are quantities in pockets, separate from usage statistics.
+
 On v1.0.3 both characters have entries for the Relay Box, Parachute Backpack, three saltwater lures and both small and medium freshwater lures. Neither inventory has the special freshwater lure. These extra tools are separate from the twelve objectives.
 
 All 12 equipment entries have an acquisition flag.
