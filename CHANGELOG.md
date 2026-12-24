@@ -2,6 +2,8 @@
 
 ## Documentation · 24 December 2026
 
+Counted seen mod shop tutorials separately from owned locations.
+
 Identified the two styles and two hair colours across Lucia’s four saved looks.
 
 Verified the reference checking balance and absence of additional stacks.

@@ -2,6 +2,8 @@
 
 # Garage inventory
 
+Eight of 13 mod shop tutorials have saved seen records. These are Two Wheel Fury Motorsports, Dirt Merchants, Vice Auto Customs, Coastal Auto Care, One-Eyed Willie’s Auto Shop, Rideout Customs, Euroform Automotive and Wasteland Off-Road. The records do not control property access.
+
 The save records **21 owned locations with garage or parking spaces**. They contain **25 identified vehicles** in 30 recorded spaces, with 5 empty. The save places 22 vehicles directly in a garage and assigns 3 edition vehicles to a space through their property and parking references.
 
 The saved properties-owned counter is **20** and matches the engine’s count of **20**. The rule excludes safehouse parking and certain other property types.
