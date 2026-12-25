@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Podcast playback and saved displays · 25 December 2026
+
+The reference file has 20 podcast episodes in six series. None is marked finished. All five Drunk Kings entries have the last-series flag and no episode is marked last played. Six displays are recorded, one powered on. These are playback settings outside the completion checklist.
+
 # Collections
 
 The 45 optional pocket items are absent for both characters. Their inventory rows do not determine card ownership, location clearance or the checklist percentage. The puzzle dossier is separate from the existing Old Dossier.
