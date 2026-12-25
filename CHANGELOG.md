@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Compared 110 Lucia and 98 Jason clothing and accessory availability flags with the award catalogue.
+
 Checked 66 tattoo availability flags separately from each character’s award records.
 
 Distinguished 13 enabled garage catalogue flags from 11 owned properties in that group.

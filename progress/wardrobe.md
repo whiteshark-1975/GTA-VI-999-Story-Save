@@ -2,6 +2,8 @@
 
 # Wardrobe inventory
 
+All 208 matched clothing and accessory availability records are enabled. Lucia has 75 at value 15 and 35 at 14. Jason has 68 at 15 and 30 at 14. These are shop flags, counted independently of wardrobe ownership.
+
 Lucia uses 4,921 inventory entries, including 2,425 clothing rows and 789 vehicle rows for both characters. Jason uses 4,023 entries, including 2,355 clothing rows. These totals count storage rows. Distinct garments and shop listings have separate counts.
 
 Of the garments with known base prices shown in Wardrobe, Lucia owns 2,334 of 2,374 and Jason owns 2,246 of 2,251. This counts inventory entries by item ID. It does not imply the remaining items can all be bought at one shop.
