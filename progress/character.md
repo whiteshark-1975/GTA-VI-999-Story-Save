@@ -2,6 +2,8 @@
 
 # Character
 
+All 66 tattoo shop offers tied to the 35 matched rewards have availability value 14. Lucia has 27 of these award records and Jason has 25, including 17 in common. These counts do not measure equipped tattoos.
+
 Shared savings are $2,000,000. Both personal savings counters agree. This is the highest balance in the interest award table. The table alone cannot establish a future interest payment.
 
 Lucia has a black and a brown camo torso row. Jason has a black torso row and three black locker spares. Both have 150 stored armour points. Neither has a vest equipped in this snapshot.

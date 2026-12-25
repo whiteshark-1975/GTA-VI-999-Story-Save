@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Checked 66 tattoo availability flags separately from each character’s award records.
+
 Distinguished 13 enabled garage catalogue flags from 11 owned properties in that group.
 
 Checked garage service flags and the three corresponding awards for both characters.
