@@ -2,6 +2,8 @@
 
 # Garage inventory
 
+The reference has no apartment parking record for property_apartment_key. This separate one-space layout does not count towards garage purchases.
+
 The Pay ’n’ Spray vehicle sales record has both availability bits set. This describes the saved service flag. It gives no evidence that a specific car was sold.
 
 The Salton property and container both read 15. Scuttlebutt Drive, McClane, Shore Court and Thompson Court also read 15. NE 15th Street reads 14. The big house stash reads one, a partial state whose effect on access is unverified. These flags are separate from the stored vehicles below.
