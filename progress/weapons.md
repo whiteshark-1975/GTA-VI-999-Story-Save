@@ -2,7 +2,9 @@
 
 # Weapons
 
-The shop catalogue has 62 builds across 41 guns represented in this save. Twenty-four builds already match their listed parts on at least one standard copy. Different copies of a gun can have different attachments. Matching parts alone do not prove a shop purchase.
+Among the 46 weapon models with verified standard component sets, Lucia has 57 saved copies and Jason has 53. Thirty of Lucia’s copies and 29 of Jason’s have every listed standard component fitted. A different configuration can be intentional. The comparison ignores optional parts outside those slots.
+
+The shop catalogue has 62 builds across 41 guns represented in this save. Twenty-four builds already match their listed parts on at least one standard copy. Eleven more builds can be fully matched by fitting parts. The remaining 27 have unmatched slots. Different copies of a gun can have different attachments. Matching parts alone do not prove a shop purchase.
 
 Lucia’s standard Morgan kit matches all five listed parts of one reward configuration. Jason’s matches all six of the other. Lucia holds two separate Duke 1922s. Their standard kits match two and five of the eight listed parts respectively. These counts compare fitted parts only.
 

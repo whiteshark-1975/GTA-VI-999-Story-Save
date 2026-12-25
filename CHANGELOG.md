@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Compared 110 saved weapon copies with standard component sets, preserving differences between duplicates.
+
 Verified wardrobe ownership against the item templates and counted each eligible garment once per wearer.
 
 Compared the equipped parts on each saved gun copy with 62 shop templates.
