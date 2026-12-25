@@ -2,6 +2,8 @@
 
 # Stats
 
+The social feed has 231 distinct delivered posts. Six are reserved for events. Of the 225 others, Lucia received 160 and read 24. Jason received 176 and read eight. Shared posts count for each recipient.
+
 World interactions contain 13 exhausted records including three unnamed entries, four unlocks and six discovered house tasks. Jason’s repair interaction is both unlocked and exhausted.
 
 The map contains all 52 named regions and all 837 additional cells. All 52 visit flags are set. No region is still hidden for a final trip.

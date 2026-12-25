@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Separated delivered social posts from registration and reported read history per character.
+
 Counted the three world interaction lists independently.
 
 Verified both completed heist boards against their unlock lists.
