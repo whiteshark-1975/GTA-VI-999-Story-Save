@@ -6,6 +6,8 @@ One related entry is optional only and is excluded from the story total. All 106
 
 # Story recap
 
+Mo tiers 2 and 3, Randy tiers 2 and 4, Dealer higher, Addict higher, Keys boss lower and Drive to town each store 6 in this save. These unlock values are separate from the mission results.
+
 Both heist boards are complete. All three Hidden Charges towers and Monty’s intel are recorded. The bank contains 14 of its 17 possible unlock IDs and the airport contains seven of nine. These include alternate preparation states, so they are not completion percentages.
 
 The encounter table contains 464 expiry records across 208 families, including 394 permanent entries. There are verified script names for 125 of the families in this save. The counts measure cooldown records, independently of mission completion.
