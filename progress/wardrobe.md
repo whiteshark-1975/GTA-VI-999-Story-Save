@@ -2,6 +2,8 @@
 
 # Wardrobe inventory
 
+The wardrobe contains all 138 eligible pieces for Lucia and 181 for Jason from 112 outfit templates. This includes the clothes for two motocross looks. Their chest guards are armour and excluded from these counts. Owned pieces do not indicate that a look occupies a saved outfit slot.
+
 All 208 matched clothing and accessory availability records are enabled. Lucia has 75 at value 15 and 35 at 14. Jason has 68 at 15 and 30 at 14. These are shop flags, counted independently of wardrobe ownership.
 
 Lucia uses 4,921 inventory entries, including 2,425 clothing rows and 789 vehicle rows for both characters. Jason uses 4,023 entries, including 2,355 clothing rows. These totals count storage rows. Distinct garments and shop listings have separate counts.

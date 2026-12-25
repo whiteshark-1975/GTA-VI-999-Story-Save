@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified wardrobe ownership against the item templates and counted each eligible garment once per wearer.
+
 Compared the equipped parts on each saved gun copy with 62 shop templates.
 
 Identified the shared Kenton charter and Treasure hunting Help record.
