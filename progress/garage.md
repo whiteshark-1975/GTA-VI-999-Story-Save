@@ -2,6 +2,8 @@
 
 # Garage inventory
 
+The Salton property and container both read 15. Scuttlebutt Drive, McClane, Shore Court and Thompson Court also read 15. NE 15th Street reads 14. The big house stash reads one, a partial state whose effect on access is unverified. These flags are separate from the stored vehicles below.
+
 All 13 garage catalogue flags are enabled. Eleven of these properties are owned. Ocean Beach and Big Pine have enabled flags without ownership.
 
 The registration service and its fee, standard tracker removal and advanced tracker removal all have their availability flags set. Both characters have one award record for each service. Individual vehicle status is separate.
