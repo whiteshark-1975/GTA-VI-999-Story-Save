@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified eleven weapon shop availability flags separately from weapon inventory.
+
 Verified six shared bank recipient records and ten enabled and paid flag pairs.
 
 Verified seven Kenton site flags and the detector range upgrade.

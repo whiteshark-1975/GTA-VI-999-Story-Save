@@ -2,6 +2,8 @@
 
 # Weapons
 
+The Hauners H-AT, Deever Tech GLR40 and Goodwin LMG 6 each have the weapon, base kit and ammo flags at 14. Both bat base flags also read 14. These eleven availability records are independent of ammunition quantities.
+
 Jason has the gun shop tutorial award in his history and still carries one weapon modification coupon. The weapon purchase coupon is absent. Neither coupon is in Lucia’s inventory.
 
 The inventory covers all 24 character and weapon combinations in the 24 player mission loadouts. Lucia has 14 distinct referenced items and Jason has ten. This compares the base items only. A matching item does not establish the scene’s attachments, ammunition or active hand.
