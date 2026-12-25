@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Confirmed ownership of 63 shop-linked garments in the original save. Documentation only.
+
 Active content tags and typed references. The save binary is unchanged.
 
 World prop and watch pickup evidence. The save binary is unchanged.

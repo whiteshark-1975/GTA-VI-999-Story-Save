@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Shop-linked clothing
+
+The save owns all 63 garments with verified shop references. Lucia owns 31 and Jason owns 32. Each has 15 linked to 247, five to Dirt Merchants, two each to Xero Gas + 247, 247 Gas Station, Xero Gas Station, Coastal Auto Care and Trotman’s, and one to Ajax Gym. Jason also owns the Eris item. These links identify catalogue associations. They do not establish where the player obtained an item.
+
 ## Player body shapes from kit settings · 25 December 2026
 
 Seven appearance rows hold separate body choices. Jason’s base look uses Muscle Mid and another saved look uses Default. Lucia’s base uses Muscle High and another uses Muscle Mid. These are stored visual choices. Training levels and the currently rendered outfit are independent.
