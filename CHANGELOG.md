@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+World prop and watch pickup evidence. The save binary is unchanged.
+
 Persistent character death records. The save binary is unchanged.
 
 Player body shapes from kit settings. The save binary is unchanged.

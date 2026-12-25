@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## World prop and watch pickup evidence · 25 December 2026
+
+Three of the 13 mapped watch locations have saved world records, one each for Blancgiroux, Crowex and Novak. This describes persistence entries only. Watch ownership and rewards are tracked separately.
+
 ## Podcast playback and saved displays · 25 December 2026
 
 The reference file has 20 podcast episodes in six series. None is marked finished. All five Drunk Kings entries have the last-series flag and no episode is marked last played. Six displays are recorded, one powered on. These are playback settings outside the completion checklist.
