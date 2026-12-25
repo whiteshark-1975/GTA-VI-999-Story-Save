@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Checked DacityCoin history separately from the shared balance.
+
 Checked the separate apartment parking layout against the unchanged reference.
 
 Checked optional tool inventory separately from the 12 equipment objectives.

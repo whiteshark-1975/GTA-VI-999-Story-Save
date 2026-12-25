@@ -2,6 +2,8 @@
 
 # Stats
 
+All six DacityCoin award entries appear in history. The shared inventory contains no DacityCoin row. The total rewards received cannot establish a current balance.
+
 The social feed has 231 distinct delivered posts. Six are reserved for events. Of the 225 others, Lucia received 160 and read 24. Jason received 176 and read eight. Shared posts count for each recipient.
 
 World interactions contain 13 exhausted records including three unnamed entries, four unlocks and six discovered house tasks. Jason’s repair interaction is both unlocked and exhausted.
