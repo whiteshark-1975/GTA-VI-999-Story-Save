@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Distinguished 13 enabled garage catalogue flags from 11 owned properties in that group.
+
 Checked garage service flags and the three corresponding awards for both characters.
 
 Verified who holds each reward document and whose award histories include it.
