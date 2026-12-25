@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Distinguished seven optional melee items from compendium and variant coverage.
+
 Counted safehouse stock separately from personal pockets and consumption history.
 
 Compared the optional pocket collection with both character inventories.

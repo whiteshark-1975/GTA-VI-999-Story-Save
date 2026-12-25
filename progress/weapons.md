@@ -2,6 +2,8 @@
 
 # Weapons
 
+The seven extra melee items tracked outside the compendium are absent from both inventories in this release. These include two golf clubs, two tools and three knives. They do not count toward the weapon variant total.
+
 Among the 46 weapon models with verified standard component sets, Lucia has 57 saved copies and Jason has 53. Thirty of Lucia’s copies and 29 of Jason’s have every listed standard component fitted. A different configuration can be intentional. The comparison ignores optional parts outside those slots.
 
 The shop catalogue has 62 builds across 41 guns represented in this save. Twenty-four builds already match their listed parts on at least one standard copy. Eleven more builds can be fully matched by fitting parts. The remaining 27 have unmatched slots. Different copies of a gun can have different attachments. Matching parts alone do not prove a shop purchase.
