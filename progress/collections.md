@@ -2,6 +2,8 @@
 
 # Collections
 
+Jason carries one meteorite. Neither character carries a gold doubloon. The meteorite award history records two for Jason and one for Lucia, independently of what they still carry.
+
 All four Haitian and three Vault music mix location records are marked found. The Vault Radio station is also unlocked. All 128 listed radio flags are open across 31 station identifiers.
 
 Of the 605 non-card definitions, this save has 558 marked found and 43 returned or sold. Four definitions have no matching individual row on either the early or the reference save. They do not establish that four collectibles are missing.

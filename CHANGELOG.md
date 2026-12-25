@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Distinguished carried treasures from past awards.
+
 Counted inventory entries by character, including shared vehicle storage.
 
 Cross-checked hunting proceeds against the species records and Bret’s totals.
