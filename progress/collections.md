@@ -2,6 +2,8 @@
 
 # Collections
 
+The Kenton charter record reads 15. Treasure hunting Help uses the same record. The detector upgrade and the seven treasure site flags are separate.
+
 The five Kenton shipwreck flags, north and west dive-site flags and detector range extension all read 2. Pickup and return counts are tracked separately.
 
 The Wyman Tow Service Card is in shared documents. Both characters have its award history. Lucia carries the Old Dossier in her pocket and has its award recorded. The service flag is zero even with the card present.

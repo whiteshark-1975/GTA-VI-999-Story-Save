@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Identified the shared Kenton charter and Treasure hunting Help record.
+
 Recorded eight property and storage flags separately from parking and vehicle ownership.
 
 Verified the Dye Pack Jammer shop setting separately from the carried equipment.
