@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Player body shapes from kit settings. The save binary is unchanged.
+
 Distinguish character schedules and house repairs. The save binary is unchanged.
 
 Podcast playback and saved displays. The save binary is unchanged.

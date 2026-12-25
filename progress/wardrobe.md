@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Player body shapes from kit settings · 25 December 2026
+
+Seven appearance rows hold separate body choices. Jason’s base look uses Muscle Mid and another saved look uses Default. Lucia’s base uses Muscle High and another uses Muscle Mid. These are stored visual choices. Training levels and the currently rendered outfit are independent.
+
 # Wardrobe inventory
 
 Lucia’s active Undercut Curly Bob matches her single saved hairstyle item. The extra catalogue choices are alternatives in the editor and do not alter this release.
