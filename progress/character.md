@@ -2,6 +2,8 @@
 
 # Character
 
+Shared savings are $2,000,000. Both personal savings counters agree. This is the highest balance in the interest award table. The table alone cannot establish a future interest payment.
+
 Lucia has a black and a brown camo torso row. Jason has a black torso row and three black locker spares. Both have 150 stored armour points. Neither has a vest equipped in this snapshot.
 
 Lucia has four saved appearance records. They include Undercut Curly Bob and Voluminous Curly Lob, with Platinum Blonde and Dark Strawberry Blonde colours. The records can differ even when only one look is visible in game.
