@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Distinguish character schedules and house repairs. The save binary is unchanged.
+
 Podcast playback and saved displays. The save binary is unchanged.
 
 Separate tutorial visibility and exhaustion. The save binary is unchanged.

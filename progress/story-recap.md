@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Distinguish character schedules and house repairs · 25 December 2026
+
+Both Jason and Lucia have their Chapter 5 schedules. The punching bag and the separate house completion marker are both present. The schedule records alone do not establish which properties are accessible.
+
 ## Separate tutorial visibility and exhaustion · 25 December 2026
 
 There are 72 unlocked prompts, 202 exhausted prompts and six escalation rows. The lists overlap. They cannot be summed into a completion total.
