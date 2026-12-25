@@ -2,6 +2,8 @@
 
 # Equipment
 
+Neither character carries Bolt Cutters, Cable Tie, Advanced Jammer, Lockpick, Plate Changer, Tracker Jammer, Flash Drive or the Candy Cane Lure. These extra inventory items are outside the 12 equipment objectives.
+
 Jason and Lucia each carry one Slim Jim, Snap Gun, Cut-Off Tool, Key Cloner and Dye Pack Jammer. All five shared availability records are active. The jammer also has an independent low bit set.
 
 The Dye Pack Jammer shop entry has all three availability flags. The offer remains separate from the item carried by a character.
