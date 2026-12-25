@@ -2,6 +2,8 @@
 
 # Contacts
 
+Jason’s active ringtone is 10 and Lucia’s is 02. Their inventory items are 02 and 03 respectively. Both phones use theme 1. Jason’s app mask is 8111 and Lucia’s is 7727.
+
 Both characters carry their default plain phone case. Their inventory contains none of the 42 additional case designs listed in the catalogue. This records ownership only.
 
 The phone directory contains 118 records. 112 are assigned to phones. Andrea, Bailey, Felipe, Fleeca bank manager and Nicole have known phone assignments that can be restored. All 294 published news entries have the read flag set.

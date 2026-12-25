@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Compared phone settings with the ringtone items each character carries.
+
 Recorded eight individual story unlock values without changing the save.
 
 Verified the owners and quantities of two personal story items.
