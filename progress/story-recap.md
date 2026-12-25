@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Phone records · 25 December 2026
+
+Both playable phones point to the shared Jason and Lucia conversation. Of 1,894 recorded message IDs, 1,830 resolve to English text. The presence of an entry alone does not establish that it was read.
+
 ## Chapter 1 house record · 25 December 2026
 
 The v1.0.3 save retains Pastel Peach, both paint markers and all four repair markers plus the house completion tag. These records persist beyond Chapter 1 and do not establish current safehouse access.
