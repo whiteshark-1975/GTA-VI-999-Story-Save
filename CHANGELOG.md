@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified seven Kenton site flags and the detector range upgrade.
+
 Compared 110 Lucia and 98 Jason clothing and accessory availability flags with the award catalogue.
 
 Checked 66 tattoo availability flags separately from each character’s award records.

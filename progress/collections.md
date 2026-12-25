@@ -2,6 +2,8 @@
 
 # Collections
 
+The five Kenton shipwreck flags, north and west dive-site flags and detector range extension all read 2. Pickup and return counts are tracked separately.
+
 The Wyman Tow Service Card is in shared documents. Both characters have its award history. Lucia carries the Old Dossier in her pocket and has its award recorded. The service flag is zero even with the card present.
 
 Jason carries one meteorite. Neither character carries a gold doubloon. The meteorite award history records two for Jason and one for Lucia, independently of what they still carry.
