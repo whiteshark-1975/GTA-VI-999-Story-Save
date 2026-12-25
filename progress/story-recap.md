@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Persistent character death records · 25 December 2026
+
+There are 17 recorded characters in DeathInfos. They are Nate, Raina, Linda, Danny, Francisco, Vinny, Donnie, Raul, Kordell, Chester, Liz, Bush, Shanese, Gustavo, Nicole, Karim and Vicki. Felipe appears in other saves. This list describes the stored records and does not establish every story outcome.
+
 ## Distinguish character schedules and house repairs · 25 December 2026
 
 Both Jason and Lucia have their Chapter 5 schedules. The punching bag and the separate house completion marker are both present. The schedule records alone do not establish which properties are accessible.
