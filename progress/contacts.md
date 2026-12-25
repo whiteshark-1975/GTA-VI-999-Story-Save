@@ -2,6 +2,8 @@
 
 # Contacts
 
+Both characters carry their default plain phone case. Their inventory contains none of the 42 additional case designs listed in the catalogue. This records ownership only.
+
 The phone directory contains 118 records. 112 are assigned to phones. Andrea, Bailey, Felipe, Fleeca bank manager and Nicole have known phone assignments that can be restored. All 294 published news entries have the read flag set.
 
 Ten progress contacts with saved activities and earnings. These are separate from phone contacts. The editor cannot establish Randy’s export completion or Tyrone’s shutdown flag.
