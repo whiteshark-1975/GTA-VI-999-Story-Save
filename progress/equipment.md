@@ -2,6 +2,8 @@
 
 # Equipment
 
+The Dye Pack Jammer shop entry has all three availability flags. The offer remains separate from the item carried by a character.
+
 The five carried lure types are each present once per character. The special freshwater lure is the Candy Cane Lure. Its two catalogue award entries refer to distinct targets. Neither character carries it in this reference.
 
 In the published save Lucia carries one Adrenaline, two Zombix, 39 Cigarettes, three Macizo Cigars, one Driip Vape, two Joints and two Coke Baggies. Jason carries 40 Cigarettes, three Macizo Cigars and two Driip Vapes. These are quantities in pockets, separate from usage statistics.

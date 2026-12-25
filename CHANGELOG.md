@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified the Dye Pack Jammer shop setting separately from the carried equipment.
+
 Compared the fitted Morgan and Duke 1922 parts on each saved copy with the award catalogue.
 
 Cross-checked both Sanchez livery flags against all 130 jumps and the saved award history.
