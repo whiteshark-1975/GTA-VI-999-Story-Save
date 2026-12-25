@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Separate tutorial visibility and exhaustion · 25 December 2026
+
+There are 72 unlocked prompts, 202 exhausted prompts and six escalation rows. The lists overlap. They cannot be summed into a completion total.
+
 ## Phone records · 25 December 2026
 
 Both playable phones point to the shared Jason and Lucia conversation. Of 1,894 recorded message IDs, 1,830 resolve to English text. The presence of an entry alone does not establish that it was read.

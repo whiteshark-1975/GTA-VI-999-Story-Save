@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Separate tutorial visibility and exhaustion. The save binary is unchanged.
+
 Checked recent chats and saved message totals on an unchanged v1.0.3 copy.
 
 Verified the recorded bedroom colour and completed repair tags. The downloadable save is unchanged.
