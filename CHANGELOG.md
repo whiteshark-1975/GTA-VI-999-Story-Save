@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified the owners and quantities of two personal story items.
+
 Verified the vehicle sales record separately from the Help topics and parked vehicles.
 
 Verified the five linked tools in both inventories and their shared availability records.

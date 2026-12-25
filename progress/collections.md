@@ -2,6 +2,8 @@
 
 # Collections
 
+Jason carries one Rosebud’s Crystal. Lucia carries one set of motel painkillers. Each has one matching personal award in history. These counts describe the saved inventory and history only.
+
 The Kenton charter record reads 15. Treasure hunting Help uses the same record. The detector upgrade and the seven treasure site flags are separate.
 
 The five Kenton shipwreck flags, north and west dive-site flags and detector range extension all read 2. Pickup and return counts are tracked separately.
