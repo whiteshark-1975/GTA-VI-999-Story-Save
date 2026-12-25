@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Compared Top Fun venue offers and payments with the separate numbered record.
+
 Verified the 20 mapped race access records independently of results.
 
 Checked the Key Cloner shared flag against both character inventories.

@@ -2,6 +2,8 @@
 
 # Activities
 
+All 14 named Top Fun venues have the paid flag set and the offer flag clear. The separate numbered Top Fun pair has both flags clear.
+
 All 20 mapped race access flags are set, covering eight racing entries and twelve challenge entries. These flags are independent of race wins, challenge scores and medals.
 
 All 130 stunt jumps are complete. Both Sanchez Berserker Rush liveries are available. Jason has the associated completion award in history.
