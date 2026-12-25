@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Checked the Wasteland voucher and its separate award record.
+
 Distinguished seven optional melee items from compendium and variant coverage.
 
 Counted safehouse stock separately from personal pockets and consumption history.

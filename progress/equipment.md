@@ -2,6 +2,8 @@
 
 # Equipment
 
+Lucia has neither a Wasteland Off-Road Voucher nor its award record in this release. The voucher is an optional reward outside the equipment checklist.
+
 Shared safehouse stock contains 28 different items and 31 units. There are 16 drinks, 11 foods and one supply type. Candybox Milk Chocolate, Lavazas Beer and Quads Chips each have two units. Pocket copies are counted separately.
 
 Neither character carries Bolt Cutters, Cable Tie, Advanced Jammer, Lockpick, Plate Changer, Tracker Jammer, Flash Drive or the Candy Cane Lure. These extra inventory items are outside the 12 equipment objectives.
