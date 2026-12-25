@@ -2,6 +2,8 @@
 
 # Weapons
 
+The shop catalogue has 62 builds across 41 guns represented in this save. Twenty-four builds already match their listed parts on at least one standard copy. Different copies of a gun can have different attachments. Matching parts alone do not prove a shop purchase.
+
 Lucia’s standard Morgan kit matches all five listed parts of one reward configuration. Jason’s matches all six of the other. Lucia holds two separate Duke 1922s. Their standard kits match two and five of the eight listed parts respectively. These counts compare fitted parts only.
 
 The Hauners H-AT, Deever Tech GLR40 and Goodwin LMG 6 each have the weapon, base kit and ammo flags at 14. Both bat base flags also read 14. These eleven availability records are independent of ammunition quantities.

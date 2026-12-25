@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Compared the equipped parts on each saved gun copy with 62 shop templates.
+
 Identified the shared Kenton charter and Treasure hunting Help record.
 
 Recorded eight property and storage flags separately from parking and vehicle ownership.
