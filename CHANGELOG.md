@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Cross-checked both Sanchez livery flags against all 130 jumps and the saved award history.
+
 Verified eleven weapon shop availability flags separately from weapon inventory.
 
 Verified six shared bank recipient records and ten enabled and paid flag pairs.
