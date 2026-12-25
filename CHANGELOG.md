@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Checked four additional saved flags separately from menu cheat completion.
+
 Checked DacityCoin history separately from the shared balance.
 
 Checked the separate apartment parking layout against the unchanged reference.
