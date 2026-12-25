@@ -2,6 +2,8 @@
 
 # Wardrobe inventory
 
+Lucia’s active Undercut Curly Bob matches her single saved hairstyle item. The extra catalogue choices are alternatives in the editor and do not alter this release.
+
 The wardrobe contains all 138 eligible pieces for Lucia and 181 for Jason from 112 outfit templates. This includes the clothes for two motocross looks. Their chest guards are armour and excluded from these counts. Owned pieces do not indicate that a look occupies a saved outfit slot.
 
 All 208 matched clothing and accessory availability records are enabled. Lucia has 75 at value 15 and 35 at 14. Jason has 68 at 15 and 30 at 14. These are shop flags, counted independently of wardrobe ownership.

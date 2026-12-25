@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified Lucia’s saved hairstyle against her active look.
+
 Matched thirteen vehicle presets to their existing Standout discovery entries.
 
 Checked the Wasteland voucher and its separate award record.
