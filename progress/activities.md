@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Verified activity identity bridge · 25 December 2026
+
+All 42 shooting range tiers in the approved reference carry the finished, bronze, silver and gold milestones. This check reads the individual course IDs in all 12 pools independently of the medal totals. No change was made to the save.
+
 # Activities
 
 All 14 named Top Fun venues have the paid flag set and the offer flag clear. The separate numbered Top Fun pair has both flags clear.

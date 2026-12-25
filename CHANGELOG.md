@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified activity identity bridge. The save binary is unchanged.
+
 Confirmed ownership of 63 shop-linked garments in the original save. Documentation only.
 
 Active content tags and typed references. The save binary is unchanged.
