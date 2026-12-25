@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified the 20 mapped race access records independently of results.
+
 Checked the Key Cloner shared flag against both character inventories.
 
 Compared 110 saved weapon copies with standard component sets, preserving differences between duplicates.

@@ -2,6 +2,8 @@
 
 # Activities
 
+All 20 mapped race access flags are set, covering eight racing entries and twelve challenge entries. These flags are independent of race wins, challenge scores and medals.
+
 All 130 stunt jumps are complete. Both Sanchez Berserker Rush liveries are available. Jason has the associated completion award in history.
 
 The inventory contains both the Griffin Range Waiver and the Rodgers Ranch Waiver, one copy each. Waivers and course results are separate records.
