@@ -2,6 +2,8 @@
 
 # Weapons
 
+Lucia’s standard Morgan kit matches all five listed parts of one reward configuration. Jason’s matches all six of the other. Lucia holds two separate Duke 1922s. Their standard kits match two and five of the eight listed parts respectively. These counts compare fitted parts only.
+
 The Hauners H-AT, Deever Tech GLR40 and Goodwin LMG 6 each have the weapon, base kit and ammo flags at 14. Both bat base flags also read 14. These eleven availability records are independent of ammunition quantities.
 
 Jason has the gun shop tutorial award in his history and still carries one weapon modification coupon. The weapon purchase coupon is absent. Neither coupon is in Lucia’s inventory.
