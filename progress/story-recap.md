@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## World event unlock identities · 25 December 2026
+
+All 1,023 stored world-event unlocks in this save match exact source identities. They are separate from encounter cooldowns, mission medals and replay choices. The count is specific to this playthrough.
+
 ## Active content tags and typed references · 25 December 2026
 
 Of 627 active content tags, 369 have verified names in the current lookup. The other 258 still carry saved state. Their presence does not indicate missing missions.
