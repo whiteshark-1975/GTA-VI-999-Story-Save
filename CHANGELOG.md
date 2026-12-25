@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified the vehicle sales record separately from the Help topics and parked vehicles.
+
 Verified the five linked tools in both inventories and their shared availability records.
 
 Compared Top Fun venue offers and payments with the separate numbered record.
