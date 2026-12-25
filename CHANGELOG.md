@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Active content tags and typed references. The save binary is unchanged.
+
 World prop and watch pickup evidence. The save binary is unchanged.
 
 Persistent character death records. The save binary is unchanged.

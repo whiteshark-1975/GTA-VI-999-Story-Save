@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Active content tags and typed references · 25 December 2026
+
+Of 627 active content tags, 369 have verified names in the current lookup. The other 258 still carry saved state. Their presence does not indicate missing missions.
+
 ## Persistent character death records · 25 December 2026
 
 There are 17 recorded characters in DeathInfos. They are Nate, Raina, Linda, Danny, Francisco, Vinny, Donnie, Raul, Kordell, Chester, Liz, Bush, Shanese, Gustavo, Nicole, Karim and Vicki. Felipe appears in other saves. This list describes the stored records and does not establish every story outcome.
