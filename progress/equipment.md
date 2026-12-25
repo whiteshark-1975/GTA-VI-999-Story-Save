@@ -2,7 +2,7 @@
 
 # Equipment
 
-The shared Key Cloner flag is on. Jason and Lucia each carry exactly one Key Cloner. The flag and the two physical tools occupy separate records.
+Jason and Lucia each carry one Slim Jim, Snap Gun, Cut-Off Tool, Key Cloner and Dye Pack Jammer. All five shared availability records are active. The jammer also has an independent low bit set.
 
 The Dye Pack Jammer shop entry has all three availability flags. The offer remains separate from the item carried by a character.
 
