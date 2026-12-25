@@ -2,6 +2,8 @@
 
 # Garage inventory
 
+The registration service and its fee, standard tracker removal and advanced tracker removal all have their availability flags set. Both characters have one award record for each service. Individual vehicle status is separate.
+
 Eight of 13 mod shop tutorials have saved seen records. These are Two Wheel Fury Motorsports, Dirt Merchants, Vice Auto Customs, Coastal Auto Care, One-Eyed Willie’s Auto Shop, Rideout Customs, Euroform Automotive and Wasteland Off-Road. The records do not control property access.
 
 The save records **21 owned locations with garage or parking spaces**. They contain **25 identified vehicles** in 30 recorded spaces, with 5 empty. The save places 22 vehicles directly in a garage and assigns 3 edition vehicles to a space through their property and parking references.
