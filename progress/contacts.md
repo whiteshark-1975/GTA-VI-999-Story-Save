@@ -2,6 +2,8 @@
 
 # Contacts
 
+All nine reference phone items are present. Jason has ringtone item 02, wallpaper 01, his home background and tint 009. Lucia has ringtone item 03, wallpaper 05, her home background and tints 009 and 010. Active phone settings are independent.
+
 Jason’s active ringtone is 10 and Lucia’s is 02. Their inventory items are 02 and 03 respectively. Both phones use theme 1. Jason’s app mask is 8111 and Lucia’s is 7727.
 
 Both characters carry their default plain phone case. Their inventory contains none of the 42 additional case designs listed in the catalogue. This records ownership only.
