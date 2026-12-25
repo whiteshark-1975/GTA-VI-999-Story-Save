@@ -2,6 +2,10 @@
 
 # Vehicles
 
+The Garage discovery panel lists 12 unambiguous linked designs here. Endurance Mamba GT matches the model and preset, but its vehicle identity is not unique, so it is excluded from that panel.
+
+Thirteen distinct vehicle records match the verified Standout preset links. All thirteen also have a compendium record, including Purple Drank Emerus, KD’s SFB 1000 and Moses’ Sultan. This comparison checks the saved model and preset independently of parking and driving history.
+
 The 281 standouts span 143 model families. Grouping by model leaves each preset’s progress independent.
 
 All 277 base vehicles and 281 standouts in the editor are discovered. Every listed vehicle has a driven flag. Garage storage and kit collection are separate.

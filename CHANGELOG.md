@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Matched thirteen vehicle presets to their existing Standout discovery entries.
+
 Checked the Wasteland voucher and its separate award record.
 
 Distinguished seven optional melee items from compendium and variant coverage.
