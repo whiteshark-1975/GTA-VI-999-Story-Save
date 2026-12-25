@@ -2,6 +2,8 @@
 
 # Equipment
 
+Shared safehouse stock contains 28 different items and 31 units. There are 16 drinks, 11 foods and one supply type. Candybox Milk Chocolate, Lavazas Beer and Quads Chips each have two units. Pocket copies are counted separately.
+
 Neither character carries Bolt Cutters, Cable Tie, Advanced Jammer, Lockpick, Plate Changer, Tracker Jammer, Flash Drive or the Candy Cane Lure. These extra inventory items are outside the 12 equipment objectives.
 
 Jason and Lucia each carry one Slim Jim, Snap Gun, Cut-Off Tool, Key Cloner and Dye Pack Jammer. All five shared availability records are active. The jammer also has an independent low bit set.
