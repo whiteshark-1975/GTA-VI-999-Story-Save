@@ -2,6 +2,8 @@
 
 # Collections
 
+The 45 optional pocket items are absent for both characters. Their inventory rows do not determine card ownership, location clearance or the checklist percentage. The puzzle dossier is separate from the existing Old Dossier.
+
 Jason carries one Rosebud’s Crystal. Lucia carries one set of motel painkillers. Each has one matching personal award in history. These counts describe the saved inventory and history only.
 
 The Kenton charter record reads 15. Treasure hunting Help uses the same record. The detector upgrade and the seven treasure site flags are separate.

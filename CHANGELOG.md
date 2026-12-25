@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Compared the optional pocket collection with both character inventories.
+
 Checked four additional saved flags separately from menu cheat completion.
 
 Checked DacityCoin history separately from the shared balance.
