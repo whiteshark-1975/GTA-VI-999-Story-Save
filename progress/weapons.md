@@ -2,6 +2,8 @@
 
 # Weapons
 
+Jason has the gun shop tutorial award in his history and still carries one weapon modification coupon. The weapon purchase coupon is absent. Neither coupon is in Lucia’s inventory.
+
 The inventory covers all 24 character and weapon combinations in the 24 player mission loadouts. Lucia has 14 distinct referenced items and Jason has ten. This compares the base items only. A matching item does not establish the scene’s attachments, ammunition or active hand.
 
 The 28 shop-exclusive variants are present for both characters across 24 named stores. Their combined catalogue price is $79,010 for one set. The inventory includes all 130 variants per character. Separate award history records can occur zero, one or multiple times per owned kit.
