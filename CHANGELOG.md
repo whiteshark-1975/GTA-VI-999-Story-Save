@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified visible map entries and visit flags independently.
+
 Distinguished carried treasures from past awards.
 
 Counted inventory entries by character, including shared vehicle storage.

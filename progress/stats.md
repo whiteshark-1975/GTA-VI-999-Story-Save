@@ -2,6 +2,8 @@
 
 # Stats
 
+The map contains all 52 named regions and all 837 additional cells. All 52 visit flags are set. No region is still hidden for a final trip.
+
 The 651 shop locations contain 444 recorded visits across 169 distinct places. The most visited location has 23 visits. These counters do not establish which locations were robbed.
 
 Cocaine flamingos and Unique playlists each show 100% in the save. They use independent checklist fields. The playlist percentage alone cannot establish which locations were visited.
