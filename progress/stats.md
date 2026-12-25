@@ -2,6 +2,8 @@
 
 # Stats
 
+World interactions contain 13 exhausted records including three unnamed entries, four unlocks and six discovered house tasks. Jason’s repair interaction is both unlocked and exhausted.
+
 The map contains all 52 named regions and all 837 additional cells. All 52 visit flags are set. No region is still hidden for a final trip.
 
 The 651 shop locations contain 444 recorded visits across 169 distinct places. The most visited location has 23 visits. These counters do not establish which locations were robbed.

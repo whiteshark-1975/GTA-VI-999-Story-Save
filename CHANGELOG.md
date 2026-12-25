@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Counted the three world interaction lists independently.
+
 Verified both completed heist boards against their unlock lists.
 
 Verified visible map entries and visit flags independently.
