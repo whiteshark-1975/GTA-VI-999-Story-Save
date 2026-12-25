@@ -2,6 +2,8 @@
 
 # Collections
 
+The Wyman Tow Service Card is in shared documents. Both characters have its award history. Lucia carries the Old Dossier in her pocket and has its award recorded. The service flag is zero even with the card present.
+
 Jason carries one meteorite. Neither character carries a gold doubloon. The meteorite award history records two for Jason and one for Lucia, independently of what they still carry.
 
 All four Haitian and three Vault music mix location records are marked found. The Vault Radio station is also unlocked. All 128 listed radio flags are open across 31 station identifiers.

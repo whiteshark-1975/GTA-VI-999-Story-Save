@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified who holds each reward document and whose award histories include it.
+
 Compared the shared savings balance and both personal counters with the interest award table.
 
 Checked both phone case inventories against all 44 catalogue definitions.
