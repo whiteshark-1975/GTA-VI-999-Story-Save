@@ -2,6 +2,8 @@
 
 # Equipment
 
+The shared Key Cloner flag is on. Jason and Lucia each carry exactly one Key Cloner. The flag and the two physical tools occupy separate records.
+
 The Dye Pack Jammer shop entry has all three availability flags. The offer remains separate from the item carried by a character.
 
 The five carried lure types are each present once per character. The special freshwater lure is the Candy Cane Lure. Its two catalogue award entries refer to distinct targets. Neither character carries it in this reference.
