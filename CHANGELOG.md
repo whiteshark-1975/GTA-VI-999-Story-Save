@@ -2,6 +2,8 @@
 
 ## Documentation · 25 December 2026
 
+Verified the recorded bedroom colour and completed repair tags. The downloadable save is unchanged.
+
 Verified nine phone inventory entries under their respective owners.
 
 Verified Lucia’s saved hairstyle against her active look.

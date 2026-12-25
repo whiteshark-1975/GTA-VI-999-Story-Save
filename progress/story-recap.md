@@ -1,5 +1,9 @@
 [Save overview](../README.md)
 
+## Chapter 1 house record · 25 December 2026
+
+The v1.0.3 save retains Pastel Peach, both paint markers and all four repair markers plus the house completion tag. These records persist beyond Chapter 1 and do not establish current safehouse access.
+
 ## Branch evidence · 24 December 2026
 
 One related entry is optional only and is excluded from the story total. All 106 story completion IDs in v1.0.3 have a place in the combined mission matrix. This edited save contains both Donnie outcome entries and both Just a Scratch results. Tourist Trap records the daytime start. These describe recorded results. They cannot establish which character is alive, which house is active or which mission will trigger next. The save file is unchanged.
