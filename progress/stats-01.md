@@ -11,7 +11,7 @@ The overview includes shared totals, subject-specific counters and flags. Times 
 | 100% completion | Percent | 100.0% | — | — |
 | Story completion | Percent | 100.0% | — | — |
 | Styles completion | Percent | 100.0% | — | — |
-| Side tasks completed | Count | 267 | — | — |
+| Side tasks completed | Count | 271 | — | — |
 | Health overpowers | Count | 48 | 28 | 20 |
 | Stamina overpowers | Count | 49 | 29 | 20 |
 | Focus overpowers | Count | 48 | 28 | 20 |

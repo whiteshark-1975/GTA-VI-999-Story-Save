@@ -9,7 +9,7 @@ All 35 lines receive full checklist credit. Values above a target are shown as s
 | Objective | Saved | Target | Credit |
 |---|---|---|---|
 | STORY COMPLETION | 100% | — | 100% |
-| OPTIONAL TASKS COMPLETED | 267 | 100 | 100% |
+| OPTIONAL TASKS COMPLETED | 271 | 100 | 100% |
 | GANG OPERATIONS CLEARED | 40 | 39 | 100% |
 | BANK JOBS FULLY COMPLETED | 22 | 22 | 100% |
 | PAYDAY LOAN JOBS FULLY COMPLETED | 7 | 7 | 100% |

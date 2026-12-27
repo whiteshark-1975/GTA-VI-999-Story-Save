@@ -17,4 +17,4 @@ Ten progress contacts with saved activities and earnings. These are separate fro
 | Pete Wozniak | Drug drops completed | **Drug drops completed** 5 |
 | Randy Kozlov | Export list completed / Vehicles fenced / Cash earned | **Export list completed** Unverified · **Vehicles fenced** 25 · **Cash earned** $384,755 |
 | Tyrone Russo | Kitty Litter operation shut down / Narcotics fenced / Jewelry fenced / Marked bills fenced / Cash earned | **Kitty Litter operation shut down** Unverified · **Narcotics fenced** $2,452,960 · **Jewelry fenced** $6,330 · **Marked bills fenced** $13,160 · **Cash earned** $2,498,450 |
-| Yasmani Cabrera | Robbery tips completed / Narcotics fenced / Jewelry fenced / Marked bills fenced / Cash earned | **Robbery tips completed** 7 · **Narcotics fenced** $300,520 · **Jewelry fenced** $161,990 · **Marked bills fenced** $411,470 · **Cash earned** $873,980 |
+| Yasmani Cabrera | Robbery tips completed / Narcotics fenced / Jewelry fenced / Marked bills fenced / Cash earned | **Robbery tips completed** 11 · **Narcotics fenced** $300,520 · **Jewelry fenced** $161,990 · **Marked bills fenced** $411,470 · **Cash earned** $873,980 |

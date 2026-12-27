@@ -2,7 +2,7 @@
 
 **Whiteshark Gaming · PS5 · Decrypted story save · SARC0001**
 
-[Download SARC0001](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases/download/v1.0.3/SARC0001) · [Release history](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases) · [All 35 completion objectives](progress/checklist.md) · [Verification](#verification)
+[Download SARC0001](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases/download/v1.0.4/SARC0001) · [Release history](https://github.com/whiteshark-1975/GTA-VI-999-Story-Save/releases) · [All 35 completion objectives](progress/checklist.md) · [Verification](#verification)
 
 **100% stored and 100% recalculated.** The 999% name is our label for this edited, post-story save. The game records 100%. The play clock reads 240 h 06 min 29 s.
 
@@ -25,7 +25,7 @@
 - **Find a race.** The [course table](progress/activities-02.md) gives the individual codes and results for all 41 saved races. Six venue targets total 40. They measure progress differently.
 - **Read the timeline carefully.** [Story recap](progress/story-recap.md) distinguishes completed, optional, withdrawn and unoffered tasks. [Hideouts](progress/gangs.md) separates loot flags from what is currently in inventory. [Cards](progress/collections-01.md) separates the physical collection from world pickups.
 
-**v1.0.3 includes the card pickup hotfix.** All 480 cards remain in inventory. The standalone tool is for players keeping their own progress. [Pickup details](progress/collections.md#physical-pickup-records)
+**v1.0.4 adds Yasmani’s Highest payout flags for jewelry and marked bills.** The card pickup hotfix remains included. All 480 cards remain in inventory. The standalone tool is for players keeping their own progress. [Pickup details](progress/collections.md#physical-pickup-records)
 
 ## Cars, standouts and weapons
 
@@ -80,10 +80,10 @@ This is a snapshot of a modified save. It cannot establish which actions were pl
 
 The [Whiteshark editor](https://github.com/whiteshark-1975/GTA-VI-Editor-for-DEVS/releases) uses a modified Save Garage engine by NotHGM. Thanks to Skiller for hash research and XenonKing for the pre-made outfit catalogue. This is an unofficial community save. No console sign-in, session metadata files or transfer tools are included.
 
-## Version 1.0.3 · 23 December 2026
+## Version 1.0.4 · 27 December 2026
 
-The editor reopened this SARC0001 after the weapon, wardrobe and collection edits. Some inventory additions use experimental templates. Test on a spare PS5 slot before replacing progress. [Read the changes](CHANGELOG.md).
+The save parser reopened this file and verified the Yasmani records against a manually played save. Console verification is pending. Some inventory additions use experimental templates. Test on a spare PS5 slot before replacing progress. [Read the changes](CHANGELOG.md).
 
-- File size — 2,706,016 bytes
-- SHA-256 — `05009f9403747fe4477b4091250322b167f45587431c3343b791ab50e16901a1`
+- File size — 2,707,952 bytes
+- SHA-256 — `08be6d65506428ab0436bc9c723d78b1c3645e3027f30249b576a69c9691e56b`
 - [Change history](CHANGELOG.md)

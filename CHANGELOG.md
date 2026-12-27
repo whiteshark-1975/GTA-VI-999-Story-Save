@@ -1,5 +1,13 @@
 # Save history
 
+## v1.0.4 · 27 December 2026
+
+Yasmani now has the Highest payout flags for jewelry and marked bills. His completed robbery tips rise from 7 to 11 and optional tasks from 267 to 271.
+
+This update includes the ShoreFront bank job in Ocean Beach and Downtown, all four Rock Ridge and both Waning Sands jewelry locations, and the rifle necklace and sapphire ring sales. It also restores a ShoreFront discovery flag missing from the test save.
+
+Offline checks matched 30 progression records against a manually played save. All 74 sections outside the eight changed sections stayed byte-identical. The card pickup fix remains in place. This build still needs an in-game check. Back up your save and use a spare slot.
+
 ## Documentation · 25 December 2026
 
 World event unlock identities. The save binary is unchanged.
